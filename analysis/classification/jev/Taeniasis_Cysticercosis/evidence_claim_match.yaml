@@ -1,0 +1,4041 @@
+format_version: 2
+benchmark: evidence_claim_match
+source_file: kb/disorders/Taeniasis_Cysticercosis.yaml
+disease: Taeniasis/cysticercosis
+inventory:
+  source_sha256: 2f036a2da982fb71e22270eafbeadb8f36c7fe6b1bee3da55c5a35785aee9c22
+  extraction_sha256: 498166540e4e843714ebb69344a2abad67c31655f18886378e66d7e77c773d30
+  source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+  observed_at: '2026-11-16T22:04:36.392979+00:00'
+  complete: true
+  source_exists: true
+inputs:
+  6a9c30fda780573e34ee475ee2b335efd693074df8410640b88a78cdda2a7467:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: InfectiousAgent
+      assertion:
+        name: Taenia solium
+        infectious_agent_term:
+          preferred_term: Taenia solium
+          term:
+            id: NCBITaxon:6204
+            label: Taenia solium
+        description: Pork tapeworm responsible for taeniasis and cysticercosis.
+      selected_evidence:
+        snippet: The larval stage of the pork tapeworm (Taenia solium) infects the human nervous system,
+          causing neurocysticercosis.
+        supports: SUPPORT
+    origin:
+      assertion_path: /infectious_agent/0
+      evidence_path: /infectious_agent/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      explanation: The abstract identifies Taenia solium as the causative tapeworm.
+    first_seen_at: '2026-11-16T20:46:17.548954+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /infectious_agent/0
+      evidence_path: /infectious_agent/0/evidence/0
+      reference: PMID:12932389
+  ac0293bfb599031db2fdcd5b37c3fb1a0ed37040c0010f706d090f47c47d8d0c:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /agent_life_cycle
+          value:
+            description: Taenia solium cycles between taeniasis and cysticercosis, including porcine and
+              human stages.
+            hosts:
+            - preferred_term: human (definitive host, taeniasis)
+              term:
+                id: NCBITaxon:9606
+                label: Homo sapiens
+              role: definitive host
+            - preferred_term: human (accidental intermediate host, cysticercosis)
+              term:
+                id: NCBITaxon:9606
+                label: Homo sapiens
+              role: intermediate host
+            - preferred_term: domestic pig
+              term:
+                id: NCBITaxon:9825
+                label: Sus scrofa domesticus
+              role: intermediate host
+          role: ancestor
+      assertion_type: AgentLifeCycleStage
+      assertion:
+        name: Adult parasitic worm stage (taeniasis)
+        life_cycle_stage_term:
+          preferred_term: adult parasitic worm stage
+          term:
+            id: OPL:0000237
+            label: adult parasitic worm stage
+        description: Adult tapeworm stage corresponds to taeniasis in humans.
+      selected_evidence:
+        snippet: This paper reviews all aspects of its life cycle (taeniasis, porcine cysticercosis, human
+          cysticercosis)
+        supports: SUPPORT
+    origin:
+      assertion_path: /agent_life_cycle/life_cycle_stages/0
+      evidence_path: /agent_life_cycle/life_cycle_stages/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /agent_life_cycle
+    evidence_metadata:
+      reference: PMID:32461308
+      reference_title: Taenia solium Cysticercosis and Its Impact in Neurological Disease.
+      explanation: The life cycle includes taeniasis as the adult worm stage.
+    first_seen_at: '2026-11-16T20:46:17.550166+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /agent_life_cycle/life_cycle_stages/0
+      evidence_path: /agent_life_cycle/life_cycle_stages/0/evidence/0
+      reference: PMID:32461308
+  38dd5355aed070f05bd98c6fbece84e062267e42b2efa5b2d3232fb47e4ed662:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Faecal-oral ingestion of Taenia solium eggs
+        description: Cysticercosis, including neurocysticercosis, is acquired by swallowing eggs shed
+          in the faeces of a human tapeworm carrier, not by eating pork. This is why people who never
+          eat pork can develop cysticercosis, and why the disease tracks sanitation and proximity to a
+          carrier rather than meat consumption. The two routes are therefore distinct despite sharing
+          one parasite.
+      selected_evidence:
+        snippet: Human beings acquire cysticercosis through faecal-oral contamination with T solium eggs
+          from tapeworm carriers.
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/1
+      evidence_path: /transmission/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      evidence_source: OTHER
+      explanation: States the faecal-oral egg route for cysticercosis and identifies tapeworm carriers
+        as the source, separating it from the pork route above.
+    first_seen_at: '2026-11-16T20:46:17.956554+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /transmission/1
+      evidence_path: /transmission/1/evidence/0
+      reference: PMID:12932389
+  90018114e76e791660763a945b1deeedc51965849c946cf3ce84c6121de8522b:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Ingestion of undercooked pork containing cysticerci
+        description: Taeniasis, the intestinal adult-tapeworm infection, is acquired by eating undercooked
+          pork carrying larval cysticerci. The ingested cysticercus everts, attaches to the small-intestinal
+          wall, and matures into the adult worm, which makes the pork eater the definitive host and the
+          source of eggs for everyone else.
+      selected_evidence:
+        snippet: Taeniasis occurs only in the human host, after ingestion of undercooked pork infected
+          with cysticerci.
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      evidence_source: OTHER
+      explanation: States the route by which taeniasis specifically is acquired.
+    first_seen_at: '2026-11-16T20:46:17.944119+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/0
+      reference: PMID:12932389
+  195bc360324d246a65863a46b042673de264b459274bd84297a8c81b44119a7e:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Ingestion of undercooked pork containing cysticerci
+        description: Taeniasis, the intestinal adult-tapeworm infection, is acquired by eating undercooked
+          pork carrying larval cysticerci. The ingested cysticercus everts, attaches to the small-intestinal
+          wall, and matures into the adult worm, which makes the pork eater the definitive host and the
+          source of eggs for everyone else.
+      selected_evidence:
+        snippet: This infection follows the ingestion of contaminated pork containing T. solium cysticerci.
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39280880
+      reference_title: 'Mass chemotherapy with niclosamide for the control of Taenia solium: population-based
+        safety profile and treatment effectiveness.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: BACKGROUND
+      explanation: Confirms the pork-ingestion route. The quote is this control-programme study's background
+        statement of the life cycle rather than its own result.
+    first_seen_at: '2026-11-16T20:46:17.944821+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/1
+      reference: PMID:39280880
+  59ab72c3aeb936c12f77e4b23ee66fa899079f3e9cd94d8882593d5b63d5b83e:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Faecal-oral ingestion of Taenia solium eggs
+        description: Cysticercosis, including neurocysticercosis, is acquired by swallowing eggs shed
+          in the faeces of a human tapeworm carrier, not by eating pork. This is why people who never
+          eat pork can develop cysticercosis, and why the disease tracks sanitation and proximity to a
+          carrier rather than meat consumption. The two routes are therefore distinct despite sharing
+          one parasite.
+      selected_evidence:
+        snippet: It is caused by the ingestion of eggs from the adult tapeworm, Taenia solium, and is
+          highly associated with poor sanitary conditions.
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/1
+      evidence_path: /transmission/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: OTHER
+      explanation: Confirms egg ingestion as the cause of neurocysticercosis and links it to sanitation
+        rather than to pork consumption.
+    first_seen_at: '2026-11-16T20:46:17.956848+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /transmission/1
+      evidence_path: /transmission/1/evidence/1
+      reference: PMID:38535559
+  48e063501c8a669925687ebac1392ae24d9a4a0304be63a9b5151482f0d64f97:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Larval infection of the nervous system (neurocysticercosis)
+            description: Larval Taenia solium infects the human nervous system.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Cyst Degeneration and Perilesional Inflammation
+        description: Parenchymal cysts are initially tolerated, then degenerate under a host inflammatory
+          reaction that arises either by natural evolution or after antiparasitic treatment.
+      selected_evidence:
+        snippet: Tapeworm larvae establish in the human brain initially as viable brain cysts causing
+          only minimal or no inflammation
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the quiescent viable-cyst stage that precedes the inflammatory degeneration
+        node.
+    first_seen_at: '2026-11-16T20:46:18.049571+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:38251334
+  3b351f3e897442620e0ae15629b4c3a84f6a538832654b2110fed0693d194ac0:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Cyst Degeneration and Perilesional Inflammation
+        description: A strong host inflammatory reaction destroys the cyst, producing perilesional inflammation
+          and granuloma formation in the brain parenchyma.
+        biological_scale: TISSUE
+        biological_processes:
+        - preferred_term: inflammatory response
+          term:
+            id: GO:0006954
+            label: inflammatory response
+          modifier: INCREASED
+      selected_evidence:
+        snippet: either by natural evolution or as a result of antiparasitic treatment, a strong host
+          inflammatory reaction leads to cyst degeneration and death
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names the inflammatory reaction and its two triggers, natural evolution and antiparasitic
+        treatment.
+    first_seen_at: '2026-11-16T20:46:18.073999+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      reference: PMID:38251334
+  ed848b7d08c2c44e3b65dcffb8a005f4dedf557a42dccc5c659b6200c0462424:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Larval infection of the nervous system (neurocysticercosis)
+        description: Larval Taenia solium infects the human nervous system.
+      selected_evidence:
+        snippet: The larval stage of the pork tapeworm (Taenia solium) infects the human nervous system,
+          causing neurocysticercosis.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      explanation: The abstract links larval infection to neurocysticercosis.
+    first_seen_at: '2026-11-16T20:46:18.036777+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      reference: PMID:12932389
+  f2b236fd5ad9f72ade501019e3f239811bd623a18a76ca85ee50e4fa3767f6a4:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Larval infection of the nervous system (neurocysticercosis)
+            description: Larval Taenia solium infects the human nervous system.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Extraparenchymal Cyst Burden with Impaired CSF Flow
+        description: Cysts lodged in the ventricles and subarachnoid cisterns follow a different course
+          from parenchymal cysts, remaining hidden from immune surveillance for years.
+      selected_evidence:
+        snippet: The evolution of cysts in the CSF compartments (the brain ventricles and the subarachnoid
+          space) is different.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Separates the extraparenchymal compartment, whose cysts drive the hydrocephalus arm,
+        from the parenchymal calcification arm.
+    first_seen_at: '2026-11-16T20:46:18.073630+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      reference: PMID:38535559
+  98e5bbf0bd0a8ffe1761d8864a467d1d7f118962dbf14970fbef45ed860abdfd:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Residual Parenchymal Calcification
+        description: Calcified granulomas persist in the brain parenchyma for life and act as chronic
+          epileptogenic foci, with perilesional gliosis, oedema and blood-brain barrier disruption reported
+          on human biopsy.
+        biological_scale: TISSUE
+        cell_types:
+        - preferred_term: astrocyte
+          term:
+            id: CL:0000127
+            label: astrocyte
+      selected_evidence:
+        snippet: calcifications persist in the host brain throughout life, remain as potential seizure
+          foci, and may predispose hosts to a chronic epileptic state
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes persistence and epileptogenicity of the calcified lesions.
+    first_seen_at: '2026-11-16T20:46:18.205744+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      reference: PMID:38251334
+  0154d929b197c0f71bc7e974e5525a72edbd575833b756e0b24c4ad3eb916514:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: Cyst Degeneration and Perilesional Inflammation
+            description: A strong host inflammatory reaction destroys the cyst, producing perilesional
+              inflammation and granuloma formation in the brain parenchyma.
+            biological_scale: TISSUE
+            biological_processes:
+            - preferred_term: inflammatory response
+              term:
+                id: GO:0006954
+                label: inflammatory response
+              modifier: INCREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Residual Parenchymal Calcification
+        description: Degenerating cysts are walled off in a granuloma that finally calcifies, leaving
+          residual calcifications rather than resolving completely.
+      selected_evidence:
+        snippet: Subsequently, some cysts disappear, whereas other become residual calcifications
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes residual calcification as the direct outcome of cyst degeneration.
+    first_seen_at: '2026-11-16T20:46:18.169476+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      reference: PMID:38251334
+  2aa13170cb14c1088e13eabc4236ed34794cf404e1d94884e7b41f9879699501:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Residual Parenchymal Calcification
+            description: Calcified granulomas persist in the brain parenchyma for life and act as chronic
+              epileptogenic foci, with perilesional gliosis, oedema and blood-brain barrier disruption
+              reported on human biopsy.
+            biological_scale: TISSUE
+            cell_types:
+            - preferred_term: astrocyte
+              term:
+                id: CL:0000127
+                label: astrocyte
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Seizures
+        description: Calcified lesions act as chronic seizure foci; human biopsy shows perilesional gliosis,
+          oedema and blood-brain barrier disruption at these sites.
+      selected_evidence:
+        snippet: Pathological studies using human biopsies demonstrate perilesional gliosis and edema,
+          abnormal vascular permeability, disruption of the blood-brain barrier (BBB), and axonal damage
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Supplies the tissue-level changes at calcified lesions that underlie their epileptogenicity.
+    first_seen_at: '2026-11-16T20:46:18.228025+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      reference: PMID:38251334
+  781a81e89823dbf1e44e0517c914825e672c217b3fe9e491c6620be4d3739ef1:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Residual Parenchymal Calcification
+            description: Calcified granulomas persist in the brain parenchyma for life and act as chronic
+              epileptogenic foci, with perilesional gliosis, oedema and blood-brain barrier disruption
+              reported on human biopsy.
+            biological_scale: TISSUE
+            cell_types:
+            - preferred_term: astrocyte
+              term:
+                id: CL:0000127
+                label: astrocyte
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Cerebral Calcification
+        description: The calcified granulomas are what appears as hyperdense lesions on brain CT.
+      selected_evidence:
+        snippet: On computed tomography (CT), brain calcifications appear as small hyperdense lesions,
+          with or without enhancement after the administration of contrast material
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Links the pathological lesion to the radiological phenotype.
+    first_seen_at: '2026-11-16T20:46:18.206294+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      reference: PMID:38251334
+  6866550c2a9666bb31695128a92cdf9cc7ae3d6ab90d68dc2f2386e6bb8a4b89:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Residual Parenchymal Calcification
+            description: Calcified granulomas persist in the brain parenchyma for life and act as chronic
+              epileptogenic foci, with perilesional gliosis, oedema and blood-brain barrier disruption
+              reported on human biopsy.
+            biological_scale: TISSUE
+            cell_types:
+            - preferred_term: astrocyte
+              term:
+                id: CL:0000127
+                label: astrocyte
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Headache
+        description: Calcified NCC has been associated with headache, proposed to follow remodeling of
+          the calcification and release of antigen remnants into the parenchyma.
+      selected_evidence:
+        snippet: The association between the presence of calcified NCC and primary headache has also been
+          suggested, likely as a consequence of the remodeling process of calcification and the release
+          of antigen remnants in the brain parenchyma
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/2
+      evidence_path: /pathophysiology/2/downstream/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: The authors state the proposed mechanism as a suggestion, so this edge records a proposed
+        rather than established causal link.
+    first_seen_at: '2026-11-16T20:46:18.324430+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/2
+      evidence_path: /pathophysiology/2/downstream/2/evidence/0
+      reference: PMID:38251334
+  5926d19ad6e360cd85c29a657b063ff8462d53201bdf9e301576c4df922f1d6e:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /pathophysiology/3
+          value:
+            name: Extraparenchymal Cyst Burden with Impaired CSF Flow
+            description: 'In the ventricles and subarachnoid cisterns, two mechanisms impair CSF flow:
+              inflammation once the immune system recognizes cyst antigens (arachnoiditis, basal fibrosis,
+              ependymitis), and direct mechanical obstruction by the cysts themselves, which can cause
+              hydrocephalus even without inflammation.'
+            biological_scale: ORGANISM
+            cell_types:
+            - preferred_term: ependymal cell
+              term:
+                id: CL:0000065
+                label: ependymal cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hydrocephalus
+        description: Impaired CSF flow accumulates CSF in the ventricles.
+      selected_evidence:
+        snippet: disturb the CSF flow (either by fibrosis in the subarachnoid cisterns or ependymitis
+          within the ventricles), leading to hydrocephalus
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3/downstream/0
+      evidence_path: /pathophysiology/3/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/3
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names the CSF-flow disturbance as the immediate cause of hydrocephalus.
+    first_seen_at: '2026-11-16T20:46:18.404261+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3/downstream/0
+      evidence_path: /pathophysiology/3/downstream/0/evidence/0
+      reference: PMID:38535559
+  faf56510c3cda3466931b05cd79eed6b6350efc4d4e5f2850098c2423db39271:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Extraparenchymal Cyst Burden with Impaired CSF Flow
+        description: 'In the ventricles and subarachnoid cisterns, two mechanisms impair CSF flow: inflammation
+          once the immune system recognizes cyst antigens (arachnoiditis, basal fibrosis, ependymitis),
+          and direct mechanical obstruction by the cysts themselves, which can cause hydrocephalus even
+          without inflammation.'
+        biological_scale: ORGANISM
+        cell_types:
+        - preferred_term: ependymal cell
+          term:
+            id: CL:0000065
+            label: ependymal cell
+      selected_evidence:
+        snippet: the cysts themselves may obstruct the CSF flow in the narrow spaces of the ventricles
+          and manifest in hydrocephalus even in the absence of inflammation
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes mechanical obstruction as sufficient on its own, which is why this node
+        carries both mechanisms rather than only the inflammatory one.
+    first_seen_at: '2026-11-16T20:46:18.404085+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/1
+      reference: PMID:38535559
+  c893eec1bd2e84ff02ef5476069956e622f244cbcb2ff882e7ac0518224f8ecd:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Extraparenchymal Cyst Burden with Impaired CSF Flow
+        description: 'In the ventricles and subarachnoid cisterns, two mechanisms impair CSF flow: inflammation
+          once the immune system recognizes cyst antigens (arachnoiditis, basal fibrosis, ependymitis),
+          and direct mechanical obstruction by the cysts themselves, which can cause hydrocephalus even
+          without inflammation.'
+        biological_scale: ORGANISM
+        cell_types:
+        - preferred_term: ependymal cell
+          term:
+            id: CL:0000065
+            label: ependymal cell
+      selected_evidence:
+        snippet: Inflammation and mechanical obstruction are the two mechanisms underlying hydrocephalus
+          in NCC. Inflammation within the basal subarachnoid space impairs the normal CSF flow, resulting
+          in the accumulation of CSF in the ventricles
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: States both mechanisms and spells out the inflammatory one.
+    first_seen_at: '2026-11-16T20:46:18.403290+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/0
+      reference: PMID:38535559
+  8b1f9625cbb80c2dfeaaedab8cd9dea69d91c875656447f2df92d30be39c8b89:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Seizures
+        category: Neurologic
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Seizure
+          term:
+            id: HP:0001250
+            label: Seizure
+      selected_evidence:
+        snippet: Seizures were reported in 97.7% of cases
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:41403530
+      reference_title: 'Clinical spectrum of neurocysticercosis: A hospital-based study.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Seizures are the predominant manifestation of symptomatic neurocysticercosis, reported
+        in 97.7% of a hospital-based NCC cohort. The band is set to FREQUENT (rather than VERY_FREQUENT)
+        as a conservative whole-disease estimate, since this entry spans taeniasis and cysticercosis and
+        the 97.7% figure derives from a selected symptomatic-NCC population.
+    first_seen_at: '2026-11-16T20:46:18.473740+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      reference: PMID:41403530
+  d3fa0a17200a41f46f2a8d8f6b6aea7bce407082b1700545ead061e805254c69:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Cerebral Calcification
+        category: Neurologic
+        phenotype_term:
+          preferred_term: Cerebral calcification
+          term:
+            id: HP:0002514
+            label: Cerebral calcification
+      selected_evidence:
+        snippet: Calcified lesions are the most frequent finding on brain CT in NCC cases from endemic
+          areas (between 10% and 20%), although many infected individuals are presumed to be asymptomatic
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'Establishes calcified lesions as the most frequent brain CT finding in NCC. `frequency`
+        is deliberately left unset: the bracketed 10-20% is attributed to a population-based CT study
+        of an endemic population, not to the fraction of NCC patients, and this cohort was selected for
+        calcified NCC so it cannot supply that fraction either.'
+    first_seen_at: '2026-11-16T20:46:18.564318+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      reference: PMID:38251334
+  700276f3c2c5ce4b85a06b1311c539bab0a60616d8d179459b7b95f605d5d6e4:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Seizures
+        category: Neurologic
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Seizure
+          term:
+            id: HP:0001250
+            label: Seizure
+      selected_evidence:
+        snippet: This disease is one of the main causes of epileptic seizures in many less developed countries
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      explanation: Neurocysticercosis is a major cause of seizures in endemic regions.
+    first_seen_at: '2026-11-16T20:46:18.527357+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/1
+      reference: PMID:12932389
+  081997c2366922002f5b2e48a81defe6f489e34f9353b8f95444dfe7f6612bf0:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Cerebral Calcification
+        category: Neurologic
+        phenotype_term:
+          preferred_term: Cerebral calcification
+          term:
+            id: HP:0002514
+            label: Cerebral calcification
+      selected_evidence:
+        snippet: 'Patients had a median number of three calcifications (IQR: 1-7), mostly located in the
+          frontal lobes (79%)'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes the radiological distribution of calcified NCC lesions in a 524-patient hospital
+        cohort, supporting the cerebral (rather than extracerebral) localization of the calcification
+        phenotype.
+    first_seen_at: '2026-11-16T20:46:18.640136+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/1
+      reference: PMID:38251334
+  2791758b7183d87603d6f6852e93fa76a256b4546a7e33d1b6b3b463f5bc27a0:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Hydrocephalus
+        category: Neurologic
+        phenotype_term:
+          preferred_term: Hydrocephalus
+          term:
+            id: HP:0000238
+            label: Hydrocephalus
+      selected_evidence:
+        snippet: Extraparenchymal NCC is commonly accompanied by raised intracranial hypertension due
+          to hydrocephalus, which is an emergency requiring cyst extirpation by surgical intervention
+          to relieve the symptoms
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes hydrocephalus as a common complication of extraparenchymal neurocysticercosis,
+        distinct from the parenchymal disease captured by the Seizures and Cerebral Calcification phenotypes.
+        No numeric frequency is quantified in this narrative review, so `frequency` is left unset rather
+        than assigning an unsupported band.
+    first_seen_at: '2026-11-16T20:46:18.640477+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/0
+      reference: PMID:38535559
+  22c2ba7598228105611ff08495ca7554784a390489a4324fe27e5c8060d67822:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Hydrocephalus
+        category: Neurologic
+        phenotype_term:
+          preferred_term: Hydrocephalus
+          term:
+            id: HP:0000238
+            label: Hydrocephalus
+      selected_evidence:
+        snippet: Inflammation and mechanical obstruction are the two mechanisms underlying hydrocephalus
+          in NCC
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: States the two proposed mechanisms (CSF-flow-impairing inflammation and direct cyst
+        obstruction of the ventricles) underlying the hydrocephalus phenotype in neurocysticercosis. The
+        mechanism itself is modeled in `pathophysiology#Extraparenchymal Cyst Burden with Impaired CSF
+        Flow`.
+    first_seen_at: '2026-11-16T20:46:18.730341+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/1
+      reference: PMID:38535559
+  f220c61209daeac1937424ec7aa771e137b0b35fc5ead5c13cd8eea69f42e45f:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Headache
+        category: Neurologic
+        phenotype_term:
+          preferred_term: Headache
+          term:
+            id: HP:0002315
+            label: Headache
+      selected_evidence:
+        snippet: When classified by the type of first symptom, most patients reported headache (273, 52.1%),
+          followed by seizures
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'Headache was the presenting symptom in 52.1% of this 524-patient cohort. `frequency`
+        is left unset for the same reason as Cerebral Calcification: the cohort is hospital-based and
+        selected for calcified NCC, so its symptom shares describe that subpopulation rather than taeniasis/cysticercosis
+        as a whole.'
+    first_seen_at: '2026-11-16T20:46:18.770124+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/0
+      reference: PMID:38251334
+  aa3fd700cc1f83d01d4cb11798f6cf2282f60e89c7e2d878948444c532a5ced5:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Antiparasitic therapy
+        description: Antiparasitic drugs are used to kill brain parasites in neurocysticercosis.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: antimicrobial agent therapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: albendazole
+            term:
+              id: CHEBI:16664
+              label: albendazole
+          - preferred_term: praziquantel
+            term:
+              id: CHEBI:45267
+              label: praziquantel
+      selected_evidence:
+        snippet: Available therapeutic measures include steroids, treatments for symptoms, surgery, and,
+          more controversially, antiparasitic drugs to kill brain parasites.
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      explanation: The abstract lists antiparasitic drugs among available treatments.
+    first_seen_at: '2026-11-16T20:46:18.864846+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/0
+      reference: PMID:12932389
+  65051109ebee1a638cb9c29bd831d32584a1c5659ccf034bb4dadd65fc169c52:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Headache
+        category: Neurologic
+        phenotype_term:
+          preferred_term: Headache
+          term:
+            id: HP:0002315
+            label: Headache
+      selected_evidence:
+        snippet: Of the 345 patients who reported headache as the first symptom, 126 received medical
+          care, 60 received emergency care, and 18 were hospitalized.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Records the care burden of the headache phenotype, establishing it as clinically consequential
+        rather than incidental.
+    first_seen_at: '2026-11-16T20:46:18.865302+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/1
+      reference: PMID:38251334
+  896277131c56874834a4c48eca5749ce0d78d7b5779c1b6b87bb447af003bba2:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Antiparasitic therapy
+        description: Antiparasitic drugs are used to kill brain parasites in neurocysticercosis.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: antimicrobial agent therapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: albendazole
+            term:
+              id: CHEBI:16664
+              label: albendazole
+          - preferred_term: praziquantel
+            term:
+              id: CHEBI:45267
+              label: praziquantel
+      selected_evidence:
+        snippet: The study demonstrates that the albendazole and praziquantel combination therapy is superior
+          in lesion resolution in pediatric neurocysticercosis
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39149676
+      reference_title: 'Effectiveness of the Antiparasitic Combination of Albendazole and Praziquantel
+        As Compared With Albendazole Monotherapy in the Treatment of Neurocysticercosis in Children: A
+        Systematic Review and Meta-Analysis.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names albendazole and praziquantel as the specific antiparasitic agents used in neurocysticercosis,
+        with a pediatric systematic review and meta-analysis finding the combination superior to albendazole
+        monotherapy.
+    first_seen_at: '2026-11-16T20:46:18.959654+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/1
+      reference: PMID:39149676
+  132dc732d48a5ae739cefcb481f5dc0860979a190efa029ae9f0521dd96c8627:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /treatments/0
+          value:
+            name: Antiparasitic therapy
+            description: Antiparasitic drugs are used to kill brain parasites in neurocysticercosis.
+            therapeutic_modality: SMALL_MOLECULE
+            treatment_term:
+              preferred_term: antimicrobial agent therapy
+              term:
+                id: NCIT:C15986
+                label: Pharmacotherapy
+              therapeutic_agent:
+              - preferred_term: albendazole
+                term:
+                  id: CHEBI:16664
+                  label: albendazole
+              - preferred_term: praziquantel
+                term:
+                  id: CHEBI:45267
+                  label: praziquantel
+          role: ancestor
+      assertion_type: TreatmentMechanismTarget
+      assertion:
+        target: Extraparenchymal Cyst Burden with Impaired CSF Flow
+        description: Albendazole and praziquantel kill the cysts, but both are markedly less active in
+          the extraparenchymal compartment than in parenchymal disease.
+      selected_evidence:
+        snippet: 'For medical treatment, two anthelmintics have proved effective since the 1980s: albendazole
+          and praziquantel. Their efficacy is similar, both being significantly more active in parenchymal
+          disease than in extraparenchymal disease.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/0/target_mechanisms/0
+      evidence_path: /treatments/0/target_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /treatments/0
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes both agents as acting on the cyst burden while recording the reduced activity
+        against the extraparenchymal cysts this node represents.
+    first_seen_at: '2026-11-16T20:46:19.013938+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/0/target_mechanisms/0
+      evidence_path: /treatments/0/target_mechanisms/0/evidence/0
+      reference: PMID:38535559
+  128e1680e32307ea899981eb467eea5f7338d004dc49b702caa8cc395d279d99:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context:
+        - path: /treatments/0
+          value:
+            name: Antiparasitic therapy
+            description: Antiparasitic drugs are used to kill brain parasites in neurocysticercosis.
+            therapeutic_modality: SMALL_MOLECULE
+            treatment_term:
+              preferred_term: antimicrobial agent therapy
+              term:
+                id: NCIT:C15986
+                label: Pharmacotherapy
+              therapeutic_agent:
+              - preferred_term: albendazole
+                term:
+                  id: CHEBI:16664
+                  label: albendazole
+              - preferred_term: praziquantel
+                term:
+                  id: CHEBI:45267
+                  label: praziquantel
+          role: ancestor
+      assertion_type: TreatmentMechanismTarget
+      assertion:
+        target: Cyst Degeneration and Perilesional Inflammation
+        description: Antiparasitic treatment is itself one of the two triggers of the inflammatory cyst-degeneration
+          node, which is why corticosteroids are co-administered.
+      selected_evidence:
+        snippet: The anthelminthic treatment may trigger the secretion of various antigens from the cysts,
+          eliciting inflammatory responses that determine the symptoms and can be fatal
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/0/target_mechanisms/1
+      evidence_path: /treatments/0/target_mechanisms/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /treatments/0
+    evidence_metadata:
+      reference: PMID:38535559
+      reference_title: Current Role of Surgery in the Treatment of Neurocysticercosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Records the edge as treatment-induced aggravation of this node rather than suppression
+        of it, which is the reason the same source requires combining anthelminthics with corticosteroids.
+    first_seen_at: '2026-11-16T20:46:19.126532+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/0/target_mechanisms/1
+      evidence_path: /treatments/0/target_mechanisms/1/evidence/0
+      reference: PMID:38535559
+  699a0c2fcdd89342cbf57322cc9db8440aede84c888e1629f44d5fed3f96908f:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Niclosamide (Taeniasis Treatment)
+        description: Intestinal anthelminthic used to treat adult tapeworm carriage (taeniasis) and interrupt
+          Taenia solium transmission to new intermediate hosts, distinct from the antiparasitic agents
+          used against tissue cysticercosis/neurocysticercosis above.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: niclosamide
+            term:
+              id: CHEBI:7553
+              label: niclosamide
+      selected_evidence:
+        snippet: Of 211 participants diagnosed with taeniasis, 188 provided a follow-up stool sample 30-days
+          after treatment and 141 were cured (treatment effectiveness 75.0%)
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39280880
+      reference_title: 'Mass chemotherapy with niclosamide for the control of Taenia solium: population-based
+        safety profile and treatment effectiveness.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: This study's own FINDINGS for single-dose niclosamide effectiveness against taeniasis,
+        measured by post-treatment stool sampling.
+    first_seen_at: '2026-11-16T20:46:19.126884+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/0
+      reference: PMID:39280880
+  535dd1aad453de8490bfa2c6740fc129bc86e68fcfdab07fdc7dd48c4b2bf714:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Niclosamide (Taeniasis Treatment)
+        description: Intestinal anthelminthic used to treat adult tapeworm carriage (taeniasis) and interrupt
+          Taenia solium transmission to new intermediate hosts, distinct from the antiparasitic agents
+          used against tissue cysticercosis/neurocysticercosis above.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: niclosamide
+            term:
+              id: CHEBI:7553
+              label: niclosamide
+      selected_evidence:
+        snippet: MDA with NSM is safe in Taenia solium endemic settings. However, the effectiveness following
+          one dose is lower than expected, which suggests additional treatment may be necessary to enhance
+          the infection control efforts.
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39280880
+      reference_title: 'Mass chemotherapy with niclosamide for the control of Taenia solium: population-based
+        safety profile and treatment effectiveness.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'The authors'' own INTERPRETATION. Recorded alongside the effectiveness figure because
+        it qualifies it: niclosamide''s safety in this setting is established, but a single dose underperforms
+        prior selective-chemotherapy estimates.'
+    first_seen_at: '2026-11-16T20:46:19.232802+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/1
+      reference: PMID:39280880
+  1e26929542b4499fa56b26403c6f6eac3a65a6549bfb4351d74ae7ba99901514:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Surgical management
+        description: Surgical interventions may be used in selected cases.
+        treatment_term:
+          preferred_term: Surgical Management
+          term:
+            id: NCIT:C16080
+            label: Surgical Management
+      selected_evidence:
+        snippet: Available therapeutic measures include steroids, treatments for symptoms, surgery, and,
+          more controversially, antiparasitic drugs to kill brain parasites.
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/2
+      evidence_path: /treatments/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:12932389
+      reference_title: Taenia solium cysticercosis.
+      explanation: The abstract includes surgery as a treatment option.
+    first_seen_at: '2026-11-16T20:46:19.358461+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/2
+      evidence_path: /treatments/2/evidence/0
+      reference: PMID:12932389
+  a2402eb51a14c0d372a4c897ba0ebb92765424c602d404a201779f374545e94d:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Niclosamide (Taeniasis Treatment)
+        description: Intestinal anthelminthic used to treat adult tapeworm carriage (taeniasis) and interrupt
+          Taenia solium transmission to new intermediate hosts, distinct from the antiparasitic agents
+          used against tissue cysticercosis/neurocysticercosis above.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: niclosamide
+            term:
+              id: CHEBI:7553
+              label: niclosamide
+      selected_evidence:
+        snippet: 988 (1.5%) reported experiencing at least one AE. Almost all AEs (99.2%) were of mild
+          intensity, with no severe AEs recorded.
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39280880
+      reference_title: 'Mass chemotherapy with niclosamide for the control of Taenia solium: population-based
+        safety profile and treatment effectiveness.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Quantifies the safety profile across 65,551 treated residents, supporting niclosamide's
+        suitability where undiagnosed NCC may be present.
+    first_seen_at: '2026-11-16T20:46:19.357603+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/2
+      reference: PMID:39280880
+  7e56f2749e80f849adb08d820c28d18c37f667743ed84ce3b46ec5e4f6ea86c1:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Viable cyst stage
+        notes: Larval cysts establish in the brain and are initially tolerated by the host.
+      selected_evidence:
+        snippet: Tapeworm larvae establish in the human brain initially as viable brain cysts causing
+          only minimal or no inflammation
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes the initial viable, minimally inflammatory cyst stage.
+    first_seen_at: '2026-11-16T20:46:19.429297+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/0
+      reference: PMID:38251334
+  0223f797d73a7846d0b39d2b434b78deaca4fd3956355d6e1a6a75f6fe22b658:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Cyst degeneration
+        notes: Natural evolution or antiparasitic treatment provokes a host inflammatory reaction that
+          degenerates and kills the cyst.
+      selected_evidence:
+        snippet: either by natural evolution or as a result of antiparasitic treatment, a strong host
+          inflammatory reaction leads to cyst degeneration and death
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/1
+      evidence_path: /progression/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes the inflammatory degenerative stage and its triggers.
+    first_seen_at: '2026-11-16T20:46:19.499006+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /progression/1
+      evidence_path: /progression/1/evidence/0
+      reference: PMID:38251334
+  8cc6377b3dd2091be916778252128dd8d919f9f6a5941e0a4c8b6e6d5762a7c0:
+    claim:
+      about:
+        disease:
+          name: Taeniasis/cysticercosis
+          disease_term:
+            term:
+              id: MONDO:0015484
+              label: cysticercosis
+            preferred_term: Cysticercosis
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Residual calcification
+        duration: Lifelong
+        notes: Some cysts disappear while others leave calcifications that persist and can act as seizure
+          foci.
+      selected_evidence:
+        snippet: calcifications persist in the host brain throughout life, remain as potential seizure
+          foci, and may predispose hosts to a chronic epileptic state
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/2
+      evidence_path: /progression/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38251334
+      reference_title: 'Calcified Neurocysticercosis: Demographic, Clinical, and Radiological Characteristics
+        of a Large Hospital-Based Patient Cohort.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes the lifelong calcified end stage.
+    first_seen_at: '2026-11-16T20:46:19.599089+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T22:04:36.392979+00:00'
+    active: true
+    active_as_of: '2026-11-16T22:04:36.392979+00:00'
+    occurrences:
+    - assertion_path: /progression/2
+      evidence_path: /progression/2/evidence/0
+      reference: PMID:38251334
+assessments:
+  b17bd89305f56bac4a06a6199853162306d86b08325f33b4e8cfd9096ef75efd:
+    input_sha256: 6a9c30fda780573e34ee475ee2b335efd693074df8410640b88a78cdda2a7467
+    configuration_sha256: 359e6ed839d9f68f85cf118eeecb56b22f82d0a5105897d92aa31be840c140c9
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:17.548954+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.0
+            PARTIAL: 0.06
+          confidence: 0.91
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.02
+            PARTIAL: 0.02
+          confidence: 0.94
+        /assertion/infectious_agent_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.01
+            PARTIAL: 0.01
+          confidence: 0.97
+        /assertion/infectious_agent_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.01
+            PARTIAL: 0.02
+          confidence: 0.96
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.08
+            PARTIAL: 0.36
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6247
+        output_tokens: 275
+      elapsed_seconds: 0.1637
+      request_sha256: 2e61e49ba3e16476392da6bfd074db1d743e8a262506d880934880e7b6dceb72
+      request_sha256s:
+      - 2e61e49ba3e16476392da6bfd074db1d743e8a262506d880934880e7b6dceb72
+  ed567686d94feb3b23dcd83886b9966303a04e1f1211a1c7ff13598c2c499050:
+    input_sha256: ac0293bfb599031db2fdcd5b37c3fb1a0ed37040c0010f706d090f47c47d8d0c
+    configuration_sha256: 26e6f1c474f4e1cb559f583568a1c8fdf6cd9a917b4011f0b1e322112df34cd2
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:17.550166+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.09
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.0
+            PARTIAL: 0.06
+          confidence: 0.91
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.13
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/life_cycle_stage_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.16
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/life_cycle_stage_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.18
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.11
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.05
+            PARTIAL: 0.37
+          confidence: 0.37
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7459
+        output_tokens: 324
+      elapsed_seconds: 0.1995
+      request_sha256: d363caf9bf1003387d86f1adf62ca3171a46cddc4b5b82aa52909a092c30fb3a
+      request_sha256s:
+      - d363caf9bf1003387d86f1adf62ca3171a46cddc4b5b82aa52909a092c30fb3a
+  444b0f0764028f2373a9840d80af1e6df683c71acb1f48cd5236361c45df1e1e:
+    input_sha256: 38dd5355aed070f05bd98c6fbece84e062267e42b2efa5b2d3232fb47e4ed662
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:17.956554+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.02
+            PARTIAL: 0.51
+          confidence: 0.26
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.01
+            PARTIAL: 0.03
+          confidence: 0.94
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.03
+            PARTIAL: 0.7
+          confidence: 0.55
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4320
+        output_tokens: 177
+      elapsed_seconds: 0.0715
+      request_sha256: e49536cbdd08e5a4d5b72901853d89cc1e4a9be0e6f2f5a7e0e9d8fb240c22b9
+      request_sha256s:
+      - e49536cbdd08e5a4d5b72901853d89cc1e4a9be0e6f2f5a7e0e9d8fb240c22b9
+  af2a7972b485d0918a130aca761dd4fb12b4d5b9758da4c3315b65839d5b40f4:
+    input_sha256: 90018114e76e791660763a945b1deeedc51965849c946cf3ce84c6121de8522b
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:17.944119+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.41
+            PARTIAL: 0.3
+          confidence: 0.11
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.41
+            PARTIAL: 0.32
+          confidence: 0.11
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.16
+            PARTIAL: 0.09
+          confidence: 0.62
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.13
+            PARTIAL: 0.48
+          confidence: 0.22
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4312
+        output_tokens: 182
+      elapsed_seconds: 0.0917
+      request_sha256: 6290833d0bfa36289257af33a60080a6df35e8b71e53df141e0a5e2d132449c4
+      request_sha256s:
+      - 6290833d0bfa36289257af33a60080a6df35e8b71e53df141e0a5e2d132449c4
+  9d6ad0f2c4e0de57f3ae10736fc5e9ce54ce32ea4dbbc06d1b5251c658e56f1f:
+    input_sha256: 195bc360324d246a65863a46b042673de264b459274bd84297a8c81b44119a7e
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:17.944821+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.32
+            PARTIAL: 0.35
+          confidence: 0.02
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.33
+            PARTIAL: 0.33
+          confidence: 0.01
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.16
+            PARTIAL: 0.1
+          confidence: 0.61
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.19
+            PARTIAL: 0.46
+          confidence: 0.19
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4306
+        output_tokens: 177
+      elapsed_seconds: 0.1028
+      request_sha256: 9962a9ee1a74e09d93aa828b8a43e5a410a25583263f9e78b992f675112da813
+      request_sha256s:
+      - 9962a9ee1a74e09d93aa828b8a43e5a410a25583263f9e78b992f675112da813
+  922bc9dca39373475b37e96a234d39beba0b33db63a84b5f74e77aad7024083a:
+    input_sha256: 59ab72c3aeb936c12f77e4b23ee66fa899079f3e9cd94d8882593d5b63d5b83e
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:17.956848+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.01
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.01
+            PARTIAL: 0.17
+          confidence: 0.73
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.02
+            PARTIAL: 0.72
+          confidence: 0.58
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4323
+        output_tokens: 177
+      elapsed_seconds: 0.0915
+      request_sha256: f47bde49614c34da10b6116bc476d3c65fcd2fb6e0bc1e64c7c587788a167f55
+      request_sha256s:
+      - f47bde49614c34da10b6116bc476d3c65fcd2fb6e0bc1e64c7c587788a167f55
+  381b77001855e926de1af7d281eb2836a908f47fa4af263a1bb952237b043578:
+    input_sha256: 48e063501c8a669925687ebac1392ae24d9a4a0304be63a9b5151482f0d64f97
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.049571+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.14
+            PARTIAL: 0.83
+          confidence: 0.74
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.01
+            PARTIAL: 0.03
+          confidence: 0.94
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.27
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.12
+            PARTIAL: 0.85
+          confidence: 0.77
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.03
+            PARTIAL: 0.15
+          confidence: 0.73
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5307
+        output_tokens: 224
+      elapsed_seconds: 0.1029
+      request_sha256: 19e0be996ffd5f8da3c689433d10efee4e9b9c261446a24cd59333fe0a9550b7
+      request_sha256s:
+      - 19e0be996ffd5f8da3c689433d10efee4e9b9c261446a24cd59333fe0a9550b7
+  e62822ac91f950760810f9af34454411ff419b575255e1118f6d25e6516855f7:
+    input_sha256: 3b351f3e897442620e0ae15629b4c3a84f6a538832654b2110fed0693d194ac0
+    configuration_sha256: 8ce7b59b258a2eddb1634e9ea6a1cbac86933ac0e5a36c137c4fd90b8e5ba3f0
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.073999+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.02
+            PARTIAL: 0.72
+          confidence: 0.58
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.01
+            PARTIAL: 0.17
+          confidence: 0.73
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.03
+            PARTIAL: 0.46
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.02
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.0
+            PARTIAL: 0.03
+          confidence: 0.96
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8809
+        output_tokens: 386
+      elapsed_seconds: 0.0937
+      request_sha256: 88dae3ff22f68ac4a47c2972d28a0955f94489f96b3d9415337a97aeabb0d3b7
+      request_sha256s:
+      - 88dae3ff22f68ac4a47c2972d28a0955f94489f96b3d9415337a97aeabb0d3b7
+  7bbe29fe11b6af68cad60d45973949fb185b01a119394106654dd0e4a2c9eed2:
+    input_sha256: ed848b7d08c2c44e3b65dcffb8a005f4dedf557a42dccc5c659b6200c0462424
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.036777+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4266
+        output_tokens: 175
+      elapsed_seconds: 0.1312
+      request_sha256: cd6dade887fb8d3f88efa89ecf1fb7c40f891015865151ed06d94ef27a64c7ea
+      request_sha256s:
+      - cd6dade887fb8d3f88efa89ecf1fb7c40f891015865151ed06d94ef27a64c7ea
+  f1338f4ac332d9c24d4163c4e1d070bb863900dd9d4a6559d552e18ba37c023a:
+    input_sha256: f2b236fd5ad9f72ade501019e3f239811bd623a18a76ca85ee50e4fa3767f6a4
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.073630+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.07
+            PARTIAL: 0.88
+          confidence: 0.82
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.02
+            PARTIAL: 0.14
+          confidence: 0.76
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.09
+            PARTIAL: 0.7
+          confidence: 0.55
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.07
+            PARTIAL: 0.87
+          confidence: 0.8
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.08
+            PARTIAL: 0.25
+          confidence: 0.5
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5322
+        output_tokens: 224
+      elapsed_seconds: 0.131
+      request_sha256: 6c6303880cd226fea57e3671d22e08a3ab71ced9287ee745add4733288776dbe
+      request_sha256s:
+      - 6c6303880cd226fea57e3671d22e08a3ab71ced9287ee745add4733288776dbe
+  9ca2b5e192d110c81a209c45c9fbf907f3a7c9cfb7066f47c97d5747b417374e:
+    input_sha256: 98e5bbf0bd0a8ffe1761d8864a467d1d7f118962dbf14970fbef45ed860abdfd
+    configuration_sha256: 87bb0756a877864253c4c79dfa96471d9cd466d64af8929f5d275ac7e81e75a8
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.205744+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.03
+            PARTIAL: 0.86
+          confidence: 0.79
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.02
+            PARTIAL: 0.24
+          confidence: 0.61
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.01
+            PARTIAL: 0.13
+          confidence: 0.79
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.03
+            PARTIAL: 0.86
+          confidence: 0.79
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.02
+            PARTIAL: 0.06
+          confidence: 0.88
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.71
+            PARTIAL: 0.26
+          confidence: 0.56
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.59
+            PARTIAL: 0.37
+          confidence: 0.38
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7584
+        output_tokens: 330
+      elapsed_seconds: 0.0922
+      request_sha256: 5539e63bd950ccdc6033c74c8b2e11ae3d83ad4181571cedf982cbb5d517e77a
+      request_sha256s:
+      - 5539e63bd950ccdc6033c74c8b2e11ae3d83ad4181571cedf982cbb5d517e77a
+  ff8288341cf13110883e493f594a15e815f14bb8e9998d83e0d9723406f0a12f:
+    input_sha256: 0154d929b197c0f71bc7e974e5525a72edbd575833b756e0b24c4ad3eb916514
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.169476+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.08
+            PARTIAL: 0.43
+          confidence: 0.24
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.05
+            PARTIAL: 0.31
+          confidence: 0.46
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.03
+            PARTIAL: 0.19
+          confidence: 0.67
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.05
+            PARTIAL: 0.56
+          confidence: 0.34
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.34
+            PARTIAL: 0.35
+          confidence: 0.02
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5388
+        output_tokens: 223
+      elapsed_seconds: 0.1534
+      request_sha256: 320a04ab89114d434915013c7340e9e0b683c37def096d5391e75a74ce552f61
+      request_sha256s:
+      - 320a04ab89114d434915013c7340e9e0b683c37def096d5391e75a74ce552f61
+  e5ed06eb92e123027fc37207db0cbbd7410a3d03000276fe693226b8824a89a1:
+    input_sha256: 2aa13170cb14c1088e13eabc4236ed34794cf404e1d94884e7b41f9879699501
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.228025+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.13
+            PARTIAL: 0.7
+          confidence: 0.55
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.09
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.34
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.12
+            PARTIAL: 0.73
+          confidence: 0.6
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.09
+            PARTIAL: 0.35
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5406
+        output_tokens: 225
+      elapsed_seconds: 0.0942
+      request_sha256: df867299c04ae202eeea034e4c783a263ee3c196c5427c176dd691726b32e3da
+      request_sha256s:
+      - df867299c04ae202eeea034e4c783a263ee3c196c5427c176dd691726b32e3da
+  7d8133d0d52210cb31b3ff0a405dc1b7e05dbfb69cdf75c73222e081e8607f60:
+    input_sha256: 781a81e89823dbf1e44e0517c914825e672c217b3fe9e491c6620be4d3739ef1
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.206294+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.06
+            PARTIAL: 0.2
+          confidence: 0.61
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.14
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.04
+            PARTIAL: 0.1
+          confidence: 0.79
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.27
+            PARTIAL: 0.28
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5388
+        output_tokens: 222
+      elapsed_seconds: 0.1167
+      request_sha256: ae39c79d21bf5aeebfe0d50ca0fd9ba186a17aa502dadf82f8ddf41c0e4baec7
+      request_sha256s:
+      - ae39c79d21bf5aeebfe0d50ca0fd9ba186a17aa502dadf82f8ddf41c0e4baec7
+  bc28cc93a1ff92b386befcf0b8ce41533c0ca48859d6955a9a7c2eb64417a876:
+    input_sha256: 6866550c2a9666bb31695128a92cdf9cc7ae3d6ab90d68dc2f2386e6bb8a4b89
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.324430+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.02
+            PARTIAL: 0.14
+          confidence: 0.76
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.22
+            PARTIAL: 0.25
+          confidence: 0.3
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5408
+        output_tokens: 221
+      elapsed_seconds: 0.1183
+      request_sha256: 5923540d1be8fb9c91630955201abb6ccaa3f243c36160a401b56609df4d387c
+      request_sha256s:
+      - 5923540d1be8fb9c91630955201abb6ccaa3f243c36160a401b56609df4d387c
+  62a1857765f8a07d2ef8c44efc4bf4eb51388e995a78655750e04f96ea4d8b6f:
+    input_sha256: 5926d19ad6e360cd85c29a657b063ff8462d53201bdf9e301576c4df922f1d6e
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.404261+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.07
+            PARTIAL: 0.13
+          confidence: 0.7
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.07
+            PARTIAL: 0.27
+          confidence: 0.49
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.03
+            PARTIAL: 0.05
+          confidence: 0.88
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.05
+            PARTIAL: 0.14
+          confidence: 0.72
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.05
+            PARTIAL: 0.14
+          confidence: 0.72
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5426
+        output_tokens: 221
+      elapsed_seconds: 0.0888
+      request_sha256: aa9ff50c7e585a888478e21f1c74cb63a94e96a200596656baadf1a578b90816
+      request_sha256s:
+      - aa9ff50c7e585a888478e21f1c74cb63a94e96a200596656baadf1a578b90816
+  51b0e0a05ed40a040221f61cd8c914ed81af133ac382f2c7c28b88f90799760c:
+    input_sha256: faf56510c3cda3466931b05cd79eed6b6350efc4d4e5f2850098c2423db39271
+    configuration_sha256: 87bb0756a877864253c4c79dfa96471d9cd466d64af8929f5d275ac7e81e75a8
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.404085+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.01
+            PARTIAL: 0.81
+          confidence: 0.72
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.02
+            PARTIAL: 0.18
+          confidence: 0.7
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.05
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.01
+            PARTIAL: 0.77
+          confidence: 0.66
+        /assertion/biological_scale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.62
+            PARTIAL: 0.14
+          confidence: 0.43
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.5
+            PARTIAL: 0.38
+          confidence: 0.25
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.61
+            PARTIAL: 0.33
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7616
+        output_tokens: 334
+      elapsed_seconds: 0.1148
+      request_sha256: 4b47e6b72afc6fcafb8f39bc63bf427b14d2e0cef05b0f613d9d47e738cf52a2
+      request_sha256s:
+      - 4b47e6b72afc6fcafb8f39bc63bf427b14d2e0cef05b0f613d9d47e738cf52a2
+  a22ba7f4250e3d23296205484562090e96a9afdc5cb1b853dacdb2584f185993:
+    input_sha256: c893eec1bd2e84ff02ef5476069956e622f244cbcb2ff882e7ac0518224f8ecd
+    configuration_sha256: 87bb0756a877864253c4c79dfa96471d9cd466d64af8929f5d275ac7e81e75a8
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.403290+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.01
+            PARTIAL: 0.72
+          confidence: 0.58
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.0
+            PARTIAL: 0.03
+          confidence: 0.96
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.04
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.01
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/biological_scale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.66
+            PARTIAL: 0.14
+          confidence: 0.49
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.28
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.28
+            PARTIAL: 0.55
+          confidence: 0.33
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7634
+        output_tokens: 330
+      elapsed_seconds: 0.1599
+      request_sha256: e6a05829439f8919351b1bfce9c31af2f8444908f53811e753babe7d27c703f7
+      request_sha256s:
+      - e6a05829439f8919351b1bfce9c31af2f8444908f53811e753babe7d27c703f7
+  f3dcb80593c6a7193ccc79f2c2c1399af3e5de4b3c3a6396c17cee046543bd6e:
+    input_sha256: 8b1f9625cbb80c2dfeaaedab8cd9dea69d91c875656447f2df92d30be39c8b89
+    configuration_sha256: 8a0c861cbce6c6178c46ecfbd60f2c2b224c41e4731dbd7b40259bbc7bab6f01
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.473740+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.03
+            PARTIAL: 0.18
+          confidence: 0.68
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.06
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.12
+            PARTIAL: 0.24
+          confidence: 0.46
+        /assertion/frequency:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.91
+            PARTIAL: 0.01
+          confidence: 0.86
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.02
+            PARTIAL: 0.07
+          confidence: 0.86
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.02
+            PARTIAL: 0.09
+          confidence: 0.83
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7234
+        output_tokens: 320
+      elapsed_seconds: 0.0889
+      request_sha256: 2b627f1de7fabe79800c41ffbafccdc799db2cd96e0dd162d6a5e283a640c378
+      request_sha256s:
+      - 2b627f1de7fabe79800c41ffbafccdc799db2cd96e0dd162d6a5e283a640c378
+  7dd82d81845bc8fa51c27b4024b9f223c2db67b795eb6f1d2dceed32ee25bb8d:
+    input_sha256: d3fa0a17200a41f46f2a8d8f6b6aea7bce407082b1700545ead061e805254c69
+    configuration_sha256: 5bb87c499eed9c982aeb5a3f79134bd5c52e8eeb767166d9a866faf816020085
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.564318+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.01
+            PARTIAL: 0.13
+          confidence: 0.79
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.01
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.11
+            PARTIAL: 0.23
+          confidence: 0.49
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.01
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6241
+        output_tokens: 271
+      elapsed_seconds: 0.1188
+      request_sha256: c3e5689829d7795b3cd60d6baf529836026b069f2a810ed7d56a031c4ac09d1a
+      request_sha256s:
+      - c3e5689829d7795b3cd60d6baf529836026b069f2a810ed7d56a031c4ac09d1a
+  50eae896c8b963a6c23f397f17969b97a8a25daf0dd2e5ae701c784a63e64bd8:
+    input_sha256: 700276f3c2c5ce4b85a06b1311c539bab0a60616d8d179459b7b95f605d5d6e4
+    configuration_sha256: 8a0c861cbce6c6178c46ecfbd60f2c2b224c41e4731dbd7b40259bbc7bab6f01
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.527357+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.01
+            PARTIAL: 0.22
+          confidence: 0.66
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.03
+            PARTIAL: 0.29
+          confidence: 0.52
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.09
+            PARTIAL: 0.18
+          confidence: 0.6
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.05
+            PARTIAL: 0.85
+          confidence: 0.77
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.02
+            PARTIAL: 0.11
+          confidence: 0.8
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7239
+        output_tokens: 317
+      elapsed_seconds: 0.1618
+      request_sha256: 9431a1b3217bfc22302f309227f3e5718e50a257ad6f687d74411a350165afb4
+      request_sha256s:
+      - 9431a1b3217bfc22302f309227f3e5718e50a257ad6f687d74411a350165afb4
+  1edd53ee2416c05d8eb11f0da13daaba8a6e3e98c4ce0f337ada83dea8fc6737:
+    input_sha256: 081997c2366922002f5b2e48a81defe6f489e34f9353b8f95444dfe7f6612bf0
+    configuration_sha256: 5bb87c499eed9c982aeb5a3f79134bd5c52e8eeb767166d9a866faf816020085
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.640136+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.04
+            PARTIAL: 0.46
+          confidence: 0.25
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.05
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.03
+            PARTIAL: 0.16
+          confidence: 0.72
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.08
+            PARTIAL: 0.23
+          confidence: 0.53
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.03
+            PARTIAL: 0.16
+          confidence: 0.72
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.03
+            PARTIAL: 0.17
+          confidence: 0.7
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6231
+        output_tokens: 272
+      elapsed_seconds: 0.1231
+      request_sha256: e1be13221e6732989ad2acc0aaa20338111fc5611c553f01ca678dd31a490813
+      request_sha256s:
+      - e1be13221e6732989ad2acc0aaa20338111fc5611c553f01ca678dd31a490813
+  b4b2f89cdfb0cb5697be5e91bbf50a5571d4b8671d5fb8c714f450a089881d18:
+    input_sha256: 2791758b7183d87603d6f6852e93fa76a256b4546a7e33d1b6b3b463f5bc27a0
+    configuration_sha256: 5bb87c499eed9c982aeb5a3f79134bd5c52e8eeb767166d9a866faf816020085
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.640477+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.11
+            PARTIAL: 0.16
+          confidence: 0.6
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6239
+        output_tokens: 271
+      elapsed_seconds: 0.1226
+      request_sha256: 5d8aad4fc1778318594c8fa9528de1005ba71f4ac86fbecbb793b99e305d6775
+      request_sha256s:
+      - 5d8aad4fc1778318594c8fa9528de1005ba71f4ac86fbecbb793b99e305d6775
+  e5231f9a65c031a85504d7eca863688e62f8fbdb7342fe2b7882712f3131a3d6:
+    input_sha256: 22c2ba7598228105611ff08495ca7554784a390489a4324fe27e5c8060d67822
+    configuration_sha256: 5bb87c499eed9c982aeb5a3f79134bd5c52e8eeb767166d9a866faf816020085
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.730341+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.03
+            PARTIAL: 0.13
+          confidence: 0.76
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.02
+            PARTIAL: 0.07
+          confidence: 0.86
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.23
+            PARTIAL: 0.28
+          confidence: 0.24
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.03
+            PARTIAL: 0.1
+          confidence: 0.8
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.03
+            PARTIAL: 0.11
+          confidence: 0.79
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6216
+        output_tokens: 271
+      elapsed_seconds: 0.1737
+      request_sha256: 96b0b0181e961ef123fd1c97088c0d7e013b9112d5fd8df2932be7980cee1f90
+      request_sha256s:
+      - 96b0b0181e961ef123fd1c97088c0d7e013b9112d5fd8df2932be7980cee1f90
+  311aac985225d58bf688518cc9b13bbeb2bc226494ab7051afe29b2f119175b3:
+    input_sha256: f220c61209daeac1937424ec7aa771e137b0b35fc5ead5c13cd8eea69f42e45f
+    configuration_sha256: 5bb87c499eed9c982aeb5a3f79134bd5c52e8eeb767166d9a866faf816020085
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.770124+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.03
+            PARTIAL: 0.31
+          confidence: 0.49
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.05
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.02
+            PARTIAL: 0.14
+          confidence: 0.76
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.08
+            PARTIAL: 0.3
+          confidence: 0.43
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.02
+            PARTIAL: 0.12
+          confidence: 0.79
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.01
+            PARTIAL: 0.14
+          confidence: 0.77
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6219
+        output_tokens: 272
+      elapsed_seconds: 0.1873
+      request_sha256: 7206a18b9409abc27a6456aff7d7589f9fe18d98936f9415ecd2ec3c34908215
+      request_sha256s:
+      - 7206a18b9409abc27a6456aff7d7589f9fe18d98936f9415ecd2ec3c34908215
+  1faec45817f7a57305365a678af19fb4c9bc9d270241f251ee84d3dec1c5978f:
+    input_sha256: aa3fd700cc1f83d01d4cb11798f6cf2282f60e89c7e2d878948444c532a5ced5
+    configuration_sha256: 9a6db956b0d156b7e37facf5eca876429a5083b0f02a72037c4c84f883359bee
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.864846+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.03
+            PARTIAL: 0.7
+          confidence: 0.55
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.01
+            PARTIAL: 0.14
+          confidence: 0.77
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.01
+            PARTIAL: 0.22
+          confidence: 0.66
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.01
+            PARTIAL: 0.22
+          confidence: 0.66
+        /assertion/therapeutic_modality:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.1
+            PARTIAL: 0.38
+          confidence: 0.28
+        /assertion/treatment_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.37
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/treatment_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.29
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.24
+            PARTIAL: 0.68
+          confidence: 0.52
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.36
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/treatment_term/therapeutic_agent/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.33
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/treatment_term/therapeutic_agent/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.43
+            PARTIAL: 0.45
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 11670
+        output_tokens: 557
+      elapsed_seconds: 0.1254
+      request_sha256: ec00d78221f24e0c68b85c8c92e26c735a518868eca5602f7f5792d83a75de63
+      request_sha256s:
+      - ec00d78221f24e0c68b85c8c92e26c735a518868eca5602f7f5792d83a75de63
+  a3ad20ee4e7370b5cc224475da8ab08e307190f85bc7c528fb2f5f9b10f77c0a:
+    input_sha256: 65051109ebee1a638cb9c29bd831d32584a1c5659ccf034bb4dadd65fc169c52
+    configuration_sha256: 5bb87c499eed9c982aeb5a3f79134bd5c52e8eeb767166d9a866faf816020085
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.865302+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.25
+            PARTIAL: 0.55
+          confidence: 0.33
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.32
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.08
+            PARTIAL: 0.32
+          confidence: 0.4
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.21
+            PARTIAL: 0.37
+          confidence: 0.13
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.08
+            PARTIAL: 0.21
+          confidence: 0.56
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.11
+            PARTIAL: 0.37
+          confidence: 0.28
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6229
+        output_tokens: 273
+      elapsed_seconds: 0.1469
+      request_sha256: 31fb54d906bab408c740fd0f5a0573952791692a830a62f20e590384b43f2fac
+      request_sha256s:
+      - 31fb54d906bab408c740fd0f5a0573952791692a830a62f20e590384b43f2fac
+  e1e187068426549b90721dea9974fe8e1e193ff4adf88da7a4255a5722ceca9e:
+    input_sha256: 896277131c56874834a4c48eca5749ce0d78d7b5779c1b6b87bb447af003bba2
+    configuration_sha256: 9a6db956b0d156b7e37facf5eca876429a5083b0f02a72037c4c84f883359bee
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:18.959654+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.04
+            PARTIAL: 0.39
+          confidence: 0.35
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.02
+            PARTIAL: 0.13
+          confidence: 0.77
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.08
+            PARTIAL: 0.36
+          confidence: 0.34
+        /assertion/therapeutic_modality:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.06
+            PARTIAL: 0.17
+          confidence: 0.66
+        /assertion/treatment_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.41
+            PARTIAL: 0.34
+          confidence: 0.11
+        /assertion/treatment_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.28
+            PARTIAL: 0.34
+          confidence: 0.07
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.01
+            PARTIAL: 0.06
+          confidence: 0.89
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/treatment_term/therapeutic_agent/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.03
+            PARTIAL: 0.08
+          confidence: 0.83
+        /assertion/treatment_term/therapeutic_agent/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.06
+            PARTIAL: 0.07
+          confidence: 0.8
+      model: jev-1.13.0
+      usage:
+        input_tokens: 11666
+        output_tokens: 553
+      elapsed_seconds: 0.2115
+      request_sha256: 93b5050ce0f069c0237e850b95575383d513816e5cf20940a4e6d6929ed30868
+      request_sha256s:
+      - 93b5050ce0f069c0237e850b95575383d513816e5cf20940a4e6d6929ed30868
+  c2595d4aeb360bd7d2222a0bf2ba485070a52467454a9f02cdaa5acbc4b9642c:
+    input_sha256: 132dc732d48a5ae739cefcb481f5dc0860979a190efa029ae9f0521dd96c8627
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.013938+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.09
+            PARTIAL: 0.43
+          confidence: 0.22
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.02
+            PARTIAL: 0.2
+          confidence: 0.67
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.09
+            PARTIAL: 0.3
+          confidence: 0.42
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.07
+            PARTIAL: 0.31
+          confidence: 0.43
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.08
+            PARTIAL: 0.15
+          confidence: 0.66
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5518
+        output_tokens: 221
+      elapsed_seconds: 0.2132
+      request_sha256: eeba43702f13ba5007d2de44e6a4d44b4cd68cd343b978ffaddfa071ccfef44c
+      request_sha256s:
+      - eeba43702f13ba5007d2de44e6a4d44b4cd68cd343b978ffaddfa071ccfef44c
+  d063cc9c5ba3cb3d77995b4b331c7ef7b36cc0b759477af6689e588c7c2667f9:
+    input_sha256: 128e1680e32307ea899981eb467eea5f7338d004dc49b702caa8cc395d279d99
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.126532+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.02
+            PARTIAL: 0.17
+          confidence: 0.72
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.02
+            PARTIAL: 0.16
+          confidence: 0.73
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.01
+            PARTIAL: 0.2
+          confidence: 0.68
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.15
+            PARTIAL: 0.22
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5491
+        output_tokens: 221
+      elapsed_seconds: 0.1057
+      request_sha256: df9e4cd891b48e339089564caff07e6e1323946c156d855ecca371591d27a2ac
+      request_sha256s:
+      - df9e4cd891b48e339089564caff07e6e1323946c156d855ecca371591d27a2ac
+  2750236cd47fe4696b937fa0a623eda8d20f459c77f94d11d049731cf7828efd:
+    input_sha256: 699a0c2fcdd89342cbf57322cc9db8440aede84c888e1629f44d5fed3f96908f
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.126884+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.6
+            PARTIAL: 0.23
+          confidence: 0.4
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.73
+            PARTIAL: 0.17
+          confidence: 0.6
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.27
+            PARTIAL: 0.3
+          confidence: 0.14
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.42
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/therapeutic_modality:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.65
+            PARTIAL: 0.22
+          confidence: 0.48
+        /assertion/treatment_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.3
+            PARTIAL: 0.26
+          confidence: 0.16
+        /assertion/treatment_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.33
+            PARTIAL: 0.29
+          confidence: 0.07
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.32
+            PARTIAL: 0.31
+          confidence: 0.06
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.42
+            PARTIAL: 0.35
+          confidence: 0.13
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9730
+        output_tokens: 449
+      elapsed_seconds: 0.1673
+      request_sha256: 508ac170d4a423e2b41471fe47a6a530255b1c6d699afe08c61904f5a1babe6e
+      request_sha256s:
+      - 508ac170d4a423e2b41471fe47a6a530255b1c6d699afe08c61904f5a1babe6e
+  11d0f0b11e6b359a0d0628f91ddd7654ee51e30a705f1b75f78f1ef8b6e1f0f1:
+    input_sha256: 535dd1aad453de8490bfa2c6740fc129bc86e68fcfdab07fdc7dd48c4b2bf714
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.232802+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.66
+            PARTIAL: 0.28
+          confidence: 0.49
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.41
+            PARTIAL: 0.37
+          confidence: 0.11
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.66
+            PARTIAL: 0.25
+          confidence: 0.49
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.7
+            PARTIAL: 0.27
+          confidence: 0.55
+        /assertion/therapeutic_modality:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.79
+            PARTIAL: 0.13
+          confidence: 0.68
+        /assertion/treatment_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.6
+            PARTIAL: 0.27
+          confidence: 0.4
+        /assertion/treatment_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.71
+            PARTIAL: 0.24
+          confidence: 0.56
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.6
+            PARTIAL: 0.24
+          confidence: 0.4
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.66
+            PARTIAL: 0.24
+          confidence: 0.49
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9725
+        output_tokens: 463
+      elapsed_seconds: 0.1882
+      request_sha256: ea57093a9ed17e3bd379175c90cecaf563c13ae1c160f79d9fb5104cacb27d37
+      request_sha256s:
+      - ea57093a9ed17e3bd379175c90cecaf563c13ae1c160f79d9fb5104cacb27d37
+  3111b0817a1eab8734856a58892c021dc4f4e43b2c8b83f555c341c60b4286ae:
+    input_sha256: 1e26929542b4499fa56b26403c6f6eac3a65a6549bfb4351d74ae7ba99901514
+    configuration_sha256: 4e0128940c04c99abb63d3cc1543c72da5c21ffca8280ae88386308d7eb1209e
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.358461+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.02
+            PARTIAL: 0.28
+          confidence: 0.55
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.01
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.03
+            PARTIAL: 0.31
+          confidence: 0.49
+        /assertion/treatment_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.0
+            PARTIAL: 0.09
+          confidence: 0.86
+        /assertion/treatment_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.0
+            PARTIAL: 0.08
+          confidence: 0.88
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6233
+        output_tokens: 273
+      elapsed_seconds: 0.1685
+      request_sha256: 497f8b1646eefde52598fe475803ab3ec4256ea862fabdcb69a5fbea852d3b99
+      request_sha256s:
+      - 497f8b1646eefde52598fe475803ab3ec4256ea862fabdcb69a5fbea852d3b99
+  9027b8f518f4e462bc2d35c469d23e233a38affd70ce980191d60bf035778001:
+    input_sha256: a2402eb51a14c0d372a4c897ba0ebb92765424c602d404a201779f374545e94d
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.357603+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.72
+            PARTIAL: 0.26
+          confidence: 0.58
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.52
+            PARTIAL: 0.47
+          confidence: 0.28
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.76
+            PARTIAL: 0.21
+          confidence: 0.64
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.83
+            PARTIAL: 0.16
+          confidence: 0.74
+        /assertion/therapeutic_modality:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.86
+            PARTIAL: 0.08
+          confidence: 0.79
+        /assertion/treatment_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.73
+            PARTIAL: 0.21
+          confidence: 0.6
+        /assertion/treatment_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.72
+            PARTIAL: 0.23
+          confidence: 0.58
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.8
+            PARTIAL: 0.17
+          confidence: 0.7
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.75
+            PARTIAL: 0.21
+          confidence: 0.62
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9721
+        output_tokens: 463
+      elapsed_seconds: 0.1992
+      request_sha256: 7d15ae1994dcf17bfeaf4feaad94b39580762b31a53d19b978b37f19243fdbb3
+      request_sha256s:
+      - 7d15ae1994dcf17bfeaf4feaad94b39580762b31a53d19b978b37f19243fdbb3
+  ff5b690ef122101be99c7e0eb113dd4607834a583699f793cb59b1175ce710d4:
+    input_sha256: 7e56f2749e80f849adb08d820c28d18c37f667743ed84ce3b46ec5e4f6ea86c1
+    configuration_sha256: f96784d87f8ca05ad10a679b94eb789dd9a9c307a2309f99e9472865f6cabccd
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.429297+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/phase:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4245
+        output_tokens: 175
+      elapsed_seconds: 0.1681
+      request_sha256: dc7449f3d90b6593bf1f317bdb3b8f262be450656b6544569c49849fa2c8665e
+      request_sha256s:
+      - dc7449f3d90b6593bf1f317bdb3b8f262be450656b6544569c49849fa2c8665e
+  b1b9d740afb05c33c4207324a8607357f2bad239f7d6fe35b1d9e2ae9a5a8b93:
+    input_sha256: 0223f797d73a7846d0b39d2b434b78deaca4fd3956355d6e1a6a75f6fe22b658
+    configuration_sha256: f96784d87f8ca05ad10a679b94eb789dd9a9c307a2309f99e9472865f6cabccd
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.499006+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/phase:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.01
+            PARTIAL: 0.01
+          confidence: 0.97
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4260
+        output_tokens: 175
+      elapsed_seconds: 0.1455
+      request_sha256: 30198b9789304ecede16963365e788e22102af30eb2ac8c171caf24e31f0ba2a
+      request_sha256s:
+      - 30198b9789304ecede16963365e788e22102af30eb2ac8c171caf24e31f0ba2a
+  cfa2b4fcb41a6f0d6a15a7e2083228f1cc5c67a446b182ca61ece3f3b594c265:
+    input_sha256: 8cc6377b3dd2091be916778252128dd8d919f9f6a5941e0a4c8b6e6d5762a7c0
+    configuration_sha256: 2e43c8fb1f97a2ad2191b2f855fc37f83a565bea22b6237ebc47ef932224fe27
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:46:19.599089+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.01
+            PARTIAL: 0.2
+          confidence: 0.68
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.01
+            PARTIAL: 0.11
+          confidence: 0.82
+        /assertion/phase:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.01
+            PARTIAL: 0.06
+          confidence: 0.89
+        /assertion/duration:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.0
+            PARTIAL: 0.05
+          confidence: 0.92
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.03
+            PARTIAL: 0.44
+          confidence: 0.3
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5204
+        output_tokens: 220
+      elapsed_seconds: 0.2098
+      request_sha256: ee5d598464476028d5271edb9569ddf4a684554a3d73cf4728450363deefdfaa
+      request_sha256s:
+      - ee5d598464476028d5271edb9569ddf4a684554a3d73cf4728450363deefdfaa

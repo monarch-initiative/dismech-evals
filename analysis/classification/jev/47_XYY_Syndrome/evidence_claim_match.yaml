@@ -4616,6 +4616,125 @@ inputs:
     - assertion_path: /phenotypes/4
       evidence_path: /phenotypes/4/evidence/1
       reference: PMID:40388606
+  3e8c2242c9a21d9b7756fab077451c1e103e486def3b59ba38cf0c8c659a6713:
+    claim:
+      about:
+        disease:
+          name: 47,XYY Syndrome
+          disease_term:
+            preferred_term: 47,XYY syndrome
+            term:
+              id: MONDO:0019339
+              label: 47,XYY syndrome
+        context: []
+      assertion_type: Diagnosis
+      assertion:
+        name: Prenatal Screening and Cytogenetic Confirmation
+        diagnosis_term:
+          preferred_term: Karyotyping
+          term:
+            id: NCIT:C16768
+            label: Karyotyping
+        description: Cell-free DNA testing screens for sex-chromosome aneuploidy. A positive screen requires
+          appropriate diagnostic cytogenetic confirmation; the cited study used amniocentesis.
+        measurements:
+        - preferred_term: Karyotype
+          term:
+            id: LOINC:33773-3
+            label: Karyotype [Identifier] in Amniotic fluid Nominal
+        notes: 'Only one of two XYY-positive screens in this series had diagnostic follow-up. The resulting
+          1/1 confirmed-positive observation does not establish general 100% predictive value, and untested
+          screen-negative pregnancies prevent estimation of sensitivity.
+
+          No LOINC cfDNA screening code exists for 47,XYY specifically. Searched the Monarch KG search
+          API (https://api-v3.monarchinitiative.org/v3/api/search), which carries the LOINC table, on
+          2026-10-17: "XYY cell-free DNA", "XXY cell-free DNA", "XXX cell-free DNA" and "fetal sex chromosome
+          aneuploidy" each return zero results of any kind, not just zero LOINC entities. LOINC''s cfDNA
+          aneuploidy family covers the autosomal trisomies (21, 18, 13) and Monosomy X, not the extra-sex-chromosome
+          aneuploidies. LOINC adds codes release to release, so a later search could find one; this records
+          what the KG held on that date. The confirmatory amniocentesis karyotype this row describes does
+          have a code, bound above as this row''s measurement.'
+      selected_evidence:
+        snippet: Karyotyping by amniocentesis was selected as a method to confirm the NIPT results.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /diagnosis/1
+      evidence_path: /diagnosis/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:32188487
+      reference_title: 'Cell-free DNA screening for sex chromosomal aneuploidies in 9985 pregnancies:
+        Italian single experience.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Distinguishes a screening result from cytogenetic confirmation.
+    first_seen_at: '2026-11-16T20:26:34.719982+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:26:34.719982+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:26:34.719982+00:00'
+    occurrences:
+    - assertion_path: /diagnosis/1
+      evidence_path: /diagnosis/1/evidence/0
+      reference: PMID:32188487
+  9ce7286cccb78a2f4f41c0c19093eb79fa1b1342b48f2e2092d952bba2e408a5:
+    claim:
+      about:
+        disease:
+          name: 47,XYY Syndrome
+          disease_term:
+            preferred_term: 47,XYY syndrome
+            term:
+              id: MONDO:0019339
+              label: 47,XYY syndrome
+        context: []
+      assertion_type: Diagnosis
+      assertion:
+        name: Postnatal Karyotyping
+        diagnosis_term:
+          preferred_term: Karyotyping
+          term:
+            id: NCIT:C16768
+            label: Karyotyping
+        presence: 47,XYY or mosaic 46,XY/47,XYY
+        description: Chromosome analysis confirms the extra Y chromosome; interpretation of mosaicism
+          depends on the sampled tissue and number of cells analyzed.
+        measurements:
+        - preferred_term: Karyotype
+          term:
+            id: LOINC:29770-5
+            label: Karyotype [Identifier] in Blood or Tissue Nominal
+        notes: Clinical appearance alone is insufficient; prenatal ascertainment is not proof of a better
+          outcome caused by earlier diagnosis.
+      selected_evidence:
+        snippet: After birth, diagnosis is made using karyotype analysis from a sample of the patient's
+          blood.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /diagnosis/0
+      evidence_path: /diagnosis/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: url:https://www.ncbi.nlm.nih.gov/sites/books/NBK557699/
+      reference_title: Jacobs Syndrome - StatPearls - NCBI Bookshelf
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: Supports blood karyotype confirmation of the chromosome complement.
+    first_seen_at: '2026-11-16T20:26:34.718634+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:26:34.718634+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:26:34.718634+00:00'
+    occurrences:
+    - assertion_path: /diagnosis/0
+      evidence_path: /diagnosis/0/evidence/0
+      reference: url:https://www.ncbi.nlm.nih.gov/sites/books/NBK557699/
 assessments:
   a459e6ae7c764deecdaa9d991292f2d09c0b92830f971b47de9fdd65c6eea267:
     input_sha256: 8c68153b4216a39a1685702215c1fa2e25c297752efd15f5f3cc18240ded217d
@@ -10194,3 +10313,170 @@ assessments:
       request_sha256: 887d6e675e162c725722c5e7c912d2bad43d500c493b88f4cb08daf12c0d3341
       request_sha256s:
       - 887d6e675e162c725722c5e7c912d2bad43d500c493b88f4cb08daf12c0d3341
+  7c12a632096bd8674846117506bf0010ee2e560a522e16d3ceb107d21fdde07c:
+    input_sha256: 3e8c2242c9a21d9b7756fab077451c1e103e486def3b59ba38cf0c8c659a6713
+    configuration_sha256: 8314f8f6dc83adba439bf8ae96361611cbd260776a0a607d0ee1771d8c9cc8db
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:26:34.719982+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.09
+            PARTIAL: 0.52
+          confidence: 0.28
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.16
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.06
+            PARTIAL: 0.35
+          confidence: 0.38
+        /assertion/diagnosis_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.03
+            PARTIAL: 0.1
+          confidence: 0.8
+        /assertion/diagnosis_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.02
+            PARTIAL: 0.07
+          confidence: 0.86
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.14
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/measurements/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.07
+            PARTIAL: 0.18
+          confidence: 0.62
+        /assertion/measurements/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.05
+            PARTIAL: 0.2
+          confidence: 0.62
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.64
+            PARTIAL: 0.3
+          confidence: 0.46
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9472
+        output_tokens: 427
+      elapsed_seconds: 0.3284
+      request_sha256: d077899b4875e7fc369f312aa64b28c682c62051738d601cf2fc543bb0094d7e
+      request_sha256s:
+      - d077899b4875e7fc369f312aa64b28c682c62051738d601cf2fc543bb0094d7e
+  fa804fec379e2d5ea196ba26cd70f091c09b6cb104dac0ff3a292dc5e9026759:
+    input_sha256: 9ce7286cccb78a2f4f41c0c19093eb79fa1b1342b48f2e2092d952bba2e408a5
+    configuration_sha256: ce77d7b881dd55fc36fb504f192f2ec14bbc4e02da43c8e0aef88dd1e8f9f370
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:26:34.718634+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.05
+            PARTIAL: 0.43
+          confidence: 0.28
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.08
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.03
+            PARTIAL: 0.06
+          confidence: 0.86
+        /assertion/diagnosis_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.02
+            PARTIAL: 0.05
+          confidence: 0.89
+        /assertion/diagnosis_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.02
+            PARTIAL: 0.04
+          confidence: 0.91
+        /assertion/presence:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.14
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.1
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/measurements/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.04
+            PARTIAL: 0.13
+          confidence: 0.74
+        /assertion/measurements/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.07
+            PARTIAL: 0.18
+          confidence: 0.62
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.8
+            PARTIAL: 0.18
+          confidence: 0.7
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10171
+        output_tokens: 472
+      elapsed_seconds: 0.3787
+      request_sha256: c232046f604e7cfd24f7b94881ff8d21e04eeb20abda7dc4d4f02eee1ed2758c
+      request_sha256s:
+      - c232046f604e7cfd24f7b94881ff8d21e04eeb20abda7dc4d4f02eee1ed2758c

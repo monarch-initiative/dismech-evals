@@ -2996,6 +2996,59 @@ inputs:
     - assertion_path: /datasets/0
       evidence_path: /datasets/0/evidence/1
       reference: url:https://pmc.ncbi.nlm.nih.gov/articles/PMC13244660/
+  2152a50deedb3734850e9e7fe64a7a9c3e8c0fab5907ef5102303ae7db332968:
+    claim:
+      about:
+        disease:
+          name: Auto-Brewery Syndrome
+          disease_term:
+            preferred_term: auto-brewery syndrome
+            term:
+              id: MONDO:0971031
+              label: auto-brewery syndrome
+        context:
+        - path: /environmental/1
+          value:
+            name: Prior Antibiotic Exposure
+            description: Antibiotic exposure preceded disease in a subset of reported fungal cases and
+              may disrupt colonization resistance. It is a risk context rather than a necessary cause,
+              and antibiotics can also be used therapeutically in bacterial ABS.
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: Fungal Overgrowth in a Subset of Cases
+        environmental_effect: PREDISPOSES
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        description: Prior antibiotics may reduce bacterial colonization resistance and allow fungal overgrowth.
+          Antibiotic exposure preceded disease in only a subset of reported fungal cases, so it is a predisposing
+          context rather than a necessary cause.
+      selected_evidence:
+        snippet: The disease is mostly reported by Saccharomyces and Candida genera, and some cases were
+          previously treated with antibiotics.
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/1/influences_mechanisms/0
+      evidence_path: /environmental/1/influences_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/1
+    evidence_metadata:
+      reference: PMID:33887125
+      reference_title: 'Gut fermentation syndrome: A systematic review of case reports.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Systematic review of case reports noting that the fungal cases are mostly Saccharomyces
+        and Candida and that some had prior antibiotic treatment. Some, not all, is the reason this stays
+        partial.
+    first_seen_at: '2026-11-16T20:36:41.275155+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:36:41.275155+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:36:41.275155+00:00'
+    occurrences:
+    - assertion_path: /environmental/1/influences_mechanisms/0
+      evidence_path: /environmental/1/influences_mechanisms/0/evidence/0
+      reference: PMID:33887125
 assessments:
   001dc7c3890716d10f812acb9e846cb15682701f8b8d90273bb18886b09ed118:
     input_sha256: b1909387d95af11f2469278d43303fe1ef228df38e473e7cfdaf18440ff09ba2
@@ -6851,3 +6904,69 @@ assessments:
       request_sha256: 997c3afdcd642f9a6f27579d22fc177e0d59cd835fee239d8a20e6d340ff16b9
       request_sha256s:
       - 997c3afdcd642f9a6f27579d22fc177e0d59cd835fee239d8a20e6d340ff16b9
+  488171ce9345b18c48ead98d46fcbb94500da0680495e9c174509a92351a5d48:
+    input_sha256: 2152a50deedb3734850e9e7fe64a7a9c3e8c0fab5907ef5102303ae7db332968
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:36:41.275155+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.02
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.04
+            PARTIAL: 0.27
+          confidence: 0.53
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.04
+            PARTIAL: 0.38
+          confidence: 0.37
+        /assertion/environmental_effect:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.06
+            PARTIAL: 0.72
+          confidence: 0.58
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.12
+            PARTIAL: 0.76
+          confidence: 0.64
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.03
+            PARTIAL: 0.81
+          confidence: 0.72
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.02
+            PARTIAL: 0.37
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7533
+        output_tokens: 320
+      elapsed_seconds: 0.1216
+      request_sha256: 63f0fa91f4dd47ffdbad02ce057a555edbb25db49549d9093a5ecf6110cb6ad3
+      request_sha256s:
+      - 63f0fa91f4dd47ffdbad02ce057a555edbb25db49549d9093a5ecf6110cb6ad3

@@ -2109,6 +2109,62 @@ inputs:
     - assertion_path: /animal_models/0/modeled_mechanisms/0
       evidence_path: /animal_models/0/modeled_mechanisms/0/evidence/0
       reference: PMID:39747485
+  d39348d7dc122f0e13d11bbd2a6f80c801d1123f40a391e5507facef67c3f1b8:
+    claim:
+      about:
+        disease:
+          name: Cone-rod dystrophy and hearing loss 1
+          disease_term:
+            preferred_term: cone-rod dystrophy and hearing loss 1
+            term:
+              id: MONDO:0020778
+              label: cone-rod dystrophy and hearing loss 1
+        context: []
+      assertion_type: DifferentialDiagnosis
+      assertion:
+        name: PHARC syndrome
+        description: Biallelic ABHD12. It shares retinal degeneration with hearing loss, but it adds polyneuropathy,
+          ataxia and cataract, and the full pentad is the exception rather than the rule - which is what
+          makes it a genuine differential rather than an obviously different disease. Hearing loss is
+          most often the presenting symptom in both disorders, and PHARC carries a mean diagnostic delay
+          of twenty years, so an incomplete PHARC presenting through the ear is exactly the case that
+          could be mistaken for this disorder.
+        disease_term:
+          preferred_term: PHARC syndrome
+          term:
+            id: MONDO:0012984
+            label: PHARC syndrome
+        distinguishing_features:
+        - Biallelic ABHD12 rather than CEP78
+        - Polyneuropathy, ataxia and cataract in addition to the retinal and auditory features
+        - Retinitis pigmentosa rather than a cone-predominant dystrophy
+        - A metabolic lipase defect rather than a centriolar one
+      selected_evidence:
+        snippet: 'PHARC syndrome is an autosomal recessive neurodegenerative disease caused by mutations
+          in the ABHD12 gene and is characterized by five main clinical features: polyneuropathy, hearing
+          loss, ataxia, retinitis pigmentosa, and cataracts.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /differential_diagnoses/2
+      evidence_path: /differential_diagnoses/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:40064796
+      reference_title: 'Characterizing and expanding the neurological clinical spectrum of PHARC syndrome:
+        a systematic review.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: The full feature set, which is what separates PHARC from this disorder when it is complete.
+    first_seen_at: '2026-11-16T20:42:51.210490+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:42:51.210490+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:42:51.210490+00:00'
+    occurrences:
+    - assertion_path: /differential_diagnoses/2
+      evidence_path: /differential_diagnoses/2/evidence/0
+      reference: PMID:40064796
 assessments:
   6b294575b3b49929c7ca2af3477b4837ed0527fdc814327b19d37257693e5c9d:
     input_sha256: af84ecfa624068322d07469496af3727e2d960048c2612cbd6c49b58a4462588
@@ -4978,3 +5034,69 @@ assessments:
       request_sha256: 9e8108b7574d07be65b0c5eb989789a67df20749b5cf8ce4aecb57ad7cca843d
       request_sha256s:
       - 9e8108b7574d07be65b0c5eb989789a67df20749b5cf8ce4aecb57ad7cca843d
+  caf2d4e490cf7b44c52fe42c32bd99e7a68e74438b9475694980c8855b349da6:
+    input_sha256: d39348d7dc122f0e13d11bbd2a6f80c801d1123f40a391e5507facef67c3f1b8
+    configuration_sha256: 82218847b001daff2a248127edc3a2b73029d848b93db738bb341db117e93f88
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:42:51.210490+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.39
+            PARTIAL: 0.45
+          confidence: 0.18
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.95
+            PARTIAL: 0.03
+          confidence: 0.92
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.17
+            PARTIAL: 0.06
+          confidence: 0.66
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.26
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/disease_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.2
+            PARTIAL: 0.07
+          confidence: 0.6
+        /assertion/disease_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.25
+            PARTIAL: 0.08
+          confidence: 0.5
+        /assertion/distinguishing_features:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.13
+            PARTIAL: 0.35
+          confidence: 0.28
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7418
+        output_tokens: 326
+      elapsed_seconds: 0.1854
+      request_sha256: 4d50d81cb3de1b1c3a3f5f1a92395ced31d0a48499a19d6c0c1f4b346a551d6e
+      request_sha256s:
+      - 4d50d81cb3de1b1c3a3f5f1a92395ced31d0a48499a19d6c0c1f4b346a551d6e

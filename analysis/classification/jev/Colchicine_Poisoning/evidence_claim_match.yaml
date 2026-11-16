@@ -4312,6 +4312,115 @@ inputs:
     - assertion_path: /treatments/3
       evidence_path: /treatments/3/evidence/3
       reference: PMID:36028733
+  fedaf733049d0ee6e95d80a0583d1834fb05e223d5a62002b5e650e56b521f14:
+    claim:
+      about:
+        disease:
+          name: Colchicine Poisoning
+          disease_term:
+            preferred_term: colchicine poisoning
+            term:
+              id: MONDO:0017859
+              label: colchicine poisoning
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Colchicine Clearance via CYP3A4 and P-Glycoprotein Inhibition
+        description: Colchicine is metabolised by CYP3A4 and effluxed by P-glycoprotein, so a drug that
+          inhibits either raises the concentration reached at an unchanged prescribed dose. Renal or hepatic
+          impairment does the same thing by a different route. This is the mechanism behind the toxicity
+          that appears at ordinary doses, and it is the reason a patient can be poisoned without ever
+          taking an overdose.
+        role: modifier
+        biological_scale: MOLECULAR
+        molecular_functions:
+        - preferred_term: CYP3A4-mediated colchicine oxidation
+          term:
+            id: GO:0004497
+            label: monooxygenase activity
+          modifier: DECREASED
+        biological_processes:
+        - preferred_term: P-glycoprotein-mediated colchicine efflux
+          term:
+            id: GO:0042908
+            label: xenobiotic transport
+          modifier: DECREASED
+        notes: Modelled as a modifier feeding the exposure node rather than as a second trigger, because
+          the interaction does not injure anything by itself - it acts entirely by raising the concentration
+          the patient reaches.
+      selected_evidence:
+        snippet: In addition to CYP3A4, P-glycoprotein that is an ATPase efflux pump can extrude colchicine
+          from the enterocytes to prevent gastrointestinal absorption
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:36028733
+      reference_title: Progress in the management of acute colchicine poisoning in adults.
+      evidence_source: OTHER
+      explanation: Establishes the P-glycoprotein efflux arm this node names alongside CYP3A4, and locates
+        it at the enterocyte, limiting absorption.
+    first_seen_at: '2026-11-16T20:42:44.438140+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:42:44.438140+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:42:44.438140+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/2
+      reference: PMID:36028733
+  0bd9cbf5b97fc1c0ccafb07cd5fb8f9b73a5a2ee86648092014a42f32e977dc9:
+    claim:
+      about:
+        disease:
+          name: Colchicine Poisoning
+          disease_term:
+            preferred_term: colchicine poisoning
+            term:
+              id: MONDO:0017859
+              label: colchicine poisoning
+        context: []
+      assertion_type: Biochemical
+      assertion:
+        name: Plasma colchicine concentration
+        presence: INCREASED
+        loinc_term:
+          id: LOINC:12397-6
+          label: Colchicine [Mass/volume] in Serum or Plasma
+        notes: 'LOINC:12397-6 is the method-less, Serum-or-Plasma identity code. As the diagnosis section
+          below states, this entry does not curate the measurement as a routine diagnostic test: it predicts
+          outcome in a research cohort rather than being a diagnostic assay available at the point of
+          care, so no reference_ranges band is recorded here either.'
+      selected_evidence:
+        snippet: 'Admission colchicine concentrations were highly correlated with a fatal outcome [median
+          7.8 ng/ml (IQR: 5.8-18.7) vs 1.2 (0-2.3) in survivors].'
+        supports: SUPPORT
+    origin:
+      assertion_path: /biochemical/0
+      evidence_path: /biochemical/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:30888889
+      reference_title: Epidemiology, toxicokinetics and biomarkers after self-poisoning with Gloriosa
+        superba.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Source for the measured plasma concentrations this marker represents, from a research
+        cohort, in survivors and non-survivors.
+    first_seen_at: '2026-11-16T20:42:44.746783+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:42:44.746783+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:42:44.746783+00:00'
+    occurrences:
+    - assertion_path: /biochemical/0
+      evidence_path: /biochemical/0/evidence/0
+      reference: PMID:30888889
 assessments:
   4c96aac438ff232331c4f6ce88f1eec64bfec9f9362f09f7c35255b340c4553c:
     input_sha256: 3447026d08160648db9757d84443a4c4213b841cf44ee681c4b50cfb5851ff3e
@@ -9875,3 +9984,177 @@ assessments:
       request_sha256: b6195aa7ef7f9d496058bb0fd15773d4ba5b46036af3f172225df37eb9b1b329
       request_sha256s:
       - b6195aa7ef7f9d496058bb0fd15773d4ba5b46036af3f172225df37eb9b1b329
+  436671c88208b41d794ab7307f75fbc9ea67fd7f47e19612bdbaf120d78352ce:
+    input_sha256: fedaf733049d0ee6e95d80a0583d1834fb05e223d5a62002b5e650e56b521f14
+    configuration_sha256: 446a82711a68179c58313ac9f9e26bff88a2577934f8e013799bc7b0f703b797
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:42:44.438140+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.03
+            PARTIAL: 0.83
+          confidence: 0.74
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.08
+            PARTIAL: 0.38
+          confidence: 0.31
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.04
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.03
+            PARTIAL: 0.81
+          confidence: 0.72
+        /assertion/role:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.16
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.04
+            PARTIAL: 0.15
+          confidence: 0.72
+        /assertion/molecular_functions/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.47
+            PARTIAL: 0.45
+          confidence: 0.2
+        /assertion/molecular_functions/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.48
+            PARTIAL: 0.43
+          confidence: 0.22
+        /assertion/molecular_functions/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.47
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.08
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.1
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.18
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.4
+            PARTIAL: 0.5
+          confidence: 0.25
+      model: jev-1.13.0
+      usage:
+        input_tokens: 14142
+        output_tokens: 640
+      elapsed_seconds: 0.1976
+      request_sha256: 5670542fe78645ef80ddee881459fde08d010a02c06dff289751b16fcb0ca8b8
+      request_sha256s:
+      - 5670542fe78645ef80ddee881459fde08d010a02c06dff289751b16fcb0ca8b8
+  37f7945fd49e337ae1392c5265b02c6f48e691f8b9869fb7975407f647111118:
+    input_sha256: 0bd9cbf5b97fc1c0ccafb07cd5fb8f9b73a5a2ee86648092014a42f32e977dc9
+    configuration_sha256: 43baa55368f2e60e76c4765452ab9cd98d75640841c7677fbebde8be53d3cff8
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:42:44.746783+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.03
+            PARTIAL: 0.26
+          confidence: 0.56
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.02
+            PARTIAL: 0.06
+          confidence: 0.88
+        /assertion/presence:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.03
+            PARTIAL: 0.27
+          confidence: 0.55
+        /assertion/loinc_term/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.4
+            PARTIAL: 0.29
+          confidence: 0.1
+        /assertion/loinc_term/label:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.08
+            PARTIAL: 0.12
+          confidence: 0.7
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.62
+            PARTIAL: 0.32
+          confidence: 0.43
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7199
+        output_tokens: 320
+      elapsed_seconds: 0.1796
+      request_sha256: 358d7a37efb16b971b69be2b5f7e4a9b92c1c35d74536c1c9e5241d252296689
+      request_sha256s:
+      - 358d7a37efb16b971b69be2b5f7e4a9b92c1c35d74536c1c9e5241d252296689

@@ -1,0 +1,3405 @@
+format_version: 2
+benchmark: evidence_claim_match
+source_file: kb/disorders/Dracunculiasis.yaml
+disease: Dracunculiasis
+inventory:
+  source_sha256: bef6fe40e64263f8754180e7953e081722d636d6739f71bad574d7f59695aeeb
+  extraction_sha256: 498166540e4e843714ebb69344a2abad67c31655f18886378e66d7e77c773d30
+  source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+  observed_at: '2026-11-16T21:49:04.707777+00:00'
+  complete: true
+  source_exists: true
+inputs:
+  8227011e3e241426d777b1d864dd24e2b13a7cc49fbe11df6b3af669aba3cd2b:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: InfectiousAgent
+      assertion:
+        name: Dracunculus medinensis
+        infectious_agent_term:
+          preferred_term: Dracunculus medinensis
+          term:
+            id: NCBITaxon:318479
+            label: Dracunculus medinensis
+        description: Guinea worm nematode causing dracunculiasis.
+      selected_evidence:
+        snippet: Dracunculiasis, otherwise known as guinea worm disease (GWD), is caused by infection
+          with the nematode Dracunculus medinensis.
+        supports: SUPPORT
+    origin:
+      assertion_path: /infectious_agent/0
+      evidence_path: /infectious_agent/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:27162746
+      reference_title: Dracunculiasis in oral and maxillofacial surgery.
+      evidence_source: OTHER
+      explanation: The abstract identifies D. medinensis as the causative nematode.
+    first_seen_at: '2026-11-16T20:44:35.549371+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /infectious_agent/0
+      evidence_path: /infectious_agent/0/evidence/0
+      reference: PMID:27162746
+  cecd849031005f050812c68ef9d8a160d14d7afa845205ce29968d3e41bf2d9a:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context:
+        - path: /agent_life_cycle
+          value:
+            description: First-stage larvae released into water are carried by Cyclops copepods, the transmitting
+              vectors; humans (the definitive host) and, in the current Chad transmission pattern, dogs
+              become infected by ingesting infected copepods or a paratenic host such as fish or other
+              aquatic animals, and the mature female worm emerges through the skin about a year later
+              to release larvae and restart the cycle.
+            hosts:
+            - preferred_term: human
+              term:
+                id: NCBITaxon:9606
+                label: Homo sapiens
+              role: definitive host
+            - preferred_term: dog
+              term:
+                id: NCBITaxon:9615
+                label: Canis lupus familiaris
+              role: reservoir host
+              description: In Chad, infection in dogs is the major driving force currently sustaining
+                transmission, via an aberrant life cycle involving a paratenic host shared by people and
+                dogs — the central challenge currently facing the eradication program.
+            - preferred_term: Cyclops copepod
+              term:
+                id: NCBITaxon:84308
+                label: Cyclopoida
+              role: intermediate host
+              description: 'Bound to the cyclopoid copepods rather than to Copepoda as a whole: the sources
+                name Cyclops specifically, and the genera that carry D. medinensis (Cyclops, Mesocyclops,
+                Thermocyclops) all sit within this order, so the subclass-level term was broader than
+                the claim.'
+            - preferred_term: fish
+              term:
+                id: NCBITaxon:7898
+                label: Actinopterygii
+              role: paratenic host
+              description: Transmission increasingly occurs through eating fish or other aquatic animals
+                carrying D. medinensis larvae, and the aberrant Chad cycle turns on a paratenic host shared
+                by people and dogs. Bound to ray-finned fishes, the only group the sources name explicitly;
+                the "other aquatic animals" clause is broader than any single accurate taxon, so it is
+                carried here in prose rather than by a second, invented binding.
+            vectors:
+            - Cyclops copepods (Cyclopoida)
+          role: ancestor
+      assertion_type: AgentLifeCycleStage
+      assertion:
+        name: Copepod intermediate host stage
+        life_cycle_stage_term:
+          preferred_term: parasitic worm stage
+          term:
+            id: OPL:0000082
+            label: parasitic worm stage
+        description: Cyclops copepods — tiny free-swimming freshwater crustaceans — are the transmitting
+          vectors that carry the parasite from the water source to the next definitive or reservoir host.
+          The intra-copepod maturation of first-stage larvae into infective larvae is the textbook account
+          of this stage, but no cached reference states it at abstract level, so it is not asserted here.
+      selected_evidence:
+        snippet: The transmitting vectors are Cyclops copepods (water fleas), which are tiny free-swimming
+          crustaceans usually found abundantly in freshwater ponds.
+        supports: SUPPORT
+    origin:
+      assertion_path: /agent_life_cycle/life_cycle_stages/0
+      evidence_path: /agent_life_cycle/life_cycle_stages/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /agent_life_cycle
+    evidence_metadata:
+      reference: PMID:27162746
+      reference_title: Dracunculiasis in oral and maxillofacial surgery.
+      evidence_source: OTHER
+      explanation: Establishes Cyclops copepods as the transmitting vector occupying this stage of the
+        cycle.
+    first_seen_at: '2026-11-16T20:44:36.073456+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /agent_life_cycle/life_cycle_stages/0
+      evidence_path: /agent_life_cycle/life_cycle_stages/0/evidence/0
+      reference: PMID:27162746
+  2b9cb9d5a2187b10fc76211735215be4ad4d0f3440eb97f10dc008c5f846e526:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: AgentLifeCycle
+      assertion:
+        description: First-stage larvae released into water are carried by Cyclops copepods, the transmitting
+          vectors; humans (the definitive host) and, in the current Chad transmission pattern, dogs become
+          infected by ingesting infected copepods or a paratenic host such as fish or other aquatic animals,
+          and the mature female worm emerges through the skin about a year later to release larvae and
+          restart the cycle.
+        hosts:
+        - preferred_term: human
+          term:
+            id: NCBITaxon:9606
+            label: Homo sapiens
+          role: definitive host
+        - preferred_term: dog
+          term:
+            id: NCBITaxon:9615
+            label: Canis lupus familiaris
+          role: reservoir host
+          description: In Chad, infection in dogs is the major driving force currently sustaining transmission,
+            via an aberrant life cycle involving a paratenic host shared by people and dogs — the central
+            challenge currently facing the eradication program.
+        - preferred_term: Cyclops copepod
+          term:
+            id: NCBITaxon:84308
+            label: Cyclopoida
+          role: intermediate host
+          description: 'Bound to the cyclopoid copepods rather than to Copepoda as a whole: the sources
+            name Cyclops specifically, and the genera that carry D. medinensis (Cyclops, Mesocyclops,
+            Thermocyclops) all sit within this order, so the subclass-level term was broader than the
+            claim.'
+        - preferred_term: fish
+          term:
+            id: NCBITaxon:7898
+            label: Actinopterygii
+          role: paratenic host
+          description: Transmission increasingly occurs through eating fish or other aquatic animals carrying
+            D. medinensis larvae, and the aberrant Chad cycle turns on a paratenic host shared by people
+            and dogs. Bound to ray-finned fishes, the only group the sources name explicitly; the "other
+            aquatic animals" clause is broader than any single accurate taxon, so it is carried here in
+            prose rather than by a second, invented binding.
+        vectors:
+        - Cyclops copepods (Cyclopoida)
+        life_cycle_stages:
+        - name: Copepod intermediate host stage
+          life_cycle_stage_term:
+            preferred_term: parasitic worm stage
+            term:
+              id: OPL:0000082
+              label: parasitic worm stage
+          description: Cyclops copepods — tiny free-swimming freshwater crustaceans — are the transmitting
+            vectors that carry the parasite from the water source to the next definitive or reservoir
+            host. The intra-copepod maturation of first-stage larvae into infective larvae is the textbook
+            account of this stage, but no cached reference states it at abstract level, so it is not asserted
+            here.
+      selected_evidence:
+        snippet: It appears that the infection in dogs is serving as the major driving force sustaining
+          transmission in Chad, that an aberrant life cycle involving a paratenic host common to people
+          and dogs is occurring, and that the cases in humans are sporadic and incidental.
+        supports: SUPPORT
+    origin:
+      assertion_path: /agent_life_cycle
+      evidence_path: /agent_life_cycle/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:24277785
+      reference_title: The peculiar epidemiology of dracunculiasis in Chad.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Field surveillance in Chad since 2012 found large numbers of infected dogs and shows
+        canine infection, not human water contact, is now the dominant driver of ongoing transmission
+        there — the central challenge for the eradication program.
+    first_seen_at: '2026-11-16T20:44:36.072624+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /agent_life_cycle
+      evidence_path: /agent_life_cycle/evidence/0
+      reference: PMID:24277785
+  44054b97ee65d2ae9440e401622ff2a741065811805890a44a41f2b5e8d342eb:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Contaminated drinking water with infected copepods
+        description: Humans acquire infection by drinking water containing infected Cyclops copepods.
+      selected_evidence:
+        snippet: Humans can acquire GWD by drinking water that contains vectors infected with guinea worm
+          larvae.
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:27162746
+      reference_title: Dracunculiasis in oral and maxillofacial surgery.
+      evidence_source: OTHER
+      explanation: The abstract describes waterborne transmission via infected copepods.
+    first_seen_at: '2026-11-16T20:44:36.385541+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/0
+      reference: PMID:27162746
+  9224a99a75d13ae952acffae07d8ab5ba2d2f1e5eda6d059129c1cfd7205620c:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Contaminated drinking water with infected copepods
+        description: Humans acquire infection by drinking water containing infected Cyclops copepods.
+      selected_evidence:
+        snippet: Guinea worm disease is transmitted by drinking water containing copepods (water fleas)
+          that are infected with Dracunculiasis medinensis larvae.
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      explanation: Confirms waterborne transmission via copepods infected with D. medinensis larvae.
+    first_seen_at: '2026-11-16T20:44:36.386398+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /transmission/0
+      evidence_path: /transmission/0/evidence/1
+      reference: PMID:14970098
+  1fa80adccdadbc7fc5b6371571cbff1c9089d3c19d50098365c5a0efa4dc244f:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Larval transmission by copepods
+        description: Cyclops copepods transmit guinea worm larvae to humans.
+      selected_evidence:
+        snippet: The transmitting vectors are Cyclops copepods (water fleas), which are tiny free-swimming
+          crustaceans usually found abundantly in freshwater ponds.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:27162746
+      reference_title: Dracunculiasis in oral and maxillofacial surgery.
+      evidence_source: OTHER
+      explanation: The abstract identifies Cyclops copepods as transmitting vectors.
+    first_seen_at: '2026-11-16T20:44:36.432192+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      reference: PMID:27162746
+  ddafa57e185be5b6c7bd81950add71eaf4000a214fafa90b91da9244e958c5c5:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Transmission
+      assertion:
+        name: Consumption of infected aquatic animals
+        description: In recent years, transmission also appears to occur through eating fish or other
+          aquatic animals harboring D. medinensis larvae.
+      selected_evidence:
+        snippet: is traditionally acquired by drinking water containing copepods (water fleas) infected
+          with D. medinensis larvae, but in recent years also appears increasingly to be transmitted by
+          eating fish or other aquatic animals
+        supports: SUPPORT
+    origin:
+      assertion_path: /transmission/1
+      evidence_path: /transmission/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:34735420
+      reference_title: Progress Toward Global Eradication of Dracunculiasis, January 2020-June 2021.
+      explanation: MMWR report documents emerging fish/aquatic animal transmission route.
+    first_seen_at: '2026-11-16T20:44:36.431897+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /transmission/1
+      evidence_path: /transmission/1/evidence/0
+      reference: PMID:34735420
+  85b2dd737f688a3a35cb5609a8972dc654ca8f5550861fb4588cc333727bc716:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Larval transmission by copepods
+            description: Cyclops copepods transmit guinea worm larvae to humans.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Worm emergence and skin ulceration
+        description: Ingestion of copepod-borne larvae in drinking water is followed about a year later
+          by emergence of the adult female worm through the skin.
+      selected_evidence:
+        snippet: One year after human ingestion of infected water a female adult worm emerges, typically
+          from a lower extremity, producing painful ulcers that can impair mobility for up to several
+          weeks.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Links ingestion of infected water to the later emergence of the adult worm.
+    first_seen_at: '2026-11-16T20:44:36.495662+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:14970098
+  e2cb348022d8efd5d6b47fb13fd809acdfa773639f5405a365503a6999b502b5:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Worm emergence and skin ulceration
+        description: Approximately one year after ingestion of infected water, the mature female worm
+          migrates to the skin surface and emerges slowly and painfully, typically through a lower extremity.
+          A blister forms prior to emergence, which ruptures to form a painful ulcer through which the
+          worm protrudes.
+      selected_evidence:
+        snippet: One year after human ingestion of infected water a female adult worm emerges, typically
+          from a lower extremity, producing painful ulcers that can impair mobility for up to several
+          weeks.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      explanation: Describes the characteristic emergence of the worm through skin ulcers on lower extremities.
+    first_seen_at: '2026-11-16T20:44:36.513864+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      reference: PMID:14970098
+  b71c7c6d851caf23d970ed4bf0ef8f39bb4a0c1e459c6cfb5bc1b0bf8a452eb6:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: Worm emergence and skin ulceration
+            description: Approximately one year after ingestion of infected water, the mature female worm
+              migrates to the skin surface and emerges slowly and painfully, typically through a lower
+              extremity. A blister forms prior to emergence, which ruptures to form a painful ulcer through
+              which the worm protrudes.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Disability and socioeconomic impact
+        description: Painful ulceration at emergence impairs mobility for weeks, driving disability and
+          economic loss.
+      selected_evidence:
+        snippet: It has a significant socioeconomic impact because of the temporary disability that it
+          causes.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/4
+      evidence_path: /pathophysiology/1/downstream/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:11932231
+      reference_title: Dracunculiasis (Guinea worm disease) and the eradication initiative.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Ties the disability from worm emergence to socioeconomic impact.
+    first_seen_at: '2026-11-16T20:44:36.556519+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/4
+      evidence_path: /pathophysiology/1/downstream/4/evidence/0
+      reference: PMID:11932231
+  b6abdefce120fbed5b2085f70988e37cc6dba4fc3314a2bc5f4103d6c1b737a5:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Worm emergence and skin ulceration
+        description: Approximately one year after ingestion of infected water, the mature female worm
+          migrates to the skin surface and emerges slowly and painfully, typically through a lower extremity.
+          A blister forms prior to emergence, which ruptures to form a painful ulcer through which the
+          worm protrudes.
+      selected_evidence:
+        snippet: is caused by the large female of the nematode Dracunculus medinensis, which emerges painfully
+          and slowly from the skin, usually on the lower limbs
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:11932231
+      reference_title: Dracunculiasis (Guinea worm disease) and the eradication initiative.
+      explanation: Confirms painful emergence of the worm through skin on lower limbs.
+    first_seen_at: '2026-11-16T20:44:36.533534+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/1
+      reference: PMID:11932231
+  db37a1ec55efe5e22f6e3a1785eed7dc016c8270617a4cfa9b33f85d8a12c4ef:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: Worm emergence and skin ulceration
+            description: Approximately one year after ingestion of infected water, the mature female worm
+              migrates to the skin surface and emerges slowly and painfully, typically through a lower
+              extremity. A blister forms prior to emergence, which ruptures to form a painful ulcer through
+              which the worm protrudes.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Disability and socioeconomic impact
+        description: Painful ulceration at emergence impairs mobility for weeks, driving disability and
+          economic loss.
+      selected_evidence:
+        snippet: producing painful ulcers that can impair mobility for up to several weeks
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/4
+      evidence_path: /pathophysiology/1/downstream/4/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Ties emergence ulcers to the weeks of impaired mobility behind the disability burden.
+    first_seen_at: '2026-11-16T20:44:36.957801+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/4
+      evidence_path: /pathophysiology/1/downstream/4/evidence/1
+      reference: PMID:14970098
+  75e061cc6b9a3dbdeed91474ef0a9f032ad560ac23ce04bdcf028b0cc371ec19:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Disability and socioeconomic impact
+        description: Guinea worm emergence causes temporary disability lasting weeks, typically coinciding
+          with peak agricultural activities, leading to significant economic hardship in affected communities.
+      selected_evidence:
+        snippet: This disease occurs annually when agricultural activities are at their peak. Large proportions
+          of economically productive individuals of a village are usually affected simultaneously, resulting
+          in decreased agricultural productivity and economic hardship.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      explanation: Describes the socioeconomic impact of disability during agricultural peak.
+    first_seen_at: '2026-11-16T20:44:37.137247+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/0
+      reference: PMID:14970098
+  a184b6b58127110b89ad226096e47195a46c1a6e9412f0dcf18271d4389db84c:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Disability and socioeconomic impact
+        description: Guinea worm emergence causes temporary disability lasting weeks, typically coinciding
+          with peak agricultural activities, leading to significant economic hardship in affected communities.
+      selected_evidence:
+        snippet: It has a significant socioeconomic impact because of the temporary disability that it
+          causes.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:11932231
+      reference_title: Dracunculiasis (Guinea worm disease) and the eradication initiative.
+      explanation: Confirms significant socioeconomic impact from temporary disability.
+    first_seen_at: '2026-11-16T20:44:37.137768+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/1
+      reference: PMID:11932231
+  a4acc807a026ff9f0c39fb5b03e72dfdaaa5ed7338f3bbd3bcd6d168e201f431:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Disability and socioeconomic impact
+        description: Guinea worm emergence causes temporary disability lasting weeks, typically coinciding
+          with peak agricultural activities, leading to significant economic hardship in affected communities.
+      selected_evidence:
+        snippet: The impact of dracunculiasis on agricultural, economic and recreational activities was
+          considerable, with the infected farmers being unable to attend to their farms at the critical
+          farming period.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1825339
+      reference_title: Clinical manifestations, disability and use of folk medicine in dracunculus infection
+        in Nigeria.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Field study in Nigeria documenting disability and economic impact on farming communities.
+    first_seen_at: '2026-11-16T20:44:37.178318+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/2
+      reference: PMID:1825339
+  c35add4c5e9bb7fdab54a8b71f5c9ba9e21b9536aeb36bf8245225e28662094f:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Retained or calcified guinea worm remnants
+        description: Guinea worms that remain in tissue can calcify after infection and produce chronic
+          localized rheumatic manifestations near muscle and joints.
+      selected_evidence:
+        snippet: Localized myalgia (55%), chronic monoarthralgia (35%) and chronic synovitis of the knee
+          (10%) were the main presentations.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:2935634
+      reference_title: 'Parasitic rheumatism: rheumatic manifestations associated with calcified guinea
+        worm.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Prospective study of patients with calcified guinea worm links worm remnants to localized
+        muscle and joint symptoms.
+    first_seen_at: '2026-11-16T20:44:37.136437+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      reference: PMID:2935634
+  db3be3c32e514e44751075a0e15a1af757ce4b4e842f27d8caadfa7609e1e6b8:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Dermatological
+        name: Skin Ulceration at Worm Emergence Site
+        frequency: VERY_FREQUENT
+        description: Painful ulcers form at the site of worm emergence, typically on the lower extremities
+          (ankles and feet). These ulcers result from the blister that forms prior to the worm protruding
+          through the skin.
+        phenotype_term:
+          preferred_term: Skin ulcer
+          term:
+            id: HP:0200042
+            label: Skin ulcer
+      selected_evidence:
+        snippet: One year after human ingestion of infected water a female adult worm emerges, typically
+          from a lower extremity, producing painful ulcers that can impair mobility for up to several
+          weeks.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes painful ulcer formation as a hallmark of worm emergence.
+    first_seen_at: '2026-11-16T20:44:37.290885+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      reference: PMID:14970098
+  f604604cf461e55478af9fbc1647905af9a01777f18d15c7adc418678516b133:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Musculoskeletal
+        name: Pain at Emergence Site
+        frequency: VERY_FREQUENT
+        description: Intense pain accompanies worm emergence through the skin, causing significant disability
+          and impaired mobility lasting up to several weeks.
+        phenotype_term:
+          preferred_term: Pain
+          term:
+            id: HP:0012531
+            label: Pain
+      selected_evidence:
+        snippet: The worm typically emerges through the skin on a lower limb of the host 1 year after
+          infection, causing pain and disability
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:34735420
+      reference_title: Progress Toward Global Eradication of Dracunculiasis, January 2020-June 2021.
+      evidence_source: HUMAN_CLINICAL
+      explanation: MMWR report confirms pain as a cardinal feature of worm emergence.
+    first_seen_at: '2026-11-16T20:44:37.530484+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/0
+      reference: PMID:34735420
+  87df76b8904bf9240339f43fa31b5a3cae6637a7ac60ba6249260350a921bf73:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Dermatological
+        name: Cutaneous Blister Formation
+        frequency: VERY_FREQUENT
+        description: A bleb or blister appears on the skin at the site where the worm will emerge; infection
+          usually goes unnoticed until a few days before the bleb appears. The blister subsequently ruptures,
+          allowing the worm to protrude.
+        phenotype_term:
+          preferred_term: Cutaneous blistering
+          term:
+            id: HP:0008066
+            label: Abnormal blistering of the skin
+      selected_evidence:
+        snippet: dracunculiasis patients were usually unaware of their infection 3-5 days before the appearance
+          of a bleb
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1825339
+      reference_title: Clinical manifestations, disability and use of folk medicine in dracunculus infection
+        in Nigeria.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents bleb (blister) formation as the initial clinical sign before worm emergence.
+    first_seen_at: '2026-11-16T20:44:37.529812+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      reference: PMID:1825339
+  cbf9d6c9d967a9d3e4cb68652f351be6df3db0e00191e3142eeb17f99b4f1dd2:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Musculoskeletal
+        name: Pain at Emergence Site
+        frequency: VERY_FREQUENT
+        description: Intense pain accompanies worm emergence through the skin, causing significant disability
+          and impaired mobility lasting up to several weeks.
+        phenotype_term:
+          preferred_term: Pain
+          term:
+            id: HP:0012531
+            label: Pain
+      selected_evidence:
+        snippet: The worm typically emerges through the skin on a lower limb approximately 1 year after
+          infection, resulting in pain and disability
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:33119555
+      reference_title: Progress Toward Global Eradication of Dracunculiasis, January 2019-June 2020.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Confirms pain and disability as primary clinical consequences.
+    first_seen_at: '2026-11-16T20:44:37.574336+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/1
+      reference: PMID:33119555
+  e872e013aa27e0168294fc1be2ca4cf1685113b67e1ae810c8f68c9782b81b23:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Dermatological
+        name: Skin Ulceration at Worm Emergence Site
+        frequency: VERY_FREQUENT
+        description: Painful ulcers form at the site of worm emergence, typically on the lower extremities
+          (ankles and feet). These ulcers result from the blister that forms prior to the worm protruding
+          through the skin.
+        phenotype_term:
+          preferred_term: Skin ulcer
+          term:
+            id: HP:0200042
+            label: Skin ulcer
+      selected_evidence:
+        snippet: ulcers were predominantly in the ankles and feet, particularly among young children
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1825339
+      reference_title: Clinical manifestations, disability and use of folk medicine in dracunculus infection
+        in Nigeria.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Field survey documents lower-extremity ulcer localization.
+    first_seen_at: '2026-11-16T20:44:37.528701+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/1
+      reference: PMID:1825339
+  c9e001076b4cec26dd949dd172ddeb5f3e70c1158eae331438910092ae921ca5:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Musculoskeletal
+        name: Impaired Mobility and Disability
+        frequency: VERY_FREQUENT
+        description: Severe disability related to the site and number of ulcers impairs mobility for weeks.
+          Disability is the most significant clinical consequence and is worsened by secondary infections.
+        phenotype_term:
+          preferred_term: Gait disturbance
+          term:
+            id: HP:0001288
+            label: Gait disturbance
+      selected_evidence:
+        snippet: producing painful ulcers that can impair mobility for up to several weeks
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents impaired mobility lasting several weeks as a key clinical consequence.
+    first_seen_at: '2026-11-16T20:44:37.701177+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/0
+      reference: PMID:14970098
+  121aaf9c4c28da88fc5e2d153c1f8de6f41446603a78b8f5c5095d3b4720dbf4:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Musculoskeletal
+        name: Arthralgia
+        description: Chronic joint pain, particularly monoarthralgia, can occur in association with calcified
+          guinea worm remnants.
+        phenotype_term:
+          preferred_term: Arthralgia
+          term:
+            id: HP:0002829
+            label: Arthralgia
+      selected_evidence:
+        snippet: Localized myalgia (55%), chronic monoarthralgia (35%) and chronic synovitis of the knee
+          (10%) were the main presentations.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/5
+      evidence_path: /phenotypes/5/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:2935634
+      reference_title: 'Parasitic rheumatism: rheumatic manifestations associated with calcified guinea
+        worm.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Chronic monoarthralgia found in 35% of patients with calcified guinea worm.
+    first_seen_at: '2026-11-16T20:44:37.843343+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/5
+      evidence_path: /phenotypes/5/evidence/0
+      reference: PMID:2935634
+  01c2ab0ab24c4e35b50f1c8952ccdd789fc261000822e776569f94c6b809e72f:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Infectious
+        name: Secondary Tetanus Infection
+        description: Tetanus is a serious secondary infection of emergence-site ulcers and has been associated
+          with mortality in endemic areas.
+        phenotype_term:
+          preferred_term: Secondary tetanus infection
+      selected_evidence:
+        snippet: Mortality from secondary tetanus infection was associated with outbreak of dracunculiasis.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/6
+      evidence_path: /phenotypes/6/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1825339
+      reference_title: Clinical manifestations, disability and use of folk medicine in dracunculus infection
+        in Nigeria.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents secondary tetanus infection as a serious and potentially fatal complication
+        of dracunculiasis ulcers.
+    first_seen_at: '2026-11-16T20:44:37.898316+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/6
+      evidence_path: /phenotypes/6/evidence/0
+      reference: PMID:1825339
+  456dcfac9452911f551b1970ec02f90715d6c92ed078f67953e99d43901547dd:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Musculoskeletal
+        name: Myalgia
+        description: Localized muscle pain is a common rheumatic manifestation, particularly associated
+          with calcified guinea worm remnants in previously infected individuals.
+        phenotype_term:
+          preferred_term: Myalgia
+          term:
+            id: HP:0003326
+            label: Myalgia
+      selected_evidence:
+        snippet: Localized myalgia (55%), chronic monoarthralgia (35%) and chronic synovitis of the knee
+          (10%) were the main presentations.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/4
+      evidence_path: /phenotypes/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:2935634
+      reference_title: 'Parasitic rheumatism: rheumatic manifestations associated with calcified guinea
+        worm.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Prospective study of 20 patients with calcified guinea worm showing myalgia as the
+        most common rheumatic manifestation (55%).
+    first_seen_at: '2026-11-16T20:44:37.842721+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/4
+      evidence_path: /phenotypes/4/evidence/0
+      reference: PMID:2935634
+  a7927fefd604e92b53779c786cf845af67f87cd83056bb24b95e6118478f502e:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Musculoskeletal
+        name: Impaired Mobility and Disability
+        frequency: VERY_FREQUENT
+        description: Severe disability related to the site and number of ulcers impairs mobility for weeks.
+          Disability is the most significant clinical consequence and is worsened by secondary infections.
+        phenotype_term:
+          preferred_term: Gait disturbance
+          term:
+            id: HP:0001288
+            label: Gait disturbance
+      selected_evidence:
+        snippet: Severe disability was related to age, site and number of ulcers, and the form of selected
+          treatment.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1825339
+      reference_title: Clinical manifestations, disability and use of folk medicine in dracunculus infection
+        in Nigeria.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Nigerian field study identifies factors determining severity of disability.
+    first_seen_at: '2026-11-16T20:44:37.841737+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/1
+      reference: PMID:1825339
+  ede3b692715c8aea7a396d046756b227e3ed6e5b36a093ffb02ddb73ac1862a1:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Pre-patent period
+        duration: About 1 year
+        notes: The infection is clinically silent for most of the interval between ingestion of infected
+          water and worm emergence; patients are usually unaware of it until a few days before a bleb
+          appears.
+      selected_evidence:
+        snippet: dracunculiasis patients were usually unaware of their infection 3-5 days before the appearance
+          of a bleb
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1825339
+      reference_title: Clinical manifestations, disability and use of folk medicine in dracunculus infection
+        in Nigeria.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents that the infection goes unnoticed until shortly before the bleb appears.
+    first_seen_at: '2026-11-16T20:44:38.029990+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/0
+      reference: PMID:1825339
+  c91b393068245f55d4265a5866b3cea568e4228dc482bed8c76b24d3fb8871a8:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: No Specific Treatment Available
+        description: There is no vaccine or medicine to prevent or treat dracunculiasis. Management relies
+          on slow mechanical extraction of the worm by winding it around a stick, wound care, and prevention
+          of secondary infections. Eradication depends entirely on preventive measures.
+      selected_evidence:
+        snippet: 'No vaccine or medicine is available against the disease: eradication is being achieved
+          by implementing preventive measures.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:23798694
+      reference_title: 'Dracunculiasis (guinea worm disease): eradication without a drug or a vaccine.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: WHO review confirms no available vaccine or medicine, eradication through prevention
+        only.
+    first_seen_at: '2026-11-16T20:44:38.208438+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/1
+      reference: PMID:23798694
+  c6dd06613738807d9b9998edcdfe3a12539b482f15b93153e113579bbe6cfb8c:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Blister and worm emergence
+        duration: Up to several weeks of impaired mobility
+        notes: About a year after ingestion a blister forms, typically on a lower extremity, and the adult
+          female worm emerges through a painful ulcer that can impair mobility for weeks.
+      selected_evidence:
+        snippet: One year after human ingestion of infected water a female adult worm emerges, typically
+          from a lower extremity, producing painful ulcers that can impair mobility for up to several
+          weeks.
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/1
+      evidence_path: /progression/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Gives the roughly one-year interval to emergence, the painful ulcer, and the duration
+        of impaired mobility.
+    first_seen_at: '2026-11-16T20:44:38.207451+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /progression/1
+      evidence_path: /progression/1/evidence/0
+      reference: PMID:14970098
+  9a5f585cfe1371a8a160fb8095b91c21b5a969b27a3970b8aaa85e98d944f2ca:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Water Filtration and Safe Water Provision
+        description: Primary preventive intervention involves filtering drinking water to remove copepods,
+          providing safe water sources, and applying temephos larvicide to unsafe water.
+      selected_evidence:
+        snippet: These programs have educated local populations on how to filter drinking water to remove
+          the parasite and how to prevent those with ulcers from infecting drinking-water sources.
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes community-based water filtration as a key preventive intervention.
+    first_seen_at: '2026-11-16T20:44:38.273679+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/0
+      reference: PMID:14970098
+  315443dff30f1b8db14497ac2662e97af540be3d67429a875907c8071735fe28:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: No Specific Treatment Available
+        description: There is no vaccine or medicine to prevent or treat dracunculiasis. Management relies
+          on slow mechanical extraction of the worm by winding it around a stick, wound care, and prevention
+          of secondary infections. Eradication depends entirely on preventive measures.
+      selected_evidence:
+        snippet: Eradication of guinea worm disease depends on prevention, as there is no effective treatment
+          or vaccine.
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:14970098
+      reference_title: Dracunculiasis (guinea worm disease).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Confirms absence of pharmacological treatment or vaccine.
+    first_seen_at: '2026-11-16T20:44:38.207966+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /treatments/0
+      evidence_path: /treatments/0/evidence/0
+      reference: PMID:14970098
+  8b979c41aade254e546a4f2be107b400a3666892e6cb2b97b69d211800b9e543:
+    claim:
+      about:
+        disease:
+          name: Dracunculiasis
+          disease_term:
+            term:
+              id: MONDO:0016472
+              label: dracunculiasis
+            preferred_term: Dracunculiasis
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Water Filtration and Safe Water Provision
+        description: Primary preventive intervention involves filtering drinking water to remove copepods,
+          providing safe water sources, and applying temephos larvicide to unsafe water.
+      selected_evidence:
+        snippet: filtering drinking water and accessing water from improved sources and preventing infected
+          individuals from wading or swimming in drinking-water sources
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:23798694
+      reference_title: 'Dracunculiasis (guinea worm disease): eradication without a drug or a vaccine.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: WHO report confirms water filtration and improved water sources as core preventive
+        measures.
+    first_seen_at: '2026-11-16T20:44:38.402689+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:49:04.707777+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:49:04.707777+00:00'
+    occurrences:
+    - assertion_path: /treatments/1
+      evidence_path: /treatments/1/evidence/1
+      reference: PMID:23798694
+assessments:
+  91d55ca408e748244cbe129e17233e94e0544c8fda01ff73a8a07d86d55a3e87:
+    input_sha256: 8227011e3e241426d777b1d864dd24e2b13a7cc49fbe11df6b3af669aba3cd2b
+    configuration_sha256: 359e6ed839d9f68f85cf118eeecb56b22f82d0a5105897d92aa31be840c140c9
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:35.549371+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/infectious_agent_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/infectious_agent_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.03
+            PARTIAL: 0.05
+          confidence: 0.88
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.07
+            PARTIAL: 0.11
+          confidence: 0.73
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6257
+        output_tokens: 275
+      elapsed_seconds: 0.1911
+      request_sha256: bf4aa06e50930a407b93ddbd3e0d5d2bbb6395739833011a32ff31d671f2f3d7
+      request_sha256s:
+      - bf4aa06e50930a407b93ddbd3e0d5d2bbb6395739833011a32ff31d671f2f3d7
+  2db2671d39ddf6d88857e0a587d61c6cd5e51d29324df2dd67d1c0ef96ec0612:
+    input_sha256: cecd849031005f050812c68ef9d8a160d14d7afa845205ce29968d3e41bf2d9a
+    configuration_sha256: 26e6f1c474f4e1cb559f583568a1c8fdf6cd9a917b4011f0b1e322112df34cd2
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.073456+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.15
+            PARTIAL: 0.59
+          confidence: 0.38
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.09
+            PARTIAL: 0.45
+          confidence: 0.19
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.11
+            PARTIAL: 0.26
+          confidence: 0.44
+        /assertion/life_cycle_stage_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.58
+            PARTIAL: 0.31
+          confidence: 0.37
+        /assertion/life_cycle_stage_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.61
+            PARTIAL: 0.31
+          confidence: 0.42
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.06
+            PARTIAL: 0.44
+          confidence: 0.25
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.1
+            PARTIAL: 0.39
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7860
+        output_tokens: 326
+      elapsed_seconds: 0.2009
+      request_sha256: edb7627f422172f16f406c4383fca5b7c5306a876cdeddd8a88acfd534f5e353
+      request_sha256s:
+      - edb7627f422172f16f406c4383fca5b7c5306a876cdeddd8a88acfd534f5e353
+  0a96665eed44067bd369fb59aa507d4fbf0245bc2760bb40d6412a6cd8d34bd1:
+    input_sha256: 2b9cb9d5a2187b10fc76211735215be4ad4d0f3440eb97f10dc008c5f846e526
+    configuration_sha256: f050dd3c81b37d16ea4bbed10373c112db436e5215163dd1185e5642c0d8785e
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.072624+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.04
+            PARTIAL: 0.89
+          confidence: 0.83
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.04
+            PARTIAL: 0.43
+          confidence: 0.3
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.03
+            PARTIAL: 0.78
+          confidence: 0.67
+        /assertion/hosts/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.13
+            PARTIAL: 0.36
+          confidence: 0.26
+        /assertion/hosts/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.29
+            PARTIAL: 0.41
+          confidence: 0.11
+        /assertion/hosts/0/role:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.28
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/hosts/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.04
+            PARTIAL: 0.12
+          confidence: 0.76
+        /assertion/hosts/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.14
+            PARTIAL: 0.28
+          confidence: 0.37
+        /assertion/hosts/1/role:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.02
+            PARTIAL: 0.21
+          confidence: 0.66
+        /assertion/hosts/1/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.03
+            PARTIAL: 0.27
+          confidence: 0.55
+        /assertion/hosts/2/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.07
+            PARTIAL: 0.18
+          confidence: 0.62
+        /assertion/hosts/2/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.26
+            PARTIAL: 0.29
+          confidence: 0.18
+        /assertion/hosts/2/role:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.03
+            PARTIAL: 0.21
+          confidence: 0.64
+        /assertion/hosts/2/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.04
+            PARTIAL: 0.27
+          confidence: 0.53
+        /assertion/hosts/3/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.39
+            PARTIAL: 0.38
+          confidence: 0.09
+        /assertion/hosts/3/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.48
+            PARTIAL: 0.41
+          confidence: 0.22
+        /assertion/hosts/3/role:
+          label: MATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.32
+            PARTIAL: 0.33
+          confidence: 0.02
+        /assertion/hosts/3/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.28
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/vectors:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.79
+            PARTIAL: 0.2
+          confidence: 0.68
+        /assertion/life_cycle_stages/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.46
+            PARTIAL: 0.42
+          confidence: 0.19
+        /assertion/life_cycle_stages/0/life_cycle_stage_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.59
+            PARTIAL: 0.34
+          confidence: 0.38
+        /assertion/life_cycle_stages/0/life_cycle_stage_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.66
+            PARTIAL: 0.3
+          confidence: 0.49
+        /assertion/life_cycle_stages/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.7
+            PARTIAL: 0.27
+          confidence: 0.55
+      model: jev-1.13.0
+      usage:
+        input_tokens: 23491
+        output_tokens: 1149
+      elapsed_seconds: 0.2865
+      request_sha256: 46e33c9f9b80dd531db4c55f2cfe599d75a2612649f407c2f1f4fa244301f858
+      request_sha256s:
+      - 46e33c9f9b80dd531db4c55f2cfe599d75a2612649f407c2f1f4fa244301f858
+  4a4ac6269492c4a8265e953f4188d4316f82f63fb2ec322ae4dbf74a6fc3ab00:
+    input_sha256: 44054b97ee65d2ae9440e401622ff2a741065811805890a44a41f2b5e8d342eb
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.385541+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.05
+            PARTIAL: 0.3
+          confidence: 0.48
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.04
+            PARTIAL: 0.11
+          confidence: 0.77
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.07
+            PARTIAL: 0.36
+          confidence: 0.35
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.05
+            PARTIAL: 0.34
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4241
+        output_tokens: 175
+      elapsed_seconds: 0.0943
+      request_sha256: f1ed4c9dc8d2e990deee6639a4261769626d464c0de14ff10d2d6bfd58336f27
+      request_sha256s:
+      - f1ed4c9dc8d2e990deee6639a4261769626d464c0de14ff10d2d6bfd58336f27
+  573f2eed2a32cf22db631fcdec245a70dd9853ebc9acd9e5f54d89aaad9e8c75:
+    input_sha256: 9224a99a75d13ae952acffae07d8ab5ba2d2f1e5eda6d059129c1cfd7205620c
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.386398+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.01
+            PARTIAL: 0.01
+          confidence: 0.97
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4254
+        output_tokens: 175
+      elapsed_seconds: 0.108
+      request_sha256: 7006ea2c146a5039981e2209146a7226480bba27d59c19f04b4d5a4af5dc1be8
+      request_sha256s:
+      - 7006ea2c146a5039981e2209146a7226480bba27d59c19f04b4d5a4af5dc1be8
+  6d471ac42076e293afe98a72694bae9135208f4860d61be1f601976daac5be52:
+    input_sha256: 1fa80adccdadbc7fc5b6371571cbff1c9089d3c19d50098365c5a0efa4dc244f
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.432192+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.03
+            PARTIAL: 0.35
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.11
+            PARTIAL: 0.36
+          confidence: 0.3
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.03
+            PARTIAL: 0.27
+          confidence: 0.55
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.03
+            PARTIAL: 0.4
+          confidence: 0.35
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4254
+        output_tokens: 175
+      elapsed_seconds: 0.0803
+      request_sha256: a2c00582e34d815783e589f43e6c6c0462f0a7871f11f519e7bd21ca2f977076
+      request_sha256s:
+      - a2c00582e34d815783e589f43e6c6c0462f0a7871f11f519e7bd21ca2f977076
+  8c8b5099991afdf208192706ffc3dfd9dd35a5b3542f1a84fe95f348a514b28c:
+    input_sha256: ddafa57e185be5b6c7bd81950add71eaf4000a214fafa90b91da9244e958c5c5
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.431897+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.0
+            PARTIAL: 0.05
+          confidence: 0.92
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.0
+            PARTIAL: 0.05
+          confidence: 0.92
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4274
+        output_tokens: 175
+      elapsed_seconds: 0.1003
+      request_sha256: d10e21f78898b629efb55067e96da8c145396a670aa9aa4071b70606c17f8de8
+      request_sha256s:
+      - d10e21f78898b629efb55067e96da8c145396a670aa9aa4071b70606c17f8de8
+  f50a4793992b1d1bb4d7332470fee5fb5702f0bd0399583a4472c69ffae9139a:
+    input_sha256: 85b2dd737f688a3a35cb5609a8972dc654ca8f5550861fb4588cc333727bc716
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.495662+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.01
+            PARTIAL: 0.11
+          confidence: 0.82
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.0
+            PARTIAL: 0.06
+          confidence: 0.91
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.14
+            PARTIAL: 0.23
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5300
+        output_tokens: 221
+      elapsed_seconds: 0.1492
+      request_sha256: d41d5c16514f788551366d3409be08c07e380d24144f1300398d4b4f19ec7f2c
+      request_sha256s:
+      - d41d5c16514f788551366d3409be08c07e380d24144f1300398d4b4f19ec7f2c
+  d2ec6ef61fdd8d048a9dcc214679c3795beb742f05aeea757e51ed29e0bafa63:
+    input_sha256: e2cb348022d8efd5d6b47fb13fd809acdfa773639f5405a365503a6999b502b5
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.513864+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.0
+            PARTIAL: 0.54
+          confidence: 0.31
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.02
+            PARTIAL: 0.12
+          confidence: 0.79
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.01
+            PARTIAL: 0.11
+          confidence: 0.82
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.0
+            PARTIAL: 0.6
+          confidence: 0.4
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4303
+        output_tokens: 177
+      elapsed_seconds: 0.1545
+      request_sha256: dd016d96d4ac18342855bab1a6340a05c2197bd9bd7b7284d5fb70c3d144535b
+      request_sha256s:
+      - dd016d96d4ac18342855bab1a6340a05c2197bd9bd7b7284d5fb70c3d144535b
+  de45022d1ff78f737bfd43c33536351b9582d28ecba156826b1d08e1aff8086e:
+    input_sha256: b71c7c6d851caf23d970ed4bf0ef8f39bb4a0c1e459c6cfb5bc1b0bf8a452eb6
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.556519+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.02
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.04
+            PARTIAL: 0.44
+          confidence: 0.28
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.01
+            PARTIAL: 0.24
+          confidence: 0.62
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.02
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.24
+            PARTIAL: 0.32
+          confidence: 0.16
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5315
+        output_tokens: 223
+      elapsed_seconds: 0.1122
+      request_sha256: a75f8c2992ef5959db51412512f69aa09ff4e64bb9146ac2e06f587eb70c3726
+      request_sha256s:
+      - a75f8c2992ef5959db51412512f69aa09ff4e64bb9146ac2e06f587eb70c3726
+  3637df6b5044afc9e960880461fd58ed067de14f1dd48539a6963b42538123ab:
+    input_sha256: b6abdefce120fbed5b2085f70988e37cc6dba4fc3314a2bc5f4103d6c1b737a5
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.533534+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.01
+            PARTIAL: 0.77
+          confidence: 0.66
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.01
+            PARTIAL: 0.14
+          confidence: 0.77
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.01
+            PARTIAL: 0.84
+          confidence: 0.76
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4301
+        output_tokens: 177
+      elapsed_seconds: 0.1342
+      request_sha256: a1f7ff7cd36093146397fc2077ca7e40eafb96cbed0be04ebeeea823c6b54d19
+      request_sha256s:
+      - a1f7ff7cd36093146397fc2077ca7e40eafb96cbed0be04ebeeea823c6b54d19
+  ffe21757275fbe6626542ac6d7e08753261e69f82f1e6b3920b7e875bce783f3:
+    input_sha256: db37a1ec55efe5e22f6e3a1785eed7dc016c8270617a4cfa9b33f85d8a12c4ef
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:36.957801+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.05
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.04
+            PARTIAL: 0.22
+          confidence: 0.61
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.04
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.04
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.08
+            PARTIAL: 0.16
+          confidence: 0.64
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5314
+        output_tokens: 224
+      elapsed_seconds: 0.1234
+      request_sha256: ad20855fe6aca58556f269aabfcc14c01eb332492480877c2f4f2d6837d8aabc
+      request_sha256s:
+      - ad20855fe6aca58556f269aabfcc14c01eb332492480877c2f4f2d6837d8aabc
+  c89e7335e8b55e3ef68c7cbdc56261886abdd84347051e3a3ffe244f4fefbfda:
+    input_sha256: 75e061cc6b9a3dbdeed91474ef0a9f032ad560ac23ce04bdcf028b0cc371ec19
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.137247+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.01
+            PARTIAL: 0.82
+          confidence: 0.73
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.04
+            PARTIAL: 0.42
+          confidence: 0.31
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.03
+            PARTIAL: 0.28
+          confidence: 0.53
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.01
+            PARTIAL: 0.79
+          confidence: 0.68
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4270
+        output_tokens: 177
+      elapsed_seconds: 0.1158
+      request_sha256: 801bd0e5342d1c6c8d5ecfeb31fb41c1b13f573f5249b6e69eaf7247eb551897
+      request_sha256s:
+      - 801bd0e5342d1c6c8d5ecfeb31fb41c1b13f573f5249b6e69eaf7247eb551897
+  230089c8db23fd4cfeb6f912e76bd74977c0def6e41754c7a08a63a21ef0a821:
+    input_sha256: a184b6b58127110b89ad226096e47195a46c1a6e9412f0dcf18271d4389db84c
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.137768+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.01
+            PARTIAL: 0.95
+          confidence: 0.92
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.04
+            PARTIAL: 0.41
+          confidence: 0.33
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.02
+            PARTIAL: 0.19
+          confidence: 0.68
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.02
+            PARTIAL: 0.89
+          confidence: 0.83
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4250
+        output_tokens: 177
+      elapsed_seconds: 0.1499
+      request_sha256: 75e58df7d0394797ae3ce9aebec814bb28f06da223595bfb7543a4f56c744b48
+      request_sha256s:
+      - 75e58df7d0394797ae3ce9aebec814bb28f06da223595bfb7543a4f56c744b48
+  a5410443bfe9adfe32aa3e608b140bf0a5ed2882e0a338282da71c431ff52d2e:
+    input_sha256: a4acc807a026ff9f0c39fb5b03e72dfdaaa5ed7338f3bbd3bcd6d168e201f431
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.178318+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.01
+            PARTIAL: 0.79
+          confidence: 0.68
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.01
+            PARTIAL: 0.2
+          confidence: 0.68
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.01
+            PARTIAL: 0.75
+          confidence: 0.62
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4270
+        output_tokens: 177
+      elapsed_seconds: 0.109
+      request_sha256: 8bf3862741072d45aa58547324098b4c7180360bdb96ef2dd2e0aa6591e6fa54
+      request_sha256s:
+      - 8bf3862741072d45aa58547324098b4c7180360bdb96ef2dd2e0aa6591e6fa54
+  f1c63553d91a0c472657ecf7faa8501d6b97806a74c5228c55983b14087a53f2:
+    input_sha256: c35add4c5e9bb7fdab54a8b71f5c9ba9e21b9536aeb36bf8245225e28662094f
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.136437+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.1
+            PARTIAL: 0.79
+          confidence: 0.68
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.08
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.43
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.13
+            PARTIAL: 0.81
+          confidence: 0.72
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4269
+        output_tokens: 178
+      elapsed_seconds: 0.1527
+      request_sha256: 8fced4b29e7f97db92fe69611828db5cd04f6ae5a905566915937968c9b50793
+      request_sha256s:
+      - 8fced4b29e7f97db92fe69611828db5cd04f6ae5a905566915937968c9b50793
+  760af9a64f1c41f906e26e2eeb0a1d747bbf6bad13623f91c27ba112853a18fa:
+    input_sha256: db3be3c32e514e44751075a0e15a1af757ce4b4e842f27d8caadfa7609e1e6b8
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.290885+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.02
+            PARTIAL: 0.32
+          confidence: 0.49
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.05
+            PARTIAL: 0.1
+          confidence: 0.77
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.03
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.01
+            PARTIAL: 0.34
+          confidence: 0.48
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.0
+            PARTIAL: 0.03
+          confidence: 0.96
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8244
+        output_tokens: 362
+      elapsed_seconds: 0.1316
+      request_sha256: 3d12d3a60624124ac405b84ba3be61acd9c430d9b967152c8ff40390cc0da8fc
+      request_sha256s:
+      - 3d12d3a60624124ac405b84ba3be61acd9c430d9b967152c8ff40390cc0da8fc
+  e0255007aaf8b8711760edea1c2f93c05d35c6a332f1d5fd1a3da10bf3c45c16:
+    input_sha256: f604604cf461e55478af9fbc1647905af9a01777f18d15c7adc418678516b133
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.530484+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.01
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/category:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.3
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.01
+            PARTIAL: 0.26
+          confidence: 0.6
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.03
+            PARTIAL: 0.75
+          confidence: 0.62
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.01
+            PARTIAL: 0.8
+          confidence: 0.7
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.01
+            PARTIAL: 0.13
+          confidence: 0.79
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8206
+        output_tokens: 365
+      elapsed_seconds: 0.1243
+      request_sha256: 60ee8128ff2d8b9b65d3a282fe7d39bfc7e32078c480c9df31bd8a4b56f22fdf
+      request_sha256s:
+      - 60ee8128ff2d8b9b65d3a282fe7d39bfc7e32078c480c9df31bd8a4b56f22fdf
+  e32ced8a2638bab80b5da10377d964f63d68e3a3965d87bc88d1a472502993cf:
+    input_sha256: 87df76b8904bf9240339f43fa31b5a3cae6637a7ac60ba6249260350a921bf73
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.529812+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.05
+            PARTIAL: 0.51
+          confidence: 0.26
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.15
+            PARTIAL: 0.27
+          confidence: 0.37
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.05
+            PARTIAL: 0.18
+          confidence: 0.66
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.08
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.04
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.04
+            PARTIAL: 0.24
+          confidence: 0.58
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.04
+            PARTIAL: 0.19
+          confidence: 0.66
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8238
+        output_tokens: 364
+      elapsed_seconds: 0.1523
+      request_sha256: 8b1b330219e7222893e4e24549511bccfb1c2de38411b1058ebb8e6f3b853d31
+      request_sha256s:
+      - 8b1b330219e7222893e4e24549511bccfb1c2de38411b1058ebb8e6f3b853d31
+  00d4c1333460653808851fc0dfc1ce6515702a57d9ebf03a5bb9fce408bfa503:
+    input_sha256: cbf9d6c9d967a9d3e4cb68652f351be6df3db0e00191e3142eeb17f99b4f1dd2
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.574336+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.01
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/category:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.25
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.02
+            PARTIAL: 0.34
+          confidence: 0.46
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.04
+            PARTIAL: 0.76
+          confidence: 0.64
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.01
+            PARTIAL: 0.79
+          confidence: 0.68
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8205
+        output_tokens: 365
+      elapsed_seconds: 0.125
+      request_sha256: c20acc1943a0a7acb4d23203209b05df35c127e32ce0e4a1f1ec40bddb89b110
+      request_sha256s:
+      - c20acc1943a0a7acb4d23203209b05df35c127e32ce0e4a1f1ec40bddb89b110
+  6459138d0aadbde56c6d384e94c3b563705df4ce48ba62bc44c6dc80d4313214:
+    input_sha256: e872e013aa27e0168294fc1be2ca4cf1685113b67e1ae810c8f68c9782b81b23
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.528701+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.04
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.06
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.09
+            PARTIAL: 0.26
+          confidence: 0.48
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.04
+            PARTIAL: 0.35
+          confidence: 0.42
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.06
+            PARTIAL: 0.86
+          confidence: 0.79
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.11
+            PARTIAL: 0.76
+          confidence: 0.64
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.02
+            PARTIAL: 0.2
+          confidence: 0.67
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.02
+            PARTIAL: 0.19
+          confidence: 0.68
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8222
+        output_tokens: 365
+      elapsed_seconds: 0.1697
+      request_sha256: 2099bc6dc9282e21fe783c75eef9c6fdfd399af68c0638d0f58224153b5d97f6
+      request_sha256s:
+      - 2099bc6dc9282e21fe783c75eef9c6fdfd399af68c0638d0f58224153b5d97f6
+  4912a51c3b91e88b5dd6642189b614b15790ad1abcec6e755395a8b8d90c686b:
+    input_sha256: c9e001076b4cec26dd949dd172ddeb5f3e70c1158eae331438910092ae921ca5
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.701177+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.02
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.06
+            PARTIAL: 0.44
+          confidence: 0.25
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.13
+            PARTIAL: 0.22
+          confidence: 0.48
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.03
+            PARTIAL: 0.39
+          confidence: 0.37
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.19
+            PARTIAL: 0.79
+          confidence: 0.68
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.03
+            PARTIAL: 0.75
+          confidence: 0.62
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.02
+            PARTIAL: 0.21
+          confidence: 0.66
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.02
+            PARTIAL: 0.27
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8207
+        output_tokens: 364
+      elapsed_seconds: 0.1394
+      request_sha256: aaea8f3a2be5742641b51a52e69785dbb6d869e58fae4429e755c330856e0356
+      request_sha256s:
+      - aaea8f3a2be5742641b51a52e69785dbb6d869e58fae4429e755c330856e0356
+  d4692de2ccff1e6bceaed4c41d99fc20c8f8dd18d474f8279ae7538151b79b7c:
+    input_sha256: 121aaf9c4c28da88fc5e2d153c1f8de6f41446603a78b8f5c5095d3b4720dbf4
+    configuration_sha256: 4bc6958c25be24741bfe0b70a3dc0365fce57d5d9cbefd1ede2b6b4daa7ecfa4
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.843343+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.06
+            PARTIAL: 0.43
+          confidence: 0.26
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.05
+            PARTIAL: 0.45
+          confidence: 0.25
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.03
+            PARTIAL: 0.08
+          confidence: 0.83
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.2
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.01
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7189
+        output_tokens: 317
+      elapsed_seconds: 0.1289
+      request_sha256: 5efb80728b30004007579a3d559f7344a7e89dd26d08499ede93b50a987c1ff4
+      request_sha256s:
+      - 5efb80728b30004007579a3d559f7344a7e89dd26d08499ede93b50a987c1ff4
+  2d2027ebd91d2059978ad9eb7187e22833fb83010052252fdf059ddc44087ced:
+    input_sha256: 01c2ab0ab24c4e35b50f1c8952ccdd789fc261000822e776569f94c6b809e72f
+    configuration_sha256: b48e73c5b45467e94c6a15c6aa24f2f61330dde260083854b2ad09cfd0a2fb1c
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.898316+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.03
+            PARTIAL: 0.27
+          confidence: 0.55
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.04
+            PARTIAL: 0.1
+          confidence: 0.79
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.04
+            PARTIAL: 0.13
+          confidence: 0.74
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.09
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.05
+            PARTIAL: 0.16
+          confidence: 0.68
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6202
+        output_tokens: 269
+      elapsed_seconds: 0.1213
+      request_sha256: 9498f16f8e9a50c4a0a585060d2be605e4334ed656d661dd9fe2e331d3925ff2
+      request_sha256s:
+      - 9498f16f8e9a50c4a0a585060d2be605e4334ed656d661dd9fe2e331d3925ff2
+  a717e25303f605708490b3a909f8a562157f87e668e4f1ef0b881c85ef588a12:
+    input_sha256: 456dcfac9452911f551b1970ec02f90715d6c92ed078f67953e99d43901547dd
+    configuration_sha256: 4bc6958c25be24741bfe0b70a3dc0365fce57d5d9cbefd1ede2b6b4daa7ecfa4
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.842721+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.08
+            PARTIAL: 0.41
+          confidence: 0.26
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.08
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.05
+            PARTIAL: 0.16
+          confidence: 0.68
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.01
+            PARTIAL: 0.06
+          confidence: 0.89
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.37
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.02
+            PARTIAL: 0.12
+          confidence: 0.79
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7187
+        output_tokens: 318
+      elapsed_seconds: 0.1855
+      request_sha256: 5186caf7f144ab097ebf5c66712d1b58d311a763cf9e16c92be370318f87f4bf
+      request_sha256s:
+      - 5186caf7f144ab097ebf5c66712d1b58d311a763cf9e16c92be370318f87f4bf
+  6941ed78fee05d7867574b3ad93396b1670f016631f31c1992bed0462a846a7b:
+    input_sha256: a7927fefd604e92b53779c786cf845af67f87cd83056bb24b95e6118478f502e
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:37.841737+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.04
+            PARTIAL: 0.52
+          confidence: 0.28
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.05
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.16
+            PARTIAL: 0.27
+          confidence: 0.35
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.03
+            PARTIAL: 0.25
+          confidence: 0.58
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.12
+            PARTIAL: 0.86
+          confidence: 0.79
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.04
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.07
+            PARTIAL: 0.37
+          confidence: 0.34
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.05
+            PARTIAL: 0.41
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8215
+        output_tokens: 365
+      elapsed_seconds: 0.1861
+      request_sha256: 3e05dae9a228c3f6a2d4968f028f9f166f680c5e040d6e29e1d6d59d161300be
+      request_sha256s:
+      - 3e05dae9a228c3f6a2d4968f028f9f166f680c5e040d6e29e1d6d59d161300be
+  1ae030c458ac1416efe27ad88d54fae49744a9bbc05d5ba375154ef96367450b:
+    input_sha256: ede3b692715c8aea7a396d046756b227e3ed6e5b36a093ffb02ddb73ac1862a1
+    configuration_sha256: 2e43c8fb1f97a2ad2191b2f855fc37f83a565bea22b6237ebc47ef932224fe27
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:38.029990+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.12
+            PARTIAL: 0.83
+          confidence: 0.74
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/phase:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.15
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/duration:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.0
+            MISMATCH: 0.7
+            PARTIAL: 0.3
+          confidence: 0.55
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.01
+            PARTIAL: 0.3
+          confidence: 0.53
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5208
+        output_tokens: 225
+      elapsed_seconds: 0.1572
+      request_sha256: 0c62f05886c5eaf93da0be325fe939309c7d8a4cc67b3a1a77ede2cb98423d58
+      request_sha256s:
+      - 0c62f05886c5eaf93da0be325fe939309c7d8a4cc67b3a1a77ede2cb98423d58
+  ced8b7d8f1ded1aa463e590df4720f161ebe6afbf248696a4e031e95c180b444:
+    input_sha256: c91b393068245f55d4265a5866b3cea568e4228dc482bed8c76b24d3fb8871a8
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:38.208438+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.02
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.03
+            PARTIAL: 0.37
+          confidence: 0.4
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.02
+            PARTIAL: 0.23
+          confidence: 0.62
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.03
+            PARTIAL: 0.71
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4273
+        output_tokens: 177
+      elapsed_seconds: 0.1262
+      request_sha256: c0014c906c88283da011a09300beea1ffb2ba013252d4e02d1dcd27cc81e3f53
+      request_sha256s:
+      - c0014c906c88283da011a09300beea1ffb2ba013252d4e02d1dcd27cc81e3f53
+  334483fba67883b95fec011efe29a8fee8171099450c91e27602f77bc0a3027b:
+    input_sha256: c6dd06613738807d9b9998edcdfe3a12539b482f15b93153e113579bbe6cfb8c
+    configuration_sha256: 2e43c8fb1f97a2ad2191b2f855fc37f83a565bea22b6237ebc47ef932224fe27
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:38.207451+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/phase:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/duration:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5222
+        output_tokens: 220
+      elapsed_seconds: 0.1683
+      request_sha256: decaba8f510cf73cbe05db879e62b5785bd5e34c83871e915459605176b493ee
+      request_sha256s:
+      - decaba8f510cf73cbe05db879e62b5785bd5e34c83871e915459605176b493ee
+  c15254b38115705e4fc67ffe9253da1c2cc264169eaf598affe381f5d69e12f0:
+    input_sha256: 9a5f585cfe1371a8a160fb8095b91c21b5a969b27a3970b8aaa85e98d944f2ca
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:38.273679+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.02
+            PARTIAL: 0.84
+          confidence: 0.76
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.02
+            PARTIAL: 0.36
+          confidence: 0.43
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.03
+            PARTIAL: 0.35
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.03
+            PARTIAL: 0.91
+          confidence: 0.86
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4267
+        output_tokens: 177
+      elapsed_seconds: 0.1273
+      request_sha256: 08e4ae3ccd7df96107f1aa3c12af24ab5547725e770ad04f15c8c5c9b7af47ac
+      request_sha256s:
+      - 08e4ae3ccd7df96107f1aa3c12af24ab5547725e770ad04f15c8c5c9b7af47ac
+  2c0b595ca02adc82dbe3b73af90d55145fb157a0935048d88b414b7d717498c1:
+    input_sha256: 315443dff30f1b8db14497ac2662e97af540be3d67429a875907c8071735fe28
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:38.207966+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.02
+            PARTIAL: 0.44
+          confidence: 0.31
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.01
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.03
+            PARTIAL: 0.59
+          confidence: 0.38
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4273
+        output_tokens: 176
+      elapsed_seconds: 0.1576
+      request_sha256: 81861af616e9dd7fec7a4c8e80d6ad73b376ba9850403466d3ed5060f996ace6
+      request_sha256s:
+      - 81861af616e9dd7fec7a4c8e80d6ad73b376ba9850403466d3ed5060f996ace6
+  67d4cb50e26091011da24c5818b3a0f5692ac1215d121cd650e6b8616a0e1368:
+    input_sha256: 8b979c41aade254e546a4f2be107b400a3666892e6cb2b97b69d211800b9e543
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:44:38.402689+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.03
+            PARTIAL: 0.85
+          confidence: 0.77
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.05
+            PARTIAL: 0.34
+          confidence: 0.42
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.02
+            PARTIAL: 0.3
+          confidence: 0.52
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.05
+            PARTIAL: 0.86
+          confidence: 0.79
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4259
+        output_tokens: 177
+      elapsed_seconds: 0.1345
+      request_sha256: 4ca5e427f0ae4210ec84f6575075945204a968be2ef842ea38fd4b2e1ed5be98
+      request_sha256s:
+      - 4ca5e427f0ae4210ec84f6575075945204a968be2ef842ea38fd4b2e1ed5be98

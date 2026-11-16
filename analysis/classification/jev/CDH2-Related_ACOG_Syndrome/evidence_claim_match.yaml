@@ -5060,6 +5060,284 @@ inputs:
     - assertion_path: /differential_diagnoses/4
       evidence_path: /differential_diagnoses/4/evidence/1
       reference: PMID:15662031
+  255c4ba664ea4b04211999c0eae67a436f186262cb246115450267b3ae78948f:
+    claim:
+      about:
+        disease:
+          name: CDH2-Related ACOG Syndrome
+          disease_term:
+            preferred_term: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+            term:
+              id: MONDO:0030065
+              label: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+        context: []
+      assertion_type: Diagnosis
+      assertion:
+        name: Exome or genome sequencing with de novo CDH2 variant interpretation
+        description: 'Molecular diagnosis rests on finding a heterozygous CDH2 variant, confirmed de novo
+          by parental testing, in a child with developmental delay plus a midline brain malformation and/or
+          structural congenital heart disease. Two interpretation points follow from the published allelic
+          spectrum. First, missense changes should be weighted by domain: substitutions of conserved residues
+          in EC4-EC5, and particularly at the EC4-EC5 interdomain calcium site, are where the reported
+          pathogenic missense alleles sit, and a variant there deserves more weight than its in-silico
+          score alone would give it. Second, a CDH2 variant found on a cardiomyopathy gene panel is a
+          different claim entirely and does not diagnose ACOGS - the panel association is with adult arrhythmogenic
+          and dilated cardiomyopathy, is classified by ClinGen as Limited, and carries no expectation
+          of callosal, ocular or genital involvement.'
+        diagnosis_term:
+          preferred_term: exome or genome sequencing
+          term:
+            id: NCIT:C101293
+            label: Next Generation Sequencing
+          qualifiers:
+          - predicate:
+              preferred_term: has participant
+              term:
+                id: RO:0000057
+                label: has participant
+            value:
+              preferred_term: CDH2
+              term:
+                id: hgnc:1759
+                label: CDH2
+      selected_evidence:
+        snippet: CDH2 | HGNC:1759 | arrhythmogenic right ventricular cardiomyopathy | MONDO:0016587 |
+          AD | Limited
+        supports: SUPPORT
+    origin:
+      assertion_path: /diagnosis/0
+      evidence_path: /diagnosis/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: CGGV:assertion_c7a03805-bf73-4d2d-9756-c666c67be119-2018-07-13T160000.000Z
+      reference_title: CDH2 / arrhythmogenic right ventricular cardiomyopathy (Limited)
+      evidence_source: OTHER
+      explanation: 'Supports the caution about panel findings: the CDH2-cardiomyopathy gene-disease relationship
+        is separately curated by ClinGen and classified as Limited.'
+    first_seen_at: '2026-11-16T20:19:26.012836+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:19:26.012836+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:19:26.012836+00:00'
+    occurrences:
+    - assertion_path: /diagnosis/0
+      evidence_path: /diagnosis/0/evidence/1
+      reference: CGGV:assertion_c7a03805-bf73-4d2d-9756-c666c67be119-2018-07-13T160000.000Z
+  a321ea1fee84ffe15d0d0ead9eaf3ea963dafaaebd39fa5a2a22de068547b9df:
+    claim:
+      about:
+        disease:
+          name: CDH2-Related ACOG Syndrome
+          disease_term:
+            preferred_term: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+            term:
+              id: MONDO:0030065
+              label: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: acogs_organ_level_stochasticity
+        prompt: What determines which organs are affected, and how severely, in an individual with a given
+          CDH2 variant?
+        kind: KNOWLEDGE_GAP
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Structural Congenital Heart Disease
+        - phenotypes#Hypoplastic left heart syndrome
+        - phenotypes#Ventricular septal defect
+        rationale: A likely monozygotic twin pair sharing one pathogenic CDH2 variant - and therefore
+          essentially one genome and one intrauterine environment - had hypoplastic left heart syndrome
+          in one twin and a ventricular septal defect with pulmonary hypertension in the other. That is
+          close to a controlled experiment, and it rules out common genetic background as the sole explanation
+          for the well-known variable expressivity of CDH2 variants. What remains as candidate explanations
+          is stochastic variation in a threshold process (adhesive bond number crossing a critical value
+          at a particular place and time), post-zygotic somatic variation, or twin-specific vascular factors.
+          None has been tested. Until it is, prognostic counselling for a newly diagnosed ACOGS fetus
+          or infant cannot be based on the phenotype of an affected relative.
+        proposed_experiments:
+        - experiment_id: exp_acogs_twin_somatic_sequencing
+          name: Deep sequencing of discordant tissues in CDH2-variant twin pairs
+          description: Deep sequence cardiac and blood tissue from discordant CDH2-variant twins to test
+            whether post-zygotic somatic variation, mosaic variant allele fraction, or a second hit explains
+            the organ-level divergence.
+        - experiment_id: exp_acogs_registry_genotype_phenotype
+          experiment_design: HUMAN_OBSERVATIONAL
+          name: Prospective ACOGS registry with systematic organ-system phenotyping
+          description: Build a registry that phenotypes every ascertained individual across all four defining
+            organ systems with a fixed protocol (brain MRI, echocardiography, ophthalmology, genitourinary
+            assessment), so that the current genotype-phenotype picture stops being an artefact of which
+            specialist happened to see the patient.
+      selected_evidence:
+        snippet: have described such variable expressivity in twins with the same CDH2 variant.
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:41997214
+      reference_title: Phenotypic discordance in monozygotic twins with a CDH2 variant.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes that this degree of within-genotype discordance had not previously been
+        documented, which is why it is recorded as an open gap rather than an explained observation.
+    first_seen_at: '2026-11-16T20:19:26.016387+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:19:26.016387+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:19:26.016387+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/0
+      reference: PMID:41997214
+  b2e6b363b489e2032bf3d84e07baa68d5a1429a29b872bc2880664cc42a3c80e:
+    claim:
+      about:
+        disease:
+          name: CDH2-Related ACOG Syndrome
+          disease_term:
+            preferred_term: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+            term:
+              id: MONDO:0030065
+              label: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: acogs_no_model_of_the_human_allele
+        prompt: Does any existing animal or cellular model recapitulate ACOGS, or is the causal chain
+          from N-cadherin adhesion failure to the human malformations entirely inferential?
+        kind: HUMAN_MODEL_MISMATCH
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Failure of Midline Axon Pathfinding and Callosal Tract Formation
+        - pathophysiology#Loss of Neuroepithelial Adherens Junction Integrity and Neuronal Migration Failure
+        - pathophysiology#Adhesion Failure in Ocular and Genital Primordia
+        rationale: 'None of the three Cdh2 mouse models curated in this entry models this disease. (Those
+          three are not the whole Cdh2 mouse literature - a substantial body of brain-specific conditional-knockout
+          work exists and is relevant to the neuroepithelial node, but none of it carries an ACOGS allele
+          either.) The constitutive null is homozygous lethal by embryonic day 10, before the corpus callosum,
+          cortex, eye or genitalia are built, and heterozygous nulls are not reported as abnormal - so
+          the model that shows the cardiac requirement cannot show the neurodevelopmental one. The cardiac-specific
+          inducible knockout addresses the adult working myocardium and produces dilated cardiomyopathy,
+          a different disease. The p.H150Y knock-in models the allelic recessive ADHD disorder, has no
+          anatomical brain abnormality, and is homozygous. No knock-in of an ACOGS EC4-EC5 allele has
+          been made. The consequence for this entry is concrete: the pathophysiology nodes linking adhesion
+          failure to callosal agenesis, periventricular heterotopia and ocular/genital malformation are
+          tagged PROVISIONAL or HYPOTHETICAL, and should not be read as demonstrated causal chains.'
+        proposed_experiments:
+        - experiment_id: exp_acogs_knockin_mouse
+          experiment_design: TARGETED_PERTURBATION
+          name: Heterozygous knock-in of an ACOGS EC4-EC5 allele in mouse
+          description: Generate a mouse heterozygous for one of the recurrent ACOGS calcium-site substitutions
+            and score corpus callosum formation, cortical lamination and periventricular heterotopia,
+            cardiac septation, anterior-segment development and testicular descent. Compare directly against
+            a heterozygous null littermate to separate interference from haploinsufficiency in vivo.
+        - experiment_id: exp_acogs_patient_organoid_adhesion
+          name: Patient-derived cortical organoid and cardiac organoid adhesion assay
+          description: Derive iPSCs from ACOGS individuals and controls, and measure apical adherens-junction
+            integrity, neuroepithelial rosette architecture and neuronal migration in cortical organoids,
+            plus tissue cohesion in cardiac organoids, to test the two mechanistic nodes in human cells
+            carrying the real allele.
+      selected_evidence:
+        snippet: mutant embryos. Homozygous mutant embryos die by Day 10 of gestation. The
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/2
+      evidence_path: /discussions/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:9015265
+      reference_title: Developmental defects in mouse embryos lacking N-cadherin.
+      evidence_source: MODEL_ORGANISM
+      explanation: Early embryonic lethality of the homozygous null is the specific reason the mouse cannot
+        be used to test the neurodevelopmental arm of the mechanism.
+    first_seen_at: '2026-11-16T20:19:26.522231+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:19:26.522231+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:19:26.522231+00:00'
+    occurrences:
+    - assertion_path: /discussions/2
+      evidence_path: /discussions/2/evidence/0
+      reference: PMID:9015265
+  2eded99e2d8900800c49ed7a4be20d1ce7ea18a0f36cbc44226967b9038aa540:
+    claim:
+      about:
+        disease:
+          name: CDH2-Related ACOG Syndrome
+          disease_term:
+            preferred_term: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+            term:
+              id: MONDO:0030065
+              label: agenesis of corpus callosum, cardiac, ocular, and genital syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: acogs_no_model_of_the_human_allele
+        prompt: Does any existing animal or cellular model recapitulate ACOGS, or is the causal chain
+          from N-cadherin adhesion failure to the human malformations entirely inferential?
+        kind: HUMAN_MODEL_MISMATCH
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Failure of Midline Axon Pathfinding and Callosal Tract Formation
+        - pathophysiology#Loss of Neuroepithelial Adherens Junction Integrity and Neuronal Migration Failure
+        - pathophysiology#Adhesion Failure in Ocular and Genital Primordia
+        rationale: 'None of the three Cdh2 mouse models curated in this entry models this disease. (Those
+          three are not the whole Cdh2 mouse literature - a substantial body of brain-specific conditional-knockout
+          work exists and is relevant to the neuroepithelial node, but none of it carries an ACOGS allele
+          either.) The constitutive null is homozygous lethal by embryonic day 10, before the corpus callosum,
+          cortex, eye or genitalia are built, and heterozygous nulls are not reported as abnormal - so
+          the model that shows the cardiac requirement cannot show the neurodevelopmental one. The cardiac-specific
+          inducible knockout addresses the adult working myocardium and produces dilated cardiomyopathy,
+          a different disease. The p.H150Y knock-in models the allelic recessive ADHD disorder, has no
+          anatomical brain abnormality, and is homozygous. No knock-in of an ACOGS EC4-EC5 allele has
+          been made. The consequence for this entry is concrete: the pathophysiology nodes linking adhesion
+          failure to callosal agenesis, periventricular heterotopia and ocular/genital malformation are
+          tagged PROVISIONAL or HYPOTHETICAL, and should not be read as demonstrated causal chains.'
+        proposed_experiments:
+        - experiment_id: exp_acogs_knockin_mouse
+          experiment_design: TARGETED_PERTURBATION
+          name: Heterozygous knock-in of an ACOGS EC4-EC5 allele in mouse
+          description: Generate a mouse heterozygous for one of the recurrent ACOGS calcium-site substitutions
+            and score corpus callosum formation, cortical lamination and periventricular heterotopia,
+            cardiac septation, anterior-segment development and testicular descent. Compare directly against
+            a heterozygous null littermate to separate interference from haploinsufficiency in vivo.
+        - experiment_id: exp_acogs_patient_organoid_adhesion
+          name: Patient-derived cortical organoid and cardiac organoid adhesion assay
+          description: Derive iPSCs from ACOGS individuals and controls, and measure apical adherens-junction
+            integrity, neuroepithelial rosette architecture and neuronal migration in cortical organoids,
+            plus tissue cohesion in cardiac organoids, to test the two mechanistic nodes in human cells
+            carrying the real allele.
+      selected_evidence:
+        snippet: caused by a missense mutation in CDH2, which encodes the adhesion protein
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/2
+      evidence_path: /discussions/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:34702855
+      reference_title: CDH2 mutation affecting N-cadherin function causes attention-deficit hyperactivity
+        disorder in humans and mice.
+      evidence_source: MODEL_ORGANISM
+      explanation: The only knock-in mouse carrying a human CDH2 missense allele models the recessive
+        ADHD disorder, not ACOGS, so it does not fill this gap.
+    first_seen_at: '2026-11-16T20:19:26.523235+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:19:26.523235+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:19:26.523235+00:00'
+    occurrences:
+    - assertion_path: /discussions/2
+      evidence_path: /discussions/2/evidence/1
+      reference: PMID:34702855
 assessments:
   7e60870d9b32f347c6dfb67781e59be7398891075c80c7ee5ee2c9a205fc170e:
     input_sha256: 3c5b885209cf55c27a6d476e9bac2d72e4d5c57a594a56650e51429583463bc2
@@ -12160,3 +12438,456 @@ assessments:
       request_sha256: 1166b1d07c48ef94302c663c46eacb9b63cb55e5a13bc798192c261349b289c5
       request_sha256s:
       - 1166b1d07c48ef94302c663c46eacb9b63cb55e5a13bc798192c261349b289c5
+  837ad20f072b14fdacdfd303e16db448ae1c1c0257c886c3c8bfd76d95fe122c:
+    input_sha256: 255c4ba664ea4b04211999c0eae67a436f186262cb246115450267b3ae78948f
+    configuration_sha256: 32bdda1bc9d1e553670ba7901d46982c58e9cbd168e2217939e20caacda7a72a
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:19:26.012836+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.91
+            PARTIAL: 0.03
+          confidence: 0.86
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.98
+            PARTIAL: 0.01
+          confidence: 0.97
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.89
+            PARTIAL: 0.06
+          confidence: 0.83
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.51
+            PARTIAL: 0.1
+          confidence: 0.26
+        /assertion/diagnosis_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.74
+            PARTIAL: 0.14
+          confidence: 0.61
+        /assertion/diagnosis_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.81
+            PARTIAL: 0.12
+          confidence: 0.72
+        /assertion/diagnosis_term/qualifiers/0/predicate/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.68
+            PARTIAL: 0.16
+          confidence: 0.52
+        /assertion/diagnosis_term/qualifiers/0/predicate/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.73
+            PARTIAL: 0.15
+          confidence: 0.6
+        /assertion/diagnosis_term/qualifiers/0/value/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.7
+            PARTIAL: 0.09
+          confidence: 0.55
+        /assertion/diagnosis_term/qualifiers/0/value/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.63
+            PARTIAL: 0.09
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10469
+        output_tokens: 533
+      elapsed_seconds: 0.1921
+      request_sha256: afe8d14ae5d803b82045d8b82063f3f2bcaded6907cf179b43c75fa963f249b9
+      request_sha256s:
+      - afe8d14ae5d803b82045d8b82063f3f2bcaded6907cf179b43c75fa963f249b9
+  0ca68d871514923b617e6147005c798932194fdb17592e102d73c7b1bf392f29:
+    input_sha256: a321ea1fee84ffe15d0d0ead9eaf3ea963dafaaebd39fa5a2a22de068547b9df
+    configuration_sha256: b6ed17c8d9d9e9c25701eb463b7c388ef2a3ba45ba1e39d9ad49eafb19815cfd
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:19:26.016387+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.04
+            PARTIAL: 0.4
+          confidence: 0.34
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.0
+            PARTIAL: 0.06
+          confidence: 0.91
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.57
+            PARTIAL: 0.24
+          confidence: 0.35
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.06
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.37
+            PARTIAL: 0.28
+          confidence: 0.06
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.82
+            PARTIAL: 0.15
+          confidence: 0.73
+        /assertion/attaches_to:
+          label: MATCH
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.14
+            PARTIAL: 0.4
+          confidence: 0.19
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.1
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/proposed_experiments/0/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.48
+            PARTIAL: 0.32
+          confidence: 0.22
+        /assertion/proposed_experiments/0/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.27
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/proposed_experiments/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.33
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/proposed_experiments/1/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.65
+            PARTIAL: 0.24
+          confidence: 0.48
+        /assertion/proposed_experiments/1/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.79
+            PARTIAL: 0.18
+          confidence: 0.68
+        /assertion/proposed_experiments/1/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.63
+            PARTIAL: 0.26
+          confidence: 0.44
+        /assertion/proposed_experiments/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.71
+            PARTIAL: 0.25
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 15296
+        output_tokens: 747
+      elapsed_seconds: 0.2922
+      request_sha256: 671c57417f11b1a96af7554f744a1d032b7b294bb1285f97c2a0d54c3764cb5a
+      request_sha256s:
+      - 671c57417f11b1a96af7554f744a1d032b7b294bb1285f97c2a0d54c3764cb5a
+  b0d4e1eb27f50b1135e732bb9adbee537cec53769fe987f875320ea1c3505b0c:
+    input_sha256: b2e6b363b489e2032bf3d84e07baa68d5a1429a29b872bc2880664cc42a3c80e
+    configuration_sha256: 682a8a68e0839fb865455fca41fd2866536dc5d5efcdb351cae3ee1d2a65295c
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:19:26.522231+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.37
+            PARTIAL: 0.43
+          confidence: 0.14
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.45
+            PARTIAL: 0.4
+          confidence: 0.18
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.7
+            PARTIAL: 0.19
+          confidence: 0.55
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.21
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.69
+            PARTIAL: 0.2
+          confidence: 0.53
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.8
+            PARTIAL: 0.18
+          confidence: 0.7
+        /assertion/attaches_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.45
+            PARTIAL: 0.34
+          confidence: 0.18
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.41
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/proposed_experiments/0/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.73
+            PARTIAL: 0.16
+          confidence: 0.6
+        /assertion/proposed_experiments/0/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.77
+            PARTIAL: 0.17
+          confidence: 0.66
+        /assertion/proposed_experiments/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.72
+            PARTIAL: 0.23
+          confidence: 0.58
+        /assertion/proposed_experiments/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.74
+            PARTIAL: 0.23
+          confidence: 0.61
+        /assertion/proposed_experiments/1/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.73
+            PARTIAL: 0.17
+          confidence: 0.6
+        /assertion/proposed_experiments/1/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.84
+            PARTIAL: 0.13
+          confidence: 0.76
+        /assertion/proposed_experiments/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.87
+            PARTIAL: 0.11
+          confidence: 0.8
+      model: jev-1.13.0
+      usage:
+        input_tokens: 15504
+        output_tokens: 758
+      elapsed_seconds: 0.2357
+      request_sha256: 1b564e902fe5d8c280fef1ecb6772abacfd16ffbf9a66b7ed53e950587fca087
+      request_sha256s:
+      - 1b564e902fe5d8c280fef1ecb6772abacfd16ffbf9a66b7ed53e950587fca087
+  6062376db6c0fe498e7454f64e265d50651f03920e8bff9e187cd03e06acf0e5:
+    input_sha256: 2eded99e2d8900800c49ed7a4be20d1ce7ea18a0f36cbc44226967b9038aa540
+    configuration_sha256: 682a8a68e0839fb865455fca41fd2866536dc5d5efcdb351cae3ee1d2a65295c
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:19:26.523235+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.35
+            PARTIAL: 0.34
+          confidence: 0.02
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.07
+            PARTIAL: 0.43
+          confidence: 0.25
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.77
+            PARTIAL: 0.11
+          confidence: 0.66
+        /assertion/prompt:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.82
+            PARTIAL: 0.16
+          confidence: 0.73
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.72
+            PARTIAL: 0.14
+          confidence: 0.58
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.92
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/attaches_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.47
+            PARTIAL: 0.28
+          confidence: 0.2
+        /assertion/rationale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.72
+            PARTIAL: 0.23
+          confidence: 0.58
+        /assertion/proposed_experiments/0/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.77
+            PARTIAL: 0.13
+          confidence: 0.66
+        /assertion/proposed_experiments/0/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.78
+            PARTIAL: 0.15
+          confidence: 0.67
+        /assertion/proposed_experiments/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.63
+            PARTIAL: 0.26
+          confidence: 0.44
+        /assertion/proposed_experiments/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.62
+            PARTIAL: 0.3
+          confidence: 0.43
+        /assertion/proposed_experiments/1/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.69
+            PARTIAL: 0.19
+          confidence: 0.53
+        /assertion/proposed_experiments/1/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.74
+            PARTIAL: 0.2
+          confidence: 0.61
+        /assertion/proposed_experiments/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.73
+            PARTIAL: 0.22
+          confidence: 0.6
+      model: jev-1.13.0
+      usage:
+        input_tokens: 15504
+        output_tokens: 761
+      elapsed_seconds: 0.2512
+      request_sha256: a377bd04d3049eaa2d09c60c59033b0b1034dd616caa8182c9f402c0a62c918e
+      request_sha256s:
+      - a377bd04d3049eaa2d09c60c59033b0b1034dd616caa8182c9f402c0a62c918e

@@ -1,0 +1,5327 @@
+format_version: 2
+benchmark: evidence_claim_match
+source_file: kb/disorders/Immunodeficiency_127.yaml
+disease: Immunodeficiency 127
+inventory:
+  source_sha256: addc96b75458a3a7ca8e144acfa9af71c8554326a77bcd224cf39fa75b3c781a
+  extraction_sha256: 498166540e4e843714ebb69344a2abad67c31655f18886378e66d7e77c773d30
+  source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+  observed_at: '2026-11-16T21:53:46.372870+00:00'
+  complete: true
+  source_exists: true
+inputs:
+  7b32ab09d4bd0eaccc63ce8855143a4ca35716dd6a708717341e8e3100b9dd73:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Inheritance
+      assertion:
+        name: Autosomal recessive
+        inheritance_term:
+          preferred_term: Autosomal recessive inheritance
+          term:
+            id: HP:0000007
+            label: Autosomal recessive inheritance
+        description: Both reported index patients were homozygous for a private loss-of-function TNF variant.
+      selected_evidence:
+        snippet: Here we report two adults with recurrent pulmonary tuberculosis who are homozygous for
+          a private loss-of-function TNF variant.
+        supports: SUPPORT
+    origin:
+      assertion_path: /inheritance/0
+      evidence_path: /inheritance/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Homozygosity for a loss-of-function TNF allele in both index patients establishes recessive
+        inheritance.
+    first_seen_at: '2026-11-16T21:10:49.909290+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /inheritance/0
+      evidence_path: /inheritance/0/evidence/0
+      reference: PMID:39198650
+  288a827a56fa596db8bb03768ccff1dc8acd76f610b5b758beb27ff0a362e0a9:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Biallelic TNF Loss of Function
+        description: Homozygous private loss-of-function variants in TNF abolish production of tumor necrosis
+          factor.
+        biological_scale: MOLECULAR
+        genetic_context:
+          zygosity: HOMOZYGOUS
+          variant_origin: GERMLINE
+          functional_impact_category: LOSS_OF_FUNCTION
+          allele_type: frameshift insertion
+          description: Both affected first cousins are homozygous for the private c.190_191ins20 (p.P64Lfs*13)
+            frameshift allele; heterozygous relatives are unaffected.
+        molecular_functions:
+        - preferred_term: tumor necrosis factor receptor binding
+          term:
+            id: GO:0005164
+            label: tumor necrosis factor receptor binding
+          modifier: LOSS_OF_FUNCTION
+      selected_evidence:
+        snippet: two adults with recurrent pulmonary tuberculosis who are homozygous for a private loss-of-function
+          TNF variant
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Identifies the causal genotype as biallelic loss of function in TNF.
+    first_seen_at: '2026-11-16T21:10:50.429688+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      reference: PMID:39198650
+  afff2aa2f2bdb671119e1ba5e5a12a26637c1c0e1412d5bc2020f6109d8b323e:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Biallelic TNF Loss of Function
+            description: Homozygous private loss-of-function variants in TNF abolish production of tumor
+              necrosis factor.
+            biological_scale: MOLECULAR
+            genetic_context:
+              zygosity: HOMOZYGOUS
+              variant_origin: GERMLINE
+              functional_impact_category: LOSS_OF_FUNCTION
+              allele_type: frameshift insertion
+              description: Both affected first cousins are homozygous for the private c.190_191ins20 (p.P64Lfs*13)
+                frameshift allele; heterozygous relatives are unaffected.
+            molecular_functions:
+            - preferred_term: tumor necrosis factor receptor binding
+              term:
+                id: GO:0005164
+                label: tumor necrosis factor receptor binding
+              modifier: LOSS_OF_FUNCTION
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Absent Macrophage TNF Production
+        causal_link_type: DIRECT
+        description: The loss-of-function genotype is expressed as failure of the encoded cytokine to
+          be produced by the patients' myeloid cells.
+      selected_evidence:
+        snippet: Their leukocytes, including monocytes and monocyte-derived macrophages (MDMs) do not
+          produce TNF, even after stimulation with IFNγ
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Patient leukocytes carrying the variant fail to produce TNF, linking the genotype to
+        the absent cytokine.
+    first_seen_at: '2026-11-16T21:10:50.430813+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:39198650
+  70722cbb59255134082da75b745d036f45dfebe32c3946c081535910d85160a2:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: Absent Macrophage TNF Production
+            description: 'Patient leukocytes, including monocytes and monocyte-derived macrophages, produce
+              no TNF even when stimulated with IFN-gamma. Notably this defect does not extend to inflammation
+              generally: the patients mount normal clinical and biological inflammatory responses, and
+              blood leukocyte subset development is normal.'
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: monocyte-derived macrophage
+              term:
+                id: CL:0000235
+                label: macrophage
+            - preferred_term: monocyte
+              term:
+                id: CL:0000576
+                label: monocyte
+            biological_processes:
+            - preferred_term: tumor necrosis factor production
+              term:
+                id: GO:0032640
+                label: tumor necrosis factor production
+              modifier: ABSENT
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Impaired Macrophage Respiratory Burst
+        causal_link_type: DIRECT
+        description: 'Loss of the autocrine TNF signal prevents GM-CSF-matured macrophages from acquiring
+          a competent respiratory burst. That the link is causal and TNF-dependent is shown by rescue:
+          adding TNF back to TNF-deficient iPSC-derived macrophages restores the burst.'
+      selected_evidence:
+        snippet: The stimulation of TNF-deficient iPS-cell-derived macrophages with TNF rescued the respiratory
+          burst.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Restoring TNF restores the respiratory burst, establishing that the absent cytokine
+        causes the burst defect rather than merely accompanying it.
+    first_seen_at: '2026-11-16T21:10:50.765343+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      reference: PMID:39198650
+  fe906be8eb9d21b995fa6f83b11c8449ae4de39b0cb244a419ddfaf31dd92f35:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: TNF- or TNFR1-deficient induced pluripotent stem (iPS)-cell-derived GM-CSF-matured macrophages
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: TNFR1 deficiency phenocopies TNF deficiency, identifying TNFR1 as the receptor through
+        which the signal acts.
+    first_seen_at: '2026-11-16T21:10:50.794532+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/1
+      reference: PMID:39198650
+  a90c5882b47080a389271106fa52570fb9e85639738e0e93feba77a0c683b5c7:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Absent Macrophage TNF Production
+        description: 'Patient leukocytes, including monocytes and monocyte-derived macrophages, produce
+          no TNF even when stimulated with IFN-gamma. Notably this defect does not extend to inflammation
+          generally: the patients mount normal clinical and biological inflammatory responses, and blood
+          leukocyte subset development is normal.'
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        - preferred_term: monocyte
+          term:
+            id: CL:0000576
+            label: monocyte
+        biological_processes:
+        - preferred_term: tumor necrosis factor production
+          term:
+            id: GO:0032640
+            label: tumor necrosis factor production
+          modifier: ABSENT
+      selected_evidence:
+        snippet: Their leukocytes, including monocytes and monocyte-derived macrophages (MDMs) do not
+          produce TNF, even after stimulation with IFNγ
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Directly documents absent TNF production by patient monocytes and macrophages.
+    first_seen_at: '2026-11-16T21:10:50.764124+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      reference: PMID:39198650
+  4150912e7e8f29ec897473474af475f54a31e46afd74232fdd03bb27f0f10810:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: an impairment in the respiratory burst was observed in granulocyte-macrophage colony-stimulating
+          factor (GM-CSF)-matured MDMs and alveolar macrophage-like (AML) cells
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Documents the respiratory burst impairment in the two macrophage populations from patients.
+    first_seen_at: '2026-11-16T21:10:50.793859+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      reference: PMID:39198650
+  699913299ae296bf5db09335f740c4808d7a6bc1606bf2aecb80f5d25b1d6f54:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: Tumor necrosis factor (TNF) signalling via the TNF receptor 1 (TNF-R1) is required for
+          host resistance to mycobacterial infection.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:10878503
+      reference_title: Tumor necrosis factor receptor 2 plays a minor role for mycobacterial immunity.
+      evidence_source: MODEL_ORGANISM
+      explanation: Supports attributing the signal specifically to TNFR1 rather than TNFR2, which the
+        entry asserts. Indirect because it is a murine BCG-infection comparison of receptor knockouts
+        rather than a human study of this disorder.
+    first_seen_at: '2026-11-16T21:10:50.897158+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/2
+      reference: PMID:10878503
+  4a2610f46b1cc282ad36af1ccb59c1cfd7df16472b518a8d6fe0a62ddb88b403:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: healthy control MDMs and AML cells differentiated with TNF blockers in vitro, and in
+          lung macrophages treated with TNF blockers ex vivo
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/3
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Pharmacological TNF blockade in control macrophages phenocopies the genetic defect,
+        which is what grounds the parallel with anti-TNF tuberculosis risk.
+    first_seen_at: '2026-11-16T21:10:50.952133+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/3
+      reference: PMID:39198650
+  4278c580f7f4dfda185f2906372c46e1cacdca09d1ec06236abd55db1c78632c:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: No defect in ROS production was observed in neutrophils and monocytes from P1 and P2
+          after stimulation with PMA, suggesting that the defect was macrophage specific
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/5
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Establishes that the burst defect is confined to macrophages and spares neutrophils
+        and monocytes. This is what the macrophage-restriction claim and the macrophage_restricted_burst_defect
+        discussion rest on.
+    first_seen_at: '2026-11-16T21:10:51.025468+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/5
+      reference: PMID:39198650
+  44f4b6a1cd830b84bedd662720e650a1f7466d657cee216d266f65396a567858:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: These findings contrast with those for patients with inherited complete deficiency of
+          the respiratory burst across all phagocytes, who are prone to multiple infections
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/6
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Draws the contrast with chronic granulomatous disease, where the burst is absent in
+        every phagocyte and susceptibility is correspondingly broad.
+    first_seen_at: '2026-11-16T21:10:51.074964+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/6
+      reference: PMID:39198650
+  766d171b0731c3de637a157a70db04ba044bf206d3129453c5dce7cd16d58a61:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Impaired Macrophage Respiratory Burst
+        description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells from
+          TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced in
+          TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control macrophages
+          differentiated with TNF blockers in vitro and in lung macrophages treated with TNF blockers
+          ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk. Crucially the defect
+          is confined to this macrophage compartment rather than affecting all phagocytes.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: alveolar macrophage
+          term:
+            id: CL:0000583
+            label: alveolar macrophage
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: respiratory burst
+          term:
+            id: GO:0045730
+            label: respiratory burst
+          modifier: DECREASED
+        - preferred_term: superoxide metabolic process
+          term:
+            id: GO:0006801
+            label: superoxide metabolic process
+          modifier: DECREASED
+      selected_evidence:
+        snippet: anti-TNF-α therapy (infliximab, adalimumab, golimumab, certolizumab pegol and etanercept)
+          is associated with a two-to four-fold increase in the risk of active tuberculosis
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/4
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:29459143
+      reference_title: 'ESCMID Study Group for Infections in Compromised Hosts (ESGICH) Consensus Document
+        on the safety of targeted and biological therapies: an infectious diseases perspective (Soluble
+        immune effector molecules [I]: anti-tumor necrosis factor-α agents).'
+      evidence_source: OTHER
+      explanation: Quantifies the clinical counterpart of the in-vitro blockade result - a two-to-fourfold
+        rise in active tuberculosis on anti-TNF therapy. Indirect for this disorder because it is a consensus
+        safety review of therapeutic blockade rather than a study of inherited TNF deficiency.
+    first_seen_at: '2026-11-16T21:10:51.023860+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/4
+      reference: PMID:29459143
+  1cb80c57cb210d62b4bd5ed2548b24ca5ae69c691732c0f3fa4e4c0ab550b526:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Impaired Macrophage Respiratory Burst
+            description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells
+              from TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced
+              in TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control
+              macrophages differentiated with TNF blockers in vitro and in lung macrophages treated with
+              TNF blockers ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk.
+              Crucially the defect is confined to this macrophage compartment rather than affecting all
+              phagocytes.
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: alveolar macrophage
+              term:
+                id: CL:0000583
+                label: alveolar macrophage
+            - preferred_term: GM-CSF-matured monocyte-derived macrophage
+              term:
+                id: CL:0000235
+                label: macrophage
+            biological_processes:
+            - preferred_term: respiratory burst
+              term:
+                id: GO:0045730
+                label: respiratory burst
+              modifier: DECREASED
+            - preferred_term: superoxide metabolic process
+              term:
+                id: GO:0006801
+                label: superoxide metabolic process
+              modifier: DECREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Failure of Macrophage Control of Mycobacterium tuberculosis
+        causal_link_type: DIRECT
+        description: The oxidative burst is the effector step by which macrophages restrict intracellular
+          M. tuberculosis, so its loss removes that control.
+      selected_evidence:
+        snippet: Human TNF is required for respiratory-burst-dependent immunity to Mycobacterium tuberculosis
+          in macrophages
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: States that the immunity lost is specifically the respiratory-burst-dependent macrophage
+        control of M. tuberculosis.
+    first_seen_at: '2026-11-16T21:10:51.177286+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      reference: PMID:39198650
+  70f852975283b5cef498d99c73dba26b5735586891c110baaa3cbf5a43d504ea:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Impaired Macrophage Respiratory Burst
+            description: GM-CSF-matured monocyte-derived macrophages and alveolar macrophage-like cells
+              from TNF-deficient patients show an impaired respiratory burst. The same defect is reproduced
+              in TNF- and TNFR1-deficient iPSC-derived macrophages, and phenocopied in healthy-control
+              macrophages differentiated with TNF blockers in vitro and in lung macrophages treated with
+              TNF blockers ex vivo — which is why therapeutic TNF blockade carries tuberculosis risk.
+              Crucially the defect is confined to this macrophage compartment rather than affecting all
+              phagocytes.
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: alveolar macrophage
+              term:
+                id: CL:0000583
+                label: alveolar macrophage
+            - preferred_term: GM-CSF-matured monocyte-derived macrophage
+              term:
+                id: CL:0000235
+                label: macrophage
+            biological_processes:
+            - preferred_term: respiratory burst
+              term:
+                id: GO:0045730
+                label: respiratory burst
+              modifier: DECREASED
+            - preferred_term: superoxide metabolic process
+              term:
+                id: GO:0006801
+                label: superoxide metabolic process
+              modifier: DECREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Failure of Macrophage Control of Listeria monocytogenes
+        causal_link_type: DIRECT
+        description: The same macrophage compartment fails to control Listeria monocytogenes, another
+          intramacrophagic organism, and TNF add-back restores that control.
+      selected_evidence:
+        snippet: Thus, TNF signalling in human GM-CSF-matured MDMs is crucial for the control of L. monocytogenes
+          infection and/or replication.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: States the causal dependence of Listeria control on TNF signalling in the same macrophage
+        population.
+    first_seen_at: '2026-11-16T21:10:51.254190+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      reference: PMID:39198650
+  a7158633e24d363e1fbd49a4a96b059961b25c22c9082791b83a3868a405c11d:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Failure of Macrophage Control of Listeria monocytogenes
+        description: The same macrophage defect impairs control of a second intramacrophagic organism.
+          GM-CSF-matured monocyte-derived macrophages from both patients yielded more Listeria monocytogenes
+          colony-forming units than controls, and TNF stimulation reduced viable bacteria — the same rescue
+          logic that establishes the respiratory burst edge. Infliximab-treated control macrophages reproduce
+          the phenotype. This is why the defect is better stated as impaired control of intramacrophagic
+          bacteria than as M. tuberculosis-specific.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: defense response to bacterium
+          term:
+            id: GO:0042742
+            label: defense response to bacterium
+          modifier: DECREASED
+      selected_evidence:
+        snippet: Stimulation of the patients' cells with TNF led to a decrease in viable L. monocytogenes
+          levels
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: TNF add-back reduces viable Listeria in patient macrophages, establishing the control
+        defect as TNF-dependent rather than incidental.
+    first_seen_at: '2026-11-16T21:10:51.318051+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/0
+      reference: PMID:39198650
+  cde01e57820a24c9a0ddbf81ef76f0e74ec472c4575235497cbf6a6e23d54631:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Failure of Macrophage Control of Listeria monocytogenes
+        description: The same macrophage defect impairs control of a second intramacrophagic organism.
+          GM-CSF-matured monocyte-derived macrophages from both patients yielded more Listeria monocytogenes
+          colony-forming units than controls, and TNF stimulation reduced viable bacteria — the same rescue
+          logic that establishes the respiratory burst edge. Infliximab-treated control macrophages reproduce
+          the phenotype. This is why the defect is better stated as impaired control of intramacrophagic
+          bacteria than as M. tuberculosis-specific.
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: GM-CSF-matured monocyte-derived macrophage
+          term:
+            id: CL:0000235
+            label: macrophage
+        biological_processes:
+        - preferred_term: defense response to bacterium
+          term:
+            id: GO:0042742
+            label: defense response to bacterium
+          modifier: DECREASED
+      selected_evidence:
+        snippet: TNF deficiency may have also had an important role, as TNF-deficient mice are susceptible
+          to Listeria and the rates of Listeria infection/replication were clearly high in the patients
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The authors' own argument that TNF deficiency contributed to the clinical listeriosis
+        rather than it being an incidental pregnancy complication.
+    first_seen_at: '2026-11-16T21:10:51.454030+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3
+      evidence_path: /pathophysiology/3/evidence/1
+      reference: PMID:39198650
+  803fbd44b030c6f8426b6e83810a9d1eed60f20d55fa917d9eb653b2826e442e:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /pathophysiology/3
+          value:
+            name: Failure of Macrophage Control of Listeria monocytogenes
+            description: The same macrophage defect impairs control of a second intramacrophagic organism.
+              GM-CSF-matured monocyte-derived macrophages from both patients yielded more Listeria monocytogenes
+              colony-forming units than controls, and TNF stimulation reduced viable bacteria — the same
+              rescue logic that establishes the respiratory burst edge. Infliximab-treated control macrophages
+              reproduce the phenotype. This is why the defect is better stated as impaired control of
+              intramacrophagic bacteria than as M. tuberculosis-specific.
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: GM-CSF-matured monocyte-derived macrophage
+              term:
+                id: CL:0000235
+                label: macrophage
+            biological_processes:
+            - preferred_term: defense response to bacterium
+              term:
+                id: GO:0042742
+                label: defense response to bacterium
+              modifier: DECREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Severe Listeria infection
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        description: One of the two patients developed culture-positive Listeria septic shock during pregnancy.
+          Pregnancy is itself a risk factor for listeriosis, so the authors present TNF deficiency as
+          a contributing rather than sufficient cause; the edge is recorded as indirect for that reason.
+      selected_evidence:
+        snippet: The pregnancy may itself have contributed to the development of listeriosis
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/3/downstream/0
+      evidence_path: /pathophysiology/3/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/3
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The authors explicitly qualify the causal attribution, which is why this edge is not
+        marked DIRECT.
+    first_seen_at: '2026-11-16T21:10:51.455049+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/3/downstream/0
+      evidence_path: /pathophysiology/3/downstream/0/evidence/0
+      reference: PMID:39198650
+  8197c48f3cc15dc2fc77eda7ad13a0b6e2f4ddeb64b03c934096cad25d99185f:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Failure of Macrophage Control of Mycobacterium tuberculosis
+        description: 'Without a competent respiratory burst, macrophages cannot restrict Mycobacterium
+          tuberculosis. The defect is selective rather than absent elsewhere: immunity to weakly virulent
+          mycobacteria — including BCG — and to many other infectious agents is preserved, so these individuals
+          are not broadly infection-prone, but control of at least one other intramacrophagic organism,
+          Listeria monocytogenes, is also impaired.'
+        biological_scale: ORGANISM
+        biological_processes:
+        - preferred_term: defense response to bacterium
+          term:
+            id: GO:0042742
+            label: defense response to bacterium
+          modifier: DECREASED
+      selected_evidence:
+        snippet: Human TNF is required for respiratory-burst-dependent immunity to Mycobacterium tuberculosis
+          in macrophages but is surprisingly redundant otherwise, including for inflammation and immunity
+          to weakly virulent mycobacteria and many other infectious agents.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/4
+      evidence_path: /pathophysiology/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: States both the lost function and the striking narrowness of the defect, which is what
+        defines this disease.
+    first_seen_at: '2026-11-16T21:10:51.535953+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/4
+      evidence_path: /pathophysiology/4/evidence/0
+      reference: PMID:39198650
+  a662db5c0d2a30e13c8b46e3f5a8272c0a7c9e056ee7c4b1d5de1d9f1c09ba30:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /pathophysiology/4
+          value:
+            name: Failure of Macrophage Control of Mycobacterium tuberculosis
+            description: 'Without a competent respiratory burst, macrophages cannot restrict Mycobacterium
+              tuberculosis. The defect is selective rather than absent elsewhere: immunity to weakly virulent
+              mycobacteria — including BCG — and to many other infectious agents is preserved, so these
+              individuals are not broadly infection-prone, but control of at least one other intramacrophagic
+              organism, Listeria monocytogenes, is also impaired.'
+            biological_scale: ORGANISM
+            biological_processes:
+            - preferred_term: defense response to bacterium
+              term:
+                id: GO:0042742
+                label: defense response to bacterium
+              modifier: DECREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Recurrent pulmonary tuberculosis
+        causal_link_type: DIRECT
+        description: Loss of macrophage control of M. tuberculosis is expressed clinically as recurrent
+          pulmonary tuberculosis in otherwise healthy adults.
+      selected_evidence:
+        snippet: Here we report two adults with recurrent pulmonary tuberculosis who are homozygous for
+          a private loss-of-function TNF variant.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/4/downstream/0
+      evidence_path: /pathophysiology/4/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/4
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Connects the TNF genotype to the recurrent pulmonary tuberculosis phenotype in the
+        index patients.
+    first_seen_at: '2026-11-16T21:10:51.619324+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/4/downstream/0
+      evidence_path: /pathophysiology/4/downstream/0/evidence/0
+      reference: PMID:39198650
+  fc67524425998d22ff723d3da5f59bc1f524234e8048ed3d2d2560151ca83a52:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Infectious
+        name: Severe Listeria infection
+        description: Culture-positive Listeria monocytogenes septic shock with clinical chorioamnionitis
+          at 28 weeks of pregnancy in one of the two reported patients, treated successfully with trimethoprim-sulfamethoxazole
+          and ampicillin. Pregnancy is itself a risk factor for listeriosis, so this is presented by the
+          authors as a contributing rather than sufficient consequence of TNF deficiency; the supporting
+          in-vitro finding is that patient macrophages control Listeria poorly and are rescued by TNF.
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Severe Listeria infection
+          term:
+            id: HP:5210020
+            label: Severe Listeria infection
+      selected_evidence:
+        snippet: Blood cultures were positive for Listeria monocytogenes.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents culture-confirmed listeriosis in one of the two reported patients.
+    first_seen_at: '2026-11-16T21:10:51.811725+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      reference: PMID:39198650
+  8bcd89cfa50165455f63aadfdd242f01398217022ef7c7b31c19f4912c15e6d9:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Infectious
+        name: Recurrent pulmonary tuberculosis
+        description: Recurrent pulmonary infection with Mycobacterium tuberculosis in otherwise healthy
+          adults, typically presenting from the late teens. Relapse occurs but most episodes respond to
+          standard antituberculous treatment.
+        phenotype_term:
+          preferred_term: Recurrent pulmonary tuberculosis
+          term:
+            id: HP:0032262
+            label: Pulmonary tuberculosis
+          temporality: RECURRENT
+      selected_evidence:
+        snippet: Here we report two adults with recurrent pulmonary tuberculosis who are homozygous for
+          a private loss-of-function TNF variant.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Reports recurrent pulmonary tuberculosis as the presenting and defining phenotype.
+    first_seen_at: '2026-11-16T21:10:51.716781+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      reference: PMID:39198650
+  24cb0546affecfe9d7342092f90dcc05498b973d2a2c014d1d6aaafcedd025a7:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Infectious
+        name: Severe Listeria infection
+        description: Culture-positive Listeria monocytogenes septic shock with clinical chorioamnionitis
+          at 28 weeks of pregnancy in one of the two reported patients, treated successfully with trimethoprim-sulfamethoxazole
+          and ampicillin. Pregnancy is itself a risk factor for listeriosis, so this is presented by the
+          authors as a contributing rather than sufficient consequence of TNF deficiency; the supporting
+          in-vitro finding is that patient macrophages control Listeria poorly and are rescued by TNF.
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Severe Listeria infection
+          term:
+            id: HP:5210020
+            label: Severe Listeria infection
+      selected_evidence:
+        snippet: One of the two patients had listeriosis during pregnancy.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: States the frequency within the reported cohort, one of two.
+    first_seen_at: '2026-11-16T21:10:51.999492+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/1
+      reference: PMID:39198650
+  52cec7d358448ca1bb834ab332e4992e2a38142d03126819ea0d6d76688d3bde:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Onset of tuberculosis
+        age_range: late second decade
+        notes: P1 was diagnosed with pulmonary tuberculosis at 19 years and P2 at 18 years, with relapse
+          in P2 eight months after a six-month HRZE course. Neither had disease in childhood despite BCG
+          vaccination, so the susceptibility only becomes apparent with adult Mycobacterium tuberculosis
+          exposure.
+      selected_evidence:
+        snippet: She was diagnosed with pulmonary TB at the age of 19 years, presenting with dry cough,
+          pleuritic pain, fever
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Records age at first tuberculosis episode in the first patient.
+    first_seen_at: '2026-11-16T21:10:52.000348+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/0
+      reference: PMID:39198650
+  2216c5d74a0d5df1f55de2333919eeea23195877134f6ac50a9bd1691d165ba2:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Environmental
+      assertion:
+        name: Exposure to Mycobacterium tuberculosis
+        description: An obligate trigger rather than a risk factor. The TNF-null genotype is clinically
+          silent without Mycobacterium tuberculosis challenge, and both patients were otherwise healthy
+          between episodes.
+        exposure_term:
+          preferred_term: exposure to Mycobacterium tuberculosis
+      selected_evidence:
+        snippet: Human TNF is required for respiratory-burst-dependent immunity to Mycobacterium tuberculosis
+          in macrophages but is surprisingly redundant otherwise, including for inflammation and immunity
+          to weakly virulent mycobacteria and many other infectious agents.
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/0
+      evidence_path: /environmental/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Establishes that M. tuberculosis specifically, and not mycobacteria generally, is the
+        organism this defect fails against.
+    first_seen_at: '2026-11-16T21:10:52.222601+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /environmental/0
+      evidence_path: /environmental/0/evidence/0
+      reference: PMID:39198650
+  926646256492a7dbbbc69932712bee7460444297db25c29497d161be9533f142:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: ProgressionInfo
+      assertion:
+        phase: Onset of tuberculosis
+        age_range: late second decade
+        notes: P1 was diagnosed with pulmonary tuberculosis at 19 years and P2 at 18 years, with relapse
+          in P2 eight months after a six-month HRZE course. Neither had disease in childhood despite BCG
+          vaccination, so the susceptibility only becomes apparent with adult Mycobacterium tuberculosis
+          exposure.
+      selected_evidence:
+        snippet: At the age of 18 years, he presented with left pulmonary TB with pleural effusion, which
+          was treated for 6 months with HRZE. Then, 8 months later, he was hospitalized due to a relapse
+          of TB.
+        supports: SUPPORT
+    origin:
+      assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Records age at onset and the relapse that defines the recurrent course in the second
+        patient.
+    first_seen_at: '2026-11-16T21:10:52.221813+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /progression/0
+      evidence_path: /progression/0/evidence/1
+      reference: PMID:39198650
+  d19a3fd8f9a097839dd6414166e505b645d3dd2b687b9930a0d55b9d88ac3457:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /environmental/0
+          value:
+            name: Exposure to Mycobacterium tuberculosis
+            description: An obligate trigger rather than a risk factor. The TNF-null genotype is clinically
+              silent without Mycobacterium tuberculosis challenge, and both patients were otherwise healthy
+              between episodes.
+            exposure_term:
+              preferred_term: exposure to Mycobacterium tuberculosis
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: Failure of Macrophage Control of Mycobacterium tuberculosis
+        environmental_effect: TRIGGERS
+        causal_link_type: DIRECT
+        description: Infection supplies the organism that the TNF-deficient macrophage cannot control;
+          without exposure there is no disease.
+      selected_evidence:
+        snippet: we studied two first-cousin Colombian adults with unexplained recurrent pulmonary TB
+          but no adverse reaction to live BCG vaccination
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/0/influences_mechanisms/0
+      evidence_path: /environmental/0/influences_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/0
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The contrast between virulent M. tuberculosis causing disease and live BCG being tolerated
+        shows the exposure is agent-specific.
+    first_seen_at: '2026-11-16T21:10:52.453393+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /environmental/0/influences_mechanisms/0
+      evidence_path: /environmental/0/influences_mechanisms/0/evidence/0
+      reference: PMID:39198650
+  5cab3e304ebd6a2165584a9f86e2a12f97b5d50ef47c305b596640fc99e264ec:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Genetic
+      assertion:
+        name: TNF
+        notes: A homozygous private frameshift variant in TNF, c.190_191ins20 (p.P64Lfs*13) in exon 2,
+          segregating in a large consanguineous Colombian family. The two affected individuals are first
+          cousins. The frameshift destroys the mature TNF homology domain, abolishing intracellular, transmembrane
+          and secreted TNF.
+        gene_term:
+          preferred_term: TNF
+          term:
+            id: hgnc:11892
+            label: TNF
+        relationship_type: CAUSATIVE
+        variant_origin: GERMLINE
+        variants:
+        - name: NM_000594.4:c.190_191ins20 (p.Pro64LeufsTer13)
+          description: A 20-nucleotide insertion in exon 2 causing a frameshift from codon 64 with a premature
+            termination codon 13 residues downstream, destroying the mature TNF homology domain. Private
+            to the kindred and homozygous in both affected first cousins.
+          type: frameshift insertion
+          clinical_significance: PATHOGENIC
+          gene:
+            preferred_term: TNF
+            term:
+              id: hgnc:11892
+              label: TNF
+          functional_effects:
+          - type: LOSS_OF_FUNCTION
+            description: Abolishes production of intracellular, transmembrane and secreted TNF, and so
+              all TNF receptor binding.
+      selected_evidence:
+        snippet: two adults with recurrent pulmonary tuberculosis who are homozygous for a private loss-of-function
+          TNF variant
+        supports: SUPPORT
+    origin:
+      assertion_path: /genetic/0
+      evidence_path: /genetic/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes TNF as the causal gene and the variants as homozygous loss of function.
+    first_seen_at: '2026-11-16T21:10:52.454210+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /genetic/0
+      evidence_path: /genetic/0/evidence/0
+      reference: PMID:39198650
+  e3506cb5df304251bcd67f9a0f1d9395362d334a75ad67413e673c14ccc2d44c:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Genetic
+      assertion:
+        name: TNF
+        notes: A homozygous private frameshift variant in TNF, c.190_191ins20 (p.P64Lfs*13) in exon 2,
+          segregating in a large consanguineous Colombian family. The two affected individuals are first
+          cousins. The frameshift destroys the mature TNF homology domain, abolishing intracellular, transmembrane
+          and secreted TNF.
+        gene_term:
+          preferred_term: TNF
+          term:
+            id: hgnc:11892
+            label: TNF
+        relationship_type: CAUSATIVE
+        variant_origin: GERMLINE
+        variants:
+        - name: NM_000594.4:c.190_191ins20 (p.Pro64LeufsTer13)
+          description: A 20-nucleotide insertion in exon 2 causing a frameshift from codon 64 with a premature
+            termination codon 13 residues downstream, destroying the mature TNF homology domain. Private
+            to the kindred and homozygous in both affected first cousins.
+          type: frameshift insertion
+          clinical_significance: PATHOGENIC
+          gene:
+            preferred_term: TNF
+            term:
+              id: hgnc:11892
+              label: TNF
+          functional_effects:
+          - type: LOSS_OF_FUNCTION
+            description: Abolishes production of intracellular, transmembrane and secreted TNF, and so
+              all TNF receptor binding.
+      selected_evidence:
+        snippet: Pedigree of two related kindreds showing familial segregation of the c.190_191ins20 (p.P64Lfs*13)
+          TNF allele.
+        supports: SUPPORT
+    origin:
+      assertion_path: /genetic/0
+      evidence_path: /genetic/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names the specific frameshift allele and documents its familial segregation.
+    first_seen_at: '2026-11-16T21:10:52.689110+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /genetic/0
+      evidence_path: /genetic/0/evidence/1
+      reference: PMID:39198650
+  58f76b01862ee88b73dfb7132b6b093ab1a1b20fa53f651eae39fe983deb6b3d:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Genetic
+      assertion:
+        name: TNF
+        notes: A homozygous private frameshift variant in TNF, c.190_191ins20 (p.P64Lfs*13) in exon 2,
+          segregating in a large consanguineous Colombian family. The two affected individuals are first
+          cousins. The frameshift destroys the mature TNF homology domain, abolishing intracellular, transmembrane
+          and secreted TNF.
+        gene_term:
+          preferred_term: TNF
+          term:
+            id: hgnc:11892
+            label: TNF
+        relationship_type: CAUSATIVE
+        variant_origin: GERMLINE
+        variants:
+        - name: NM_000594.4:c.190_191ins20 (p.Pro64LeufsTer13)
+          description: A 20-nucleotide insertion in exon 2 causing a frameshift from codon 64 with a premature
+            termination codon 13 residues downstream, destroying the mature TNF homology domain. Private
+            to the kindred and homozygous in both affected first cousins.
+          type: frameshift insertion
+          clinical_significance: PATHOGENIC
+          gene:
+            preferred_term: TNF
+            term:
+              id: hgnc:11892
+              label: TNF
+          functional_effects:
+          - type: LOSS_OF_FUNCTION
+            description: Abolishes production of intracellular, transmembrane and secreted TNF, and so
+              all TNF receptor binding.
+      selected_evidence:
+        snippet: We studied two related patients from a large consanguineous family from Colombia
+        supports: SUPPORT
+    origin:
+      assertion_path: /genetic/0
+      evidence_path: /genetic/0/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Records the consanguineous kindred in which the private homozygous allele was ascertained.
+    first_seen_at: '2026-11-16T21:10:52.690153+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /genetic/0
+      evidence_path: /genetic/0/evidence/2
+      reference: PMID:39198650
+  38f7d1216025ca450ecaa5e44d562586ab73f3d50369d7817e7838918382ac69:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /genetic/0
+          value:
+            name: TNF
+            notes: A homozygous private frameshift variant in TNF, c.190_191ins20 (p.P64Lfs*13) in exon
+              2, segregating in a large consanguineous Colombian family. The two affected individuals
+              are first cousins. The frameshift destroys the mature TNF homology domain, abolishing intracellular,
+              transmembrane and secreted TNF.
+            gene_term:
+              preferred_term: TNF
+              term:
+                id: hgnc:11892
+                label: TNF
+            relationship_type: CAUSATIVE
+            variant_origin: GERMLINE
+          role: ancestor
+      assertion_type: Variant
+      assertion:
+        name: NM_000594.4:c.190_191ins20 (p.Pro64LeufsTer13)
+        description: A 20-nucleotide insertion in exon 2 causing a frameshift from codon 64 with a premature
+          termination codon 13 residues downstream, destroying the mature TNF homology domain. Private
+          to the kindred and homozygous in both affected first cousins.
+        type: frameshift insertion
+        clinical_significance: PATHOGENIC
+        gene:
+          preferred_term: TNF
+          term:
+            id: hgnc:11892
+            label: TNF
+        functional_effects:
+        - type: LOSS_OF_FUNCTION
+          description: Abolishes production of intracellular, transmembrane and secreted TNF, and so all
+            TNF receptor binding.
+      selected_evidence:
+        snippet: Pedigree of two related kindreds showing familial segregation of the c.190_191ins20 (p.P64Lfs*13)
+          TNF allele.
+        supports: SUPPORT
+    origin:
+      assertion_path: /genetic/0/variants/0
+      evidence_path: /genetic/0/variants/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /genetic/0
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names the allele in both cDNA and protein notation and documents its familial segregation.
+    first_seen_at: '2026-11-16T21:10:52.942784+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /genetic/0/variants/0
+      evidence_path: /genetic/0/variants/0/evidence/0
+      reference: PMID:39198650
+  3a2ebae00f18188af2105632a4dcecfafda4688a93cb34dd3a9b6fe3ac038faf:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /experimental_models/0
+          value:
+            name: TNF- and TNFR1-deficient iPSC-derived GM-CSF-matured macrophages
+            experimental_model_type: IPSC_DERIVED_MODEL
+            description: Induced pluripotent stem cell-derived macrophages deficient in TNF or its receptor
+              TNFR1, matured with GM-CSF. Used both to reproduce the patient respiratory burst defect
+              and, by TNF add-back, to demonstrate that the defect is TNF-dependent and reversible.
+          role: ancestor
+      assertion_type: ModelMechanismLink
+      assertion:
+        target: Impaired Macrophage Respiratory Burst
+        relationship: RECAPITULATES
+        fidelity: HIGH
+        description: TNF- and TNFR1-deficient iPSC-derived macrophages reproduce the impaired respiratory
+          burst seen in patient cells, and the deficiency is corrected by exogenous TNF.
+        limitations: An engineered human cell model rather than patient tissue, and macrophages matured
+          in vitro do not fully reproduce the alveolar niche in which tuberculosis is actually controlled.
+        readouts:
+        - name: Respiratory burst in GM-CSF-matured macrophages
+          target: Impaired Macrophage Respiratory Burst
+          direction: RESTORED
+          interpretation: Adding TNF back to TNF-deficient iPSC-derived macrophages restores the respiratory
+            burst, establishing TNF-dependence of the node.
+      selected_evidence:
+        snippet: TNF- or TNFR1-deficient induced pluripotent stem (iPS)-cell-derived GM-CSF-matured macrophages
+        supports: SUPPORT
+    origin:
+      assertion_path: /experimental_models/0/modeled_mechanisms/0
+      evidence_path: /experimental_models/0/modeled_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /experimental_models/0
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Identifies the model system used to reproduce the macrophage respiratory burst defect.
+    first_seen_at: '2026-11-16T21:10:52.944280+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /experimental_models/0/modeled_mechanisms/0
+      evidence_path: /experimental_models/0/modeled_mechanisms/0/evidence/0
+      reference: PMID:39198650
+  b6f9ecb456d2faec033bd0dff4c60a749fd517a18b13dad7e3200aaf5d6893a6:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /experimental_models/0
+          value:
+            name: TNF- and TNFR1-deficient iPSC-derived GM-CSF-matured macrophages
+            experimental_model_type: IPSC_DERIVED_MODEL
+            description: Induced pluripotent stem cell-derived macrophages deficient in TNF or its receptor
+              TNFR1, matured with GM-CSF. Used both to reproduce the patient respiratory burst defect
+              and, by TNF add-back, to demonstrate that the defect is TNF-dependent and reversible.
+          role: ancestor
+        - path: /experimental_models/0/modeled_mechanisms/0
+          value:
+            target: Impaired Macrophage Respiratory Burst
+            relationship: RECAPITULATES
+            fidelity: HIGH
+            description: TNF- and TNFR1-deficient iPSC-derived macrophages reproduce the impaired respiratory
+              burst seen in patient cells, and the deficiency is corrected by exogenous TNF.
+            limitations: An engineered human cell model rather than patient tissue, and macrophages matured
+              in vitro do not fully reproduce the alveolar niche in which tuberculosis is actually controlled.
+          role: ancestor
+      assertion_type: ExperimentalReadout
+      assertion:
+        name: Respiratory burst in GM-CSF-matured macrophages
+        target: Impaired Macrophage Respiratory Burst
+        direction: RESTORED
+        interpretation: Adding TNF back to TNF-deficient iPSC-derived macrophages restores the respiratory
+          burst, establishing TNF-dependence of the node.
+      selected_evidence:
+        snippet: The stimulation of TNF-deficient iPS-cell-derived macrophages with TNF rescued the respiratory
+          burst.
+        supports: SUPPORT
+    origin:
+      assertion_path: /experimental_models/0/modeled_mechanisms/0/readouts/0
+      evidence_path: /experimental_models/0/modeled_mechanisms/0/readouts/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /experimental_models/0
+      - /experimental_models/0/modeled_mechanisms/0
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Reports the rescue measurement in this model system.
+    first_seen_at: '2026-11-16T21:10:53.218900+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /experimental_models/0/modeled_mechanisms/0/readouts/0
+      evidence_path: /experimental_models/0/modeled_mechanisms/0/readouts/0/evidence/0
+      reference: PMID:39198650
+  152b45ee26db08a5a2e3843b8751adec07c0e8b5e46e7dd068744fe283efa081:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /experimental_models/1
+          value:
+            name: Patient monocyte-derived alveolar macrophage-like cells
+            experimental_model_type: PRIMARY_CELL_CULTURE
+            description: Alveolar macrophage-like cells generated from the monocytes of both patients
+              and of healthy controls - primary patient cells carrying the actual disease genotype, in
+              the macrophage type relevant to pulmonary tuberculosis. Used for both the oxidative burst
+              measurement and the live Mycobacterium tuberculosis infection.
+          role: ancestor
+      assertion_type: ModelMechanismLink
+      assertion:
+        target: Failure of Macrophage Control of Mycobacterium tuberculosis
+        relationship: MEASURES
+        fidelity: HIGH
+        description: 'The closest available system to the disease-defining event: live M. tuberculosis
+          infection of patient-derived cells from the compartment where the disease occurs.'
+        limitations: Monocyte-derived cells matured in vitro approximate but do not reproduce the alveolar
+          niche, and only two patients exist to derive them from.
+        readouts:
+        - name: Mycobacterium tuberculosis replication in patient AML cells
+          target: Failure of Macrophage Control of Mycobacterium tuberculosis
+          direction: DECREASED
+          interpretation: Baseline replication was comparable to controls, so nothing was restored; the
+            measured effect is a TNF-driven decrease in replication, showing that TNF signalling is what
+            limits the organism in this compartment.
+      selected_evidence:
+        snippet: we infected AML cells generated from healthy controls and TNF-deficient patients with
+          live M. tuberculosis in the presence or absence of TNF
+        supports: SUPPORT
+    origin:
+      assertion_path: /experimental_models/1/modeled_mechanisms/0
+      evidence_path: /experimental_models/1/modeled_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /experimental_models/1
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Identifies the model as patient-derived AML cells infected with live M. tuberculosis,
+        not the iPSC line.
+    first_seen_at: '2026-11-16T21:10:53.220005+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /experimental_models/1/modeled_mechanisms/0
+      evidence_path: /experimental_models/1/modeled_mechanisms/0/evidence/0
+      reference: PMID:39198650
+  6fe1fb9e873f113649b7721ec62590d0abbc5455f34a7d52aabbfbf4ed32d7b8:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context:
+        - path: /experimental_models/1
+          value:
+            name: Patient monocyte-derived alveolar macrophage-like cells
+            experimental_model_type: PRIMARY_CELL_CULTURE
+            description: Alveolar macrophage-like cells generated from the monocytes of both patients
+              and of healthy controls - primary patient cells carrying the actual disease genotype, in
+              the macrophage type relevant to pulmonary tuberculosis. Used for both the oxidative burst
+              measurement and the live Mycobacterium tuberculosis infection.
+          role: ancestor
+        - path: /experimental_models/1/modeled_mechanisms/0
+          value:
+            target: Failure of Macrophage Control of Mycobacterium tuberculosis
+            relationship: MEASURES
+            fidelity: HIGH
+            description: 'The closest available system to the disease-defining event: live M. tuberculosis
+              infection of patient-derived cells from the compartment where the disease occurs.'
+            limitations: Monocyte-derived cells matured in vitro approximate but do not reproduce the
+              alveolar niche, and only two patients exist to derive them from.
+          role: ancestor
+      assertion_type: ExperimentalReadout
+      assertion:
+        name: Mycobacterium tuberculosis replication in patient AML cells
+        target: Failure of Macrophage Control of Mycobacterium tuberculosis
+        direction: DECREASED
+        interpretation: Baseline replication was comparable to controls, so nothing was restored; the
+          measured effect is a TNF-driven decrease in replication, showing that TNF signalling is what
+          limits the organism in this compartment.
+      selected_evidence:
+        snippet: The replication of M. tuberculosis was similar in AML cells from patients with TNF deficiency
+          and healthy controls but was strongly decreased by TNF stimulation
+        supports: SUPPORT
+    origin:
+      assertion_path: /experimental_models/1/modeled_mechanisms/0/readouts/0
+      evidence_path: /experimental_models/1/modeled_mechanisms/0/readouts/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /experimental_models/1
+      - /experimental_models/1/modeled_mechanisms/0
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: IN_VITRO
+      explanation: Reports the mycobacterial replication measurement and its TNF dependence in patient-derived
+        alveolar macrophage-like cells.
+    first_seen_at: '2026-11-16T21:10:53.506049+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /experimental_models/1/modeled_mechanisms/0/readouts/0
+      evidence_path: /experimental_models/1/modeled_mechanisms/0/readouts/0/evidence/0
+      reference: PMID:39198650
+  6ef48226f22fa5a46fbad4659789e7cb600bdac40097d0782b310337e22170ec:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: Diagnosis
+      assertion:
+        name: Absent TNF production on leukocyte stimulation
+        description: 'The functional signature is close to pathognomonic: patient leukocytes, including
+          monocytes and monocyte-derived macrophages, produce no TNF even after stimulation with IFN-gamma,
+          LPS, BCG or Listeria. Combined with an impaired macrophage respiratory burst and normal blood
+          leukocyte subsets, this points at the diagnosis, which is then confirmed by sequencing.'
+      selected_evidence:
+        snippet: Their leukocytes, including monocytes and monocyte-derived macrophages (MDMs) do not
+          produce TNF, even after stimulation with IFNγ
+        supports: SUPPORT
+    origin:
+      assertion_path: /diagnosis/0
+      evidence_path: /diagnosis/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The absent-TNF-production assay that identifies the disorder functionally.
+    first_seen_at: '2026-11-16T21:10:53.506897+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /diagnosis/0
+      evidence_path: /diagnosis/0/evidence/0
+      reference: PMID:39198650
+  eabe75a3aa51f5d83eeac7c02c59c2a961c81b3081d12916ff2f8d182ae5d73b:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: DifferentialDiagnosis
+      assertion:
+        name: Chronic granulomatous disease
+        description: The closest mechanistic mimic and the one this entry is defined against. In CGD the
+          respiratory burst is absent across all phagocytes, so patients are prone to multiple infections
+          including BCG disease; here it is confined to the macrophage compartment and susceptibility
+          is correspondingly narrow.
+        distinguishing_features:
+        - Neutrophil and monocyte ROS production is normal in TNF deficiency and absent in CGD.
+        - BCG vaccination is tolerated in TNF deficiency and causes disease in CGD.
+      selected_evidence:
+        snippet: These findings contrast with those for patients with inherited complete deficiency of
+          the respiratory burst across all phagocytes, who are prone to multiple infections
+        supports: SUPPORT
+    origin:
+      assertion_path: /differential_diagnoses/0
+      evidence_path: /differential_diagnoses/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:39198650
+      reference_title: Tuberculosis in otherwise healthy adults with inherited TNF deficiency.
+      evidence_source: HUMAN_CLINICAL
+      explanation: States the contrast between pan-phagocyte burst deficiency and this macrophage-restricted
+        defect.
+    first_seen_at: '2026-11-16T21:10:53.813872+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /differential_diagnoses/0
+      evidence_path: /differential_diagnoses/0/evidence/0
+      reference: PMID:39198650
+  bb3a95f50e1761e2a9cff37239c8af4111ab5c42be95a40aa9a45d0fef58b10d:
+    claim:
+      about:
+        disease:
+          name: Immunodeficiency 127
+          disease_term:
+            preferred_term: immunodeficiency 127
+            term:
+              id: MONDO:0975832
+              label: immunodeficiency 127
+        context: []
+      assertion_type: DifferentialDiagnosis
+      assertion:
+        name: Mendelian susceptibility to mycobacterial disease from IFN-gamma circuit defects
+        description: The other monogenic route to mycobacterial disease. Defects in the IL-12/IL-23/IFN-gamma
+          circuit (IL12RB1, TYK2, IFNGR1/2, STAT1, ISG15) also predispose to tuberculosis, but severe
+          IFN-gamma defects additionally cause BCG disease, which TNF deficiency does not.
+        distinguishing_features:
+        - IFN-gamma production and downstream signalling are intact in TNF deficiency.
+        - BCG vaccination is tolerated in TNF deficiency but causes disease in severe IFN-gamma circuit
+          defects.
+      selected_evidence:
+        snippet: Rare inborn errors of immunity, such as autosomal recessive, complete IL-12Rβ1
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /differential_diagnoses/1
+      evidence_path: /differential_diagnoses/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:32055999
+      reference_title: The monogenic basis of human tuberculosis.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the monogenic differential for tuberculosis against which this disorder
+        is distinguished. Indirect because it is a review of the wider MSMD/TB genetics field predating
+        the description of TNF deficiency.
+    first_seen_at: '2026-11-16T21:10:53.814696+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T21:53:46.372870+00:00'
+    active: true
+    active_as_of: '2026-11-16T21:53:46.372870+00:00'
+    occurrences:
+    - assertion_path: /differential_diagnoses/1
+      evidence_path: /differential_diagnoses/1/evidence/0
+      reference: PMID:32055999
+assessments:
+  a8eecb99f178afbc4faa83482eab456f97afae18458d10bdfca0dd0ea7db4e00:
+    input_sha256: 7b32ab09d4bd0eaccc63ce8855143a4ca35716dd6a708717341e8e3100b9dd73
+    configuration_sha256: 5d7c76ef19e36af422cc1406292fc9f32966f1319cc72d7d30dfed7698ed6bdd
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:49.909290+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.07
+            PARTIAL: 0.46
+          confidence: 0.2
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.13
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.05
+            PARTIAL: 0.35
+          confidence: 0.4
+        /assertion/inheritance_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.02
+            PARTIAL: 0.28
+          confidence: 0.55
+        /assertion/inheritance_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.03
+            PARTIAL: 0.32
+          confidence: 0.48
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.04
+            PARTIAL: 0.2
+          confidence: 0.64
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6257
+        output_tokens: 276
+      elapsed_seconds: 0.1578
+      request_sha256: 6ef2db741d5885b19f9a9a63e98da9661f4d9249dbf7c4fe3dba88ee6c4f0b09
+      request_sha256s:
+      - 6ef2db741d5885b19f9a9a63e98da9661f4d9249dbf7c4fe3dba88ee6c4f0b09
+  bc29de2f114ad6a8b204940d42c0c3be47ca089070148d71bffe3b6f76ce7d3b:
+    input_sha256: 288a827a56fa596db8bb03768ccff1dc8acd76f610b5b758beb27ff0a362e0a9
+    configuration_sha256: e99527585e68334c0f6efdebd3e02be400a7af9a3c9db11ac0c38782b37f98ee
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.429688+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.09
+            PARTIAL: 0.74
+          confidence: 0.61
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.16
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.05
+            PARTIAL: 0.3
+          confidence: 0.48
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.05
+            PARTIAL: 0.72
+          confidence: 0.58
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.05
+            PARTIAL: 0.13
+          confidence: 0.73
+        /assertion/genetic_context/zygosity:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.01
+            PARTIAL: 0.01
+          confidence: 0.97
+        /assertion/genetic_context/variant_origin:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.05
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/genetic_context/functional_impact_category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/genetic_context/allele_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.32
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/genetic_context/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.3
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/molecular_functions/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.39
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/molecular_functions/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.32
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/molecular_functions/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.07
+            PARTIAL: 0.33
+          confidence: 0.4
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13961
+        output_tokens: 629
+      elapsed_seconds: 0.2277
+      request_sha256: 39f1bc198fe41bf4b2b3e016745d36d5f58ff8d8b244f0982c2068632ee2a7a4
+      request_sha256s:
+      - 39f1bc198fe41bf4b2b3e016745d36d5f58ff8d8b244f0982c2068632ee2a7a4
+  7410c8190e4c2318cbf17ca64ca25423b6e69ead969c3e40091bd2b708708304:
+    input_sha256: afff2aa2f2bdb671119e1ba5e5a12a26637c1c0e1412d5bc2020f6109d8b323e
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.430813+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.06
+            PARTIAL: 0.15
+          confidence: 0.68
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.14
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.16
+            PARTIAL: 0.29
+          confidence: 0.33
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6565
+        output_tokens: 269
+      elapsed_seconds: 0.2001
+      request_sha256: 30eae330c3a03420dde17ba7342bceb38dac9ec3a898629fb03d68c0d9e936f0
+      request_sha256s:
+      - 30eae330c3a03420dde17ba7342bceb38dac9ec3a898629fb03d68c0d9e936f0
+  4fcd12e2b4c94ab48387da6a2848f9ba3051e9f637607c4ec8e12fcb94f6acbd:
+    input_sha256: 70722cbb59255134082da75b745d036f45dfebe32c3946c081535910d85160a2
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.765343+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.06
+            PARTIAL: 0.41
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.17
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.08
+            PARTIAL: 0.2
+          confidence: 0.58
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.02
+            PARTIAL: 0.16
+          confidence: 0.73
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.03
+            PARTIAL: 0.39
+          confidence: 0.37
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.25
+            PARTIAL: 0.31
+          confidence: 0.16
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6613
+        output_tokens: 269
+      elapsed_seconds: 0.1114
+      request_sha256: 6359ad47003624f19081aae0a83441c5c170a3403d048ebd9a3af5f73be5567d
+      request_sha256s:
+      - 6359ad47003624f19081aae0a83441c5c170a3403d048ebd9a3af5f73be5567d
+  830706ba24925802264b2af79ce26ca926425f607eca44578043abbdb1cea707:
+    input_sha256: fe906be8eb9d21b995fa6f83b11c8449ae4de39b0cb244a419ddfaf31dd92f35
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.794532+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.22
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.3
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.17
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.09
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.02
+            PARTIAL: 0.1
+          confidence: 0.82
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.32
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.32
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/cell_types/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.03
+            PARTIAL: 0.16
+          confidence: 0.72
+        /assertion/cell_types/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.04
+            PARTIAL: 0.19
+          confidence: 0.66
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.25
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.27
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.19
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/biological_processes/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.26
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/biological_processes/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.26
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/biological_processes/1/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.2
+            PARTIAL: 0.62
+          confidence: 0.43
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16127
+        output_tokens: 758
+      elapsed_seconds: 0.1279
+      request_sha256: 25460f7efe61c9d605852db09d2ec5ccd7903c1b9804c4e42533daade5097ea5
+      request_sha256s:
+      - 25460f7efe61c9d605852db09d2ec5ccd7903c1b9804c4e42533daade5097ea5
+  8f5b495da6b2aa5adeff1ab2eba099ff85b2308e90ced5946928fa248d5ca65f:
+    input_sha256: a90c5882b47080a389271106fa52570fb9e85639738e0e93feba77a0c683b5c7
+    configuration_sha256: ad9c576f106a19bbdb6f2ce9032ca6a3c8d5ac76b36c937e8a874b5f5d0ca725
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.764124+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.05
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.07
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.12
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.01
+            PARTIAL: 0.01
+          confidence: 0.97
+        /assertion/cell_types/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.01
+            PARTIAL: 0.03
+          confidence: 0.94
+        /assertion/cell_types/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.03
+            PARTIAL: 0.06
+          confidence: 0.86
+        /assertion/cell_types/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.01
+            PARTIAL: 0.03
+          confidence: 0.94
+        /assertion/cell_types/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.01
+            PARTIAL: 0.02
+          confidence: 0.96
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.01
+            PARTIAL: 0.02
+          confidence: 0.96
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+      model: jev-1.13.0
+      usage:
+        input_tokens: 12834
+        output_tokens: 587
+      elapsed_seconds: 0.1665
+      request_sha256: 686c3aab06089d0a030c8a065646e7b160b00551c1fee701e15c2db2123a22f6
+      request_sha256s:
+      - 686c3aab06089d0a030c8a065646e7b160b00551c1fee701e15c2db2123a22f6
+  c197a6085fd17e8e89698099a513d4e3c2826ea76ed4110e010a6995d7365520:
+    input_sha256: 4150912e7e8f29ec897473474af475f54a31e46afd74232fdd03bb27f0f10810
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.793859+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.22
+            PARTIAL: 0.64
+          confidence: 0.46
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.33
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.04
+            PARTIAL: 0.13
+          confidence: 0.74
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.04
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.01
+            PARTIAL: 0.02
+          confidence: 0.96
+        /assertion/cell_types/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.04
+            PARTIAL: 0.22
+          confidence: 0.61
+        /assertion/cell_types/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.03
+            PARTIAL: 0.24
+          confidence: 0.6
+        /assertion/cell_types/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.03
+            PARTIAL: 0.13
+          confidence: 0.76
+        /assertion/cell_types/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.04
+            PARTIAL: 0.16
+          confidence: 0.7
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/biological_processes/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.06
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/biological_processes/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.08
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/biological_processes/1/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.06
+            PARTIAL: 0.38
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16141
+        output_tokens: 751
+      elapsed_seconds: 0.155
+      request_sha256: 572f8659d45ffb1df2d22269e17222ee8aa14cd3636127569fc0bbd1bba74c9e
+      request_sha256s:
+      - 572f8659d45ffb1df2d22269e17222ee8aa14cd3636127569fc0bbd1bba74c9e
+  d7ee99c5d2236c746163f4fcc8b32218e409be1462dd93070496ff3f6bd9ad4d:
+    input_sha256: 699913299ae296bf5db09335f740c4808d7a6bc1606bf2aecb80f5d25b1d6f54
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.897158+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.49
+            PARTIAL: 0.47
+          confidence: 0.24
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.48
+            PARTIAL: 0.41
+          confidence: 0.22
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.45
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.28
+            PARTIAL: 0.7
+          confidence: 0.55
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.34
+            PARTIAL: 0.31
+          confidence: 0.02
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.51
+            PARTIAL: 0.45
+          confidence: 0.26
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.44
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.58
+            PARTIAL: 0.36
+          confidence: 0.37
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.48
+            PARTIAL: 0.43
+          confidence: 0.22
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.45
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/biological_processes/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.48
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.33
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/biological_processes/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.5
+            PARTIAL: 0.47
+          confidence: 0.25
+        /assertion/biological_processes/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.52
+            PARTIAL: 0.45
+          confidence: 0.28
+        /assertion/biological_processes/1/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.44
+            PARTIAL: 0.5
+          confidence: 0.25
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16145
+        output_tokens: 776
+      elapsed_seconds: 0.1233
+      request_sha256: 97ab8d848c45c64c5273882147b11e3774fca8b76d118f03463c5461284c376e
+      request_sha256s:
+      - 97ab8d848c45c64c5273882147b11e3774fca8b76d118f03463c5461284c376e
+  75f6aa4c626e4e6e0b7d16891450a154189c8f9d7ca81a69b466638c6ab84156:
+    input_sha256: 4a2610f46b1cc282ad36af1ccb59c1cfd7df16472b518a8d6fe0a62ddb88b403
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:50.952133+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.39
+            PARTIAL: 0.42
+          confidence: 0.13
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.47
+            PARTIAL: 0.42
+          confidence: 0.2
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.25
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.13
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.04
+            PARTIAL: 0.08
+          confidence: 0.82
+        /assertion/cell_types/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.1
+            PARTIAL: 0.33
+          confidence: 0.35
+        /assertion/cell_types/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.14
+            PARTIAL: 0.36
+          confidence: 0.25
+        /assertion/cell_types/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.11
+            PARTIAL: 0.29
+          confidence: 0.4
+        /assertion/cell_types/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.14
+            PARTIAL: 0.3
+          confidence: 0.34
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.3
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.32
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.2
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/biological_processes/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.31
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/biological_processes/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.34
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/biological_processes/1/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.2
+            PARTIAL: 0.52
+          confidence: 0.28
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16125
+        output_tokens: 758
+      elapsed_seconds: 0.1767
+      request_sha256: 196ffe57c7e920b341d27e26b4a0bb16a6e0e252d54ad32553fbaf63d82186d9
+      request_sha256s:
+      - 196ffe57c7e920b341d27e26b4a0bb16a6e0e252d54ad32553fbaf63d82186d9
+  2867a5fa8641000d2e6b3ae4ff6e9da1133a91dab2d55a834e5fc00a88872015:
+    input_sha256: 4278c580f7f4dfda185f2906372c46e1cacdca09d1ec06236abd55db1c78632c
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.025468+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.21
+            PARTIAL: 0.61
+          confidence: 0.42
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.25
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.27
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.07
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.02
+            PARTIAL: 0.07
+          confidence: 0.86
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.3
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.38
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/cell_types/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.19
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/cell_types/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.2
+            PARTIAL: 0.4
+          confidence: 0.1
+        /assertion/biological_processes/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.5
+            PARTIAL: 0.38
+          confidence: 0.25
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.35
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/biological_processes/0/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.54
+            PARTIAL: 0.35
+          confidence: 0.31
+        /assertion/biological_processes/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.34
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/biological_processes/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.26
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/biological_processes/1/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.56
+            PARTIAL: 0.33
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16132
+        output_tokens: 766
+      elapsed_seconds: 0.173
+      request_sha256: 95bcd0e9322ade9c91a24602d736383896d892cf75d5807151694b9f52614d60
+      request_sha256s:
+      - 95bcd0e9322ade9c91a24602d736383896d892cf75d5807151694b9f52614d60
+  1166d71f51ac38dadf09673708bf4f60dd92ea909686970629391afcae0c06b0:
+    input_sha256: 44f4b6a1cd830b84bedd662720e650a1f7466d657cee216d266f65396a567858
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.074964+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.45
+            PARTIAL: 0.39
+          confidence: 0.18
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.55
+            PARTIAL: 0.35
+          confidence: 0.33
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.33
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.35
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.13
+            PARTIAL: 0.25
+          confidence: 0.43
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.6
+            PARTIAL: 0.33
+          confidence: 0.4
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.6
+            PARTIAL: 0.31
+          confidence: 0.4
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.54
+            PARTIAL: 0.37
+          confidence: 0.31
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.45
+            PARTIAL: 0.38
+          confidence: 0.18
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.4
+            PARTIAL: 0.41
+          confidence: 0.11
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.32
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.28
+            PARTIAL: 0.39
+          confidence: 0.09
+        /assertion/biological_processes/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.47
+            PARTIAL: 0.39
+          confidence: 0.2
+        /assertion/biological_processes/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.33
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/biological_processes/1/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.35
+            PARTIAL: 0.41
+          confidence: 0.11
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16124
+        output_tokens: 774
+      elapsed_seconds: 0.1642
+      request_sha256: adac16638e4ecb2d0544d0503f3d0cac0ab66e1deb3202165f96c627fa221fa4
+      request_sha256s:
+      - adac16638e4ecb2d0544d0503f3d0cac0ab66e1deb3202165f96c627fa221fa4
+  4556c3494e3a74d297042c15cfb5afe844929098ec1242738b473e8275f07408:
+    input_sha256: 766d171b0731c3de637a157a70db04ba044bf206d3129453c5dce7cd16d58a61
+    configuration_sha256: e30c652cd5027404036113420d4eed0760a1b6b3aa25665f7e305528dc90b4fe
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.023860+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.56
+            PARTIAL: 0.41
+          confidence: 0.34
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.63
+            PARTIAL: 0.29
+          confidence: 0.44
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.47
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.3
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/biological_scale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.48
+            PARTIAL: 0.28
+          confidence: 0.22
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.58
+            PARTIAL: 0.38
+          confidence: 0.37
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.6
+            PARTIAL: 0.36
+          confidence: 0.4
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.67
+            PARTIAL: 0.3
+          confidence: 0.5
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.59
+            PARTIAL: 0.36
+          confidence: 0.38
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.46
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/biological_processes/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.5
+            PARTIAL: 0.46
+          confidence: 0.25
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.37
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/biological_processes/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.64
+            PARTIAL: 0.34
+          confidence: 0.46
+        /assertion/biological_processes/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.58
+            PARTIAL: 0.39
+          confidence: 0.37
+        /assertion/biological_processes/1/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.44
+            PARTIAL: 0.51
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16155
+        output_tokens: 781
+      elapsed_seconds: 0.2691
+      request_sha256: 49383b7468e714492cd8691cdf5627520d2d1d82a2dc98bbb224b0638cee5aa3
+      request_sha256s:
+      - 49383b7468e714492cd8691cdf5627520d2d1d82a2dc98bbb224b0638cee5aa3
+  a52aaf023521425d4450ad059ec1306707022275da823a544cc94bf125fa14f1:
+    input_sha256: 1cb80c57cb210d62b4bd5ed2548b24ca5ae69c691732c0f3fa4e4c0ab550b526
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.177286+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.27
+            PARTIAL: 0.37
+          confidence: 0.06
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.43
+            PARTIAL: 0.38
+          confidence: 0.14
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.06
+            PARTIAL: 0.27
+          confidence: 0.5
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.04
+            PARTIAL: 0.24
+          confidence: 0.58
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.04
+            PARTIAL: 0.3
+          confidence: 0.49
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.24
+            PARTIAL: 0.37
+          confidence: 0.09
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6716
+        output_tokens: 272
+      elapsed_seconds: 0.1162
+      request_sha256: c3a6f9fdf0d8bc361e1ec3d43a2ff9eebf1379ec575088dae5317cd5f32b2065
+      request_sha256s:
+      - c3a6f9fdf0d8bc361e1ec3d43a2ff9eebf1379ec575088dae5317cd5f32b2065
+  2feb6dbbfa875d63b81eebd3e838d23f656eb1243441a273f381534083376d72:
+    input_sha256: 70f852975283b5cef498d99c73dba26b5735586891c110baaa3cbf5a43d504ea
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.254190+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.25
+            PARTIAL: 0.37
+          confidence: 0.07
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.38
+            PARTIAL: 0.37
+          confidence: 0.07
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.08
+            PARTIAL: 0.33
+          confidence: 0.38
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.05
+            PARTIAL: 0.41
+          confidence: 0.31
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.11
+            PARTIAL: 0.51
+          confidence: 0.26
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.25
+            PARTIAL: 0.33
+          confidence: 0.13
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6732
+        output_tokens: 272
+      elapsed_seconds: 0.172
+      request_sha256: f1a76d3bd926f08e25256b2a2f2e53a1de7205d1c03b4092f7bed6b78ab93542
+      request_sha256s:
+      - f1a76d3bd926f08e25256b2a2f2e53a1de7205d1c03b4092f7bed6b78ab93542
+  cc0359afa746862fb4773d87a289fdf28670203917cd51af7f349c5e8acb66ae:
+    input_sha256: a7158633e24d363e1fbd49a4a96b059961b25c22c9082791b83a3868a405c11d
+    configuration_sha256: 36d31bdca7b7061761ae13ed0d14c55b690bf4fe28d87743e300cca55df9ab27
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.318051+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.11
+            PARTIAL: 0.7
+          confidence: 0.55
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.17
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.1
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.09
+            PARTIAL: 0.74
+          confidence: 0.61
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.02
+            PARTIAL: 0.06
+          confidence: 0.88
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.23
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/cell_types/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.1
+            PARTIAL: 0.44
+          confidence: 0.19
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.11
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.07
+            PARTIAL: 0.43
+          confidence: 0.25
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.14
+            PARTIAL: 0.42
+          confidence: 0.16
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10901
+        output_tokens: 490
+      elapsed_seconds: 0.1909
+      request_sha256: 2bd53537c613ffe89f84581d39b3d89d0ba3124a8ed58f0a13c3f1ff0ed49b2f
+      request_sha256s:
+      - 2bd53537c613ffe89f84581d39b3d89d0ba3124a8ed58f0a13c3f1ff0ed49b2f
+  a942277342eed263cdc4a683c7d285ddf7e5b786f134f493bbd78b6d39443f60:
+    input_sha256: cde01e57820a24c9a0ddbf81ef76f0e74ec472c4575235497cbf6a6e23d54631
+    configuration_sha256: 36d31bdca7b7061761ae13ed0d14c55b690bf4fe28d87743e300cca55df9ab27
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.454030+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.09
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.2
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.06
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.1
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.11
+            PARTIAL: 0.24
+          confidence: 0.48
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.55
+            PARTIAL: 0.39
+          confidence: 0.33
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.37
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.03
+            PARTIAL: 0.33
+          confidence: 0.46
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.04
+            PARTIAL: 0.33
+          confidence: 0.44
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.04
+            PARTIAL: 0.25
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10919
+        output_tokens: 492
+      elapsed_seconds: 0.1735
+      request_sha256: a4b5b6f8dd07ee3618713dc98a3513f176d79fd6267c60c935b7dfdfc9778315
+      request_sha256s:
+      - a4b5b6f8dd07ee3618713dc98a3513f176d79fd6267c60c935b7dfdfc9778315
+  f282500f4769458e6b3dff355dcb6416087c74465e06553cfe3088836997d6be:
+    input_sha256: 803fbd44b030c6f8426b6e83810a9d1eed60f20d55fa917d9eb653b2826e442e
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.455049+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.23
+            PARTIAL: 0.45
+          confidence: 0.18
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.51
+            PARTIAL: 0.38
+          confidence: 0.26
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.2
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.18
+            PARTIAL: 0.3
+          confidence: 0.28
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.09
+            PARTIAL: 0.27
+          confidence: 0.46
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.22
+            PARTIAL: 0.33
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6627
+        output_tokens: 273
+      elapsed_seconds: 0.2197
+      request_sha256: d647e214d701fe5035ef5c15c019fedea13488b7703827ce0e6c97756e09c21c
+      request_sha256s:
+      - d647e214d701fe5035ef5c15c019fedea13488b7703827ce0e6c97756e09c21c
+  f06835e784a7fec1dd42ac60fc10a22220418bc96a87f9cc7a02ab7b27612819:
+    input_sha256: 8197c48f3cc15dc2fc77eda7ad13a0b6e2f4ddeb64b03c934096cad25d99185f
+    configuration_sha256: 8ce7b59b258a2eddb1634e9ea6a1cbac86933ac0e5a36c137c4fd90b8e5ba3f0
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.535953+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.27
+            PARTIAL: 0.52
+          confidence: 0.28
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.26
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.08
+            PARTIAL: 0.25
+          confidence: 0.5
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.1
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/biological_scale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.71
+            PARTIAL: 0.14
+          confidence: 0.56
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.05
+            PARTIAL: 0.23
+          confidence: 0.58
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.05
+            PARTIAL: 0.23
+          confidence: 0.58
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.03
+            PARTIAL: 0.15
+          confidence: 0.73
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8911
+        output_tokens: 390
+      elapsed_seconds: 0.2217
+      request_sha256: 7f29151b405eb45a9e7226851ae6c28297db8dd1f3a558e1b5dfa6220444198d
+      request_sha256s:
+      - 7f29151b405eb45a9e7226851ae6c28297db8dd1f3a558e1b5dfa6220444198d
+  172dc3d0bfa44e9e32331f88941b25608a717f77b46673bdbdf3601d853a7c93:
+    input_sha256: a662db5c0d2a30e13c8b46e3f5a8272c0a7c9e056ee7c4b1d5de1d9f1c09ba30
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.619324+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.28
+            PARTIAL: 0.44
+          confidence: 0.16
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.35
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.04
+            PARTIAL: 0.09
+          confidence: 0.8
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.1
+            PARTIAL: 0.43
+          confidence: 0.2
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.15
+            PARTIAL: 0.54
+          confidence: 0.31
+        /about/context/0/value:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.43
+            PARTIAL: 0.36
+          confidence: 0.14
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6503
+        output_tokens: 274
+      elapsed_seconds: 0.1756
+      request_sha256: 3f508cb4c2998f573baff11ea1c7bb00193a885ec3c98d90b7f6b8906ec15173
+      request_sha256s:
+      - 3f508cb4c2998f573baff11ea1c7bb00193a885ec3c98d90b7f6b8906ec15173
+  2a3afa932cbe45884311ef5824078cc931cfebfd7b3fcbba06ce07ed154e269a:
+    input_sha256: fc67524425998d22ff723d3da5f59bc1f524234e8048ed3d2d2560151ca83a52
+    configuration_sha256: 3cd1fb359ca33a59cd95db6bd241c10fb60bcf20300e243ff3cb436d51fe80a5
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.811725+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.15
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.37
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.06
+            PARTIAL: 0.16
+          confidence: 0.67
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.05
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.18
+            PARTIAL: 0.75
+          confidence: 0.62
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.46
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/phenotype_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.04
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.06
+            PARTIAL: 0.43
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8299
+        output_tokens: 367
+      elapsed_seconds: 0.1847
+      request_sha256: 8a3b71ad8efff41990a7c7022acda46c4e2b3bf4b0733d2f0fdf87973649080f
+      request_sha256s:
+      - 8a3b71ad8efff41990a7c7022acda46c4e2b3bf4b0733d2f0fdf87973649080f
+  b4c38e36f814045cddfa5e9496926d15244f6b2f2a539e49d5e9b7b0a2208450:
+    input_sha256: 8bcd89cfa50165455f63aadfdd242f01398217022ef7c7b31c19f4912c15e6d9
+    configuration_sha256: 3f05e55302fe0116f3d6d3eab0ff1dcc2d7e60b9d513c5c64ad0ce917e7cd019
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.716781+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.24
+            PARTIAL: 0.38
+          confidence: 0.07
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.32
+            PARTIAL: 0.36
+          confidence: 0.04
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.02
+            PARTIAL: 0.04
+          confidence: 0.91
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.03
+            PARTIAL: 0.05
+          confidence: 0.88
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.13
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.03
+            PARTIAL: 0.07
+          confidence: 0.85
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.12
+            PARTIAL: 0.15
+          confidence: 0.6
+        /assertion/phenotype_term/temporality:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8267
+        output_tokens: 369
+      elapsed_seconds: 0.1813
+      request_sha256: a024ce544434cf66f17afb7c4b4f2c4f21e2d02aa27c100a56b4034730fb4a66
+      request_sha256s:
+      - a024ce544434cf66f17afb7c4b4f2c4f21e2d02aa27c100a56b4034730fb4a66
+  94e9447df5bdf9c8b62d8272800884e0b9f06fc4d0ca2e44b42c5efeea0b77aa:
+    input_sha256: 24cb0546affecfe9d7342092f90dcc05498b973d2a2c014d1d6aaafcedd025a7
+    configuration_sha256: 3cd1fb359ca33a59cd95db6bd241c10fb60bcf20300e243ff3cb436d51fe80a5
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:51.999492+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.08
+            PARTIAL: 0.78
+          confidence: 0.67
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.17
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.04
+            PARTIAL: 0.17
+          confidence: 0.68
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.07
+            PARTIAL: 0.42
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.27
+            PARTIAL: 0.7
+          confidence: 0.55
+        /assertion/frequency:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.6
+            PARTIAL: 0.38
+          confidence: 0.4
+        /assertion/phenotype_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.04
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.05
+            PARTIAL: 0.4
+          confidence: 0.33
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8298
+        output_tokens: 368
+      elapsed_seconds: 0.2181
+      request_sha256: 92f64fd87e233aec8aaa71f011f8d00aecc803f55cd03f6d22c117ad0005d47a
+      request_sha256s:
+      - 92f64fd87e233aec8aaa71f011f8d00aecc803f55cd03f6d22c117ad0005d47a
+  4708eb866305d5f590870b0fa7f133e0252bf81b5486724295c63d21a3bc4cba:
+    input_sha256: 52cec7d358448ca1bb834ab332e4992e2a38142d03126819ea0d6d76688d3bde
+    configuration_sha256: 9d58a32199d8ec9edc223b8ae74001cb1564183aa58644112faa2718a571d647
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.000348+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.1
+            PARTIAL: 0.78
+          confidence: 0.67
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.23
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/phase:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.02
+            PARTIAL: 0.32
+          confidence: 0.49
+        /assertion/age_range:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.01
+            PARTIAL: 0.41
+          confidence: 0.37
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.26
+            PARTIAL: 0.72
+          confidence: 0.58
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5260
+        output_tokens: 223
+      elapsed_seconds: 0.1828
+      request_sha256: 397aa6ed4849ad248ea3d46c39804752004ecf11e5ad612789f15fb2eeff36e8
+      request_sha256s:
+      - 397aa6ed4849ad248ea3d46c39804752004ecf11e5ad612789f15fb2eeff36e8
+  affbc84928a3af3bcb2a3a0ebe08b4e5d35d66f17a8bfca5d8417486ca15ff32:
+    input_sha256: 2216c5d74a0d5df1f55de2333919eeea23195877134f6ac50a9bd1691d165ba2
+    configuration_sha256: 5484859b253149e11588ff17f1e229c0da4f122c2d09abd08193ff748ea5294c
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.222601+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.32
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.27
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.11
+            PARTIAL: 0.32
+          confidence: 0.35
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.2
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/exposure_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.08
+            PARTIAL: 0.29
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5331
+        output_tokens: 228
+      elapsed_seconds: 0.1764
+      request_sha256: 693e7f1f61b9b7e781e5854153fa5a196de122fa3755ad3d62d8d06f91b25d20
+      request_sha256s:
+      - 693e7f1f61b9b7e781e5854153fa5a196de122fa3755ad3d62d8d06f91b25d20
+  f71c55b58de5368fef85bf3675820ed8d7b8db2856710f93d3079650d132ccae:
+    input_sha256: 926646256492a7dbbbc69932712bee7460444297db25c29497d161be9533f142
+    configuration_sha256: 9d58a32199d8ec9edc223b8ae74001cb1564183aa58644112faa2718a571d647
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.221813+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.09
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.24
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/phase:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.01
+            PARTIAL: 0.17
+          confidence: 0.73
+        /assertion/age_range:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.01
+            PARTIAL: 0.21
+          confidence: 0.67
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.12
+            PARTIAL: 0.83
+          confidence: 0.74
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5285
+        output_tokens: 223
+      elapsed_seconds: 0.1933
+      request_sha256: e613726cd2420ef8b657d742263f0be2abb46abe516d0dc0291cd047b01e45ff
+      request_sha256s:
+      - e613726cd2420ef8b657d742263f0be2abb46abe516d0dc0291cd047b01e45ff
+  ee772c388c64a1f7e714ab102a665b433eb051cdd5c4a97bda6c052934cee691:
+    input_sha256: d19a3fd8f9a097839dd6414166e505b645d3dd2b687b9930a0d55b9d88ac3457
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.453393+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.17
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.12
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.16
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/environmental_effect:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.08
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.14
+            PARTIAL: 0.74
+          confidence: 0.61
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.16
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.19
+            PARTIAL: 0.59
+          confidence: 0.38
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7541
+        output_tokens: 323
+      elapsed_seconds: 0.2086
+      request_sha256: 804657bbbfe829c52d61108369f77b4eb072ebde189530d49590cb78db23a7e1
+      request_sha256s:
+      - 804657bbbfe829c52d61108369f77b4eb072ebde189530d49590cb78db23a7e1
+  cf4cd8a708dadd794a7d665536283d804adff70d4f9769ca32c5b8e55ed7f3ae:
+    input_sha256: 5cab3e304ebd6a2165584a9f86e2a12f97b5d50ef47c305b596640fc99e264ec
+    configuration_sha256: 67e4ad047af125804be10b1697783e0827f9695bdf8a0750393bf0ee0e06f161
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.454210+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.09
+            PARTIAL: 0.47
+          confidence: 0.2
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.22
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.06
+            PARTIAL: 0.14
+          confidence: 0.7
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.14
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/gene_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.03
+            PARTIAL: 0.07
+          confidence: 0.85
+        /assertion/gene_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.06
+            PARTIAL: 0.13
+          confidence: 0.72
+        /assertion/relationship_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.04
+            PARTIAL: 0.29
+          confidence: 0.5
+        /assertion/variant_origin:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.04
+            PARTIAL: 0.38
+          confidence: 0.37
+        /assertion/variants/0/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.3
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/variants/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.16
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/variants/0/type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.39
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/variants/0/clinical_significance:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.03
+            PARTIAL: 0.42
+          confidence: 0.33
+        /assertion/variants/0/gene/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.08
+            PARTIAL: 0.1
+          confidence: 0.73
+        /assertion/variants/0/gene/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.07
+            PARTIAL: 0.12
+          confidence: 0.72
+        /assertion/variants/0/functional_effects/0/type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.02
+            PARTIAL: 0.13
+          confidence: 0.77
+        /assertion/variants/0/functional_effects/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.13
+            PARTIAL: 0.58
+          confidence: 0.37
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16572
+        output_tokens: 785
+      elapsed_seconds: 0.2309
+      request_sha256: 299e8688316e397a863aaa7a033dba141954cc9d3fa4903133ed7a45f4236761
+      request_sha256s:
+      - 299e8688316e397a863aaa7a033dba141954cc9d3fa4903133ed7a45f4236761
+  e1f32ae69c53b35d7b51509a1a9abc6f90be4fb96970338239e2cb96d7fa567b:
+    input_sha256: e3506cb5df304251bcd67f9a0f1d9395362d334a75ad67413e673c14ccc2d44c
+    configuration_sha256: 67e4ad047af125804be10b1697783e0827f9695bdf8a0750393bf0ee0e06f161
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.689110+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.09
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.26
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.06
+            PARTIAL: 0.13
+          confidence: 0.72
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.15
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/gene_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.05
+            PARTIAL: 0.14
+          confidence: 0.72
+        /assertion/gene_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.06
+            PARTIAL: 0.17
+          confidence: 0.66
+        /assertion/relationship_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.03
+            PARTIAL: 0.48
+          confidence: 0.24
+        /assertion/variant_origin:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.04
+            PARTIAL: 0.34
+          confidence: 0.43
+        /assertion/variants/0/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.09
+            PARTIAL: 0.24
+          confidence: 0.5
+        /assertion/variants/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.29
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/variants/0/type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.43
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/variants/0/clinical_significance:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.14
+            PARTIAL: 0.75
+          confidence: 0.62
+        /assertion/variants/0/gene/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.08
+            PARTIAL: 0.11
+          confidence: 0.72
+        /assertion/variants/0/gene/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.07
+            PARTIAL: 0.14
+          confidence: 0.68
+        /assertion/variants/0/functional_effects/0/type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.63
+            PARTIAL: 0.32
+          confidence: 0.44
+        /assertion/variants/0/functional_effects/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.74
+            PARTIAL: 0.24
+          confidence: 0.61
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16592
+        output_tokens: 790
+      elapsed_seconds: 0.2502
+      request_sha256: 9c85075d7a768eef0e3c79f3a2da3cd8e7bab38b70f0be58e8cd4e26500c2946
+      request_sha256s:
+      - 9c85075d7a768eef0e3c79f3a2da3cd8e7bab38b70f0be58e8cd4e26500c2946
+  a0a28dd71853eab1306851d394b7e58f55b5f669e87733b8e489f73004f221fc:
+    input_sha256: 58f76b01862ee88b73dfb7132b6b093ab1a1b20fa53f651eae39fe983deb6b3d
+    configuration_sha256: 67e4ad047af125804be10b1697783e0827f9695bdf8a0750393bf0ee0e06f161
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.690153+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.28
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.27
+            PARTIAL: 0.68
+          confidence: 0.52
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.6
+            PARTIAL: 0.35
+          confidence: 0.4
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.4
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/gene_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.56
+            PARTIAL: 0.34
+          confidence: 0.34
+        /assertion/gene_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.58
+            PARTIAL: 0.36
+          confidence: 0.37
+        /assertion/relationship_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.22
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/variant_origin:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.13
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/variants/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.71
+            PARTIAL: 0.27
+          confidence: 0.56
+        /assertion/variants/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.5
+            PARTIAL: 0.44
+          confidence: 0.25
+        /assertion/variants/0/type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.79
+            PARTIAL: 0.19
+          confidence: 0.68
+        /assertion/variants/0/clinical_significance:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.43
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/variants/0/gene/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.62
+            PARTIAL: 0.27
+          confidence: 0.43
+        /assertion/variants/0/gene/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.62
+            PARTIAL: 0.29
+          confidence: 0.43
+        /assertion/variants/0/functional_effects/0/type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.74
+            PARTIAL: 0.24
+          confidence: 0.61
+        /assertion/variants/0/functional_effects/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.8
+            PARTIAL: 0.19
+          confidence: 0.7
+      model: jev-1.13.0
+      usage:
+        input_tokens: 16567
+        output_tokens: 814
+      elapsed_seconds: 0.2352
+      request_sha256: b573cfe42014da81d90a7a2b1b9e3ce8f40018fd7b3ba0f28a344af864c859fd
+      request_sha256s:
+      - b573cfe42014da81d90a7a2b1b9e3ce8f40018fd7b3ba0f28a344af864c859fd
+  d9625d8771d051dfa5d78ef5c1946007b5fd1dd1d6c03e4d3859e923ebe0b9f5:
+    input_sha256: 38f7d1216025ca450ecaa5e44d562586ab73f3d50369d7817e7838918382ac69
+    configuration_sha256: b2b7a9ee3bc924278466b9474274543ec7950d53c8b91649bfc04a13c00fc8f5
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.942784+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.08
+            PARTIAL: 0.49
+          confidence: 0.24
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.21
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.09
+            PARTIAL: 0.28
+          confidence: 0.44
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.16
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.49
+            PARTIAL: 0.35
+          confidence: 0.24
+        /assertion/clinical_significance:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.1
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/gene/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.06
+            PARTIAL: 0.09
+          confidence: 0.77
+        /assertion/gene/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.08
+            PARTIAL: 0.13
+          confidence: 0.68
+        /assertion/functional_effects/0/type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.62
+            PARTIAL: 0.29
+          confidence: 0.43
+        /assertion/functional_effects/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.66
+            PARTIAL: 0.3
+          confidence: 0.49
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.11
+            PARTIAL: 0.35
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 11404
+        output_tokens: 519
+      elapsed_seconds: 0.2081
+      request_sha256: b8d89e8fdd70f435ed8ab73949ec1e40c2f58e1bb01fbf6dddc669da997d346c
+      request_sha256s:
+      - b8d89e8fdd70f435ed8ab73949ec1e40c2f58e1bb01fbf6dddc669da997d346c
+  440d92824e8db3c81441aabc86900d9fd03dba1be90c514af2f8d3aefe3acac3:
+    input_sha256: 3a2ebae00f18188af2105632a4dcecfafda4688a93cb34dd3a9b6fe3ac038faf
+    configuration_sha256: 7e52d64a4e9f5dca5ae619fad3b5aeaba884a2586d11ffd6a4c8e605d71ae25a
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:52.944280+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.16
+            PARTIAL: 0.55
+          confidence: 0.33
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.24
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.16
+            PARTIAL: 0.41
+          confidence: 0.14
+        /assertion/relationship:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.2
+            PARTIAL: 0.38
+          confidence: 0.13
+        /assertion/fidelity:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.06
+            PARTIAL: 0.42
+          confidence: 0.28
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.09
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/limitations:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.56
+            PARTIAL: 0.35
+          confidence: 0.34
+        /assertion/readouts/0/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.09
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/readouts/0/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.16
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/readouts/0/direction:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.29
+            PARTIAL: 0.41
+          confidence: 0.11
+        /assertion/readouts/0/interpretation:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.15
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.09
+            PARTIAL: 0.3
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 12522
+        output_tokens: 568
+      elapsed_seconds: 0.2167
+      request_sha256: d467d48b4d732ac8b8a46e2ac2588976767aecf6bf44ee29f3262ce00b3101f7
+      request_sha256s:
+      - d467d48b4d732ac8b8a46e2ac2588976767aecf6bf44ee29f3262ce00b3101f7
+  7fe2e988109314e20c023a6848669511b5786787f54c0d28cd05df46e74a5949:
+    input_sha256: b6f9ecb456d2faec033bd0dff4c60a749fd517a18b13dad7e3200aaf5d6893a6
+    configuration_sha256: a2cd57c942e1457625d1cc63e10f27a875184caaa97405cf8904101f1a86a8d2
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:53.218900+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.09
+            PARTIAL: 0.26
+          confidence: 0.48
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.19
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.02
+            PARTIAL: 0.06
+          confidence: 0.88
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.02
+            PARTIAL: 0.03
+          confidence: 0.92
+        /assertion/direction:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.13
+            PARTIAL: 0.08
+          confidence: 0.68
+        /assertion/interpretation:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.1
+            PARTIAL: 0.16
+          confidence: 0.61
+        /about/context/1/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.09
+            PARTIAL: 0.2
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8528
+        output_tokens: 356
+      elapsed_seconds: 0.192
+      request_sha256: 94d7a62443dd9ab5a93b9a0830155e3688c4fa326a317254e46e4bc2dee963a7
+      request_sha256s:
+      - 94d7a62443dd9ab5a93b9a0830155e3688c4fa326a317254e46e4bc2dee963a7
+  5d86b4f3eee0b649e4e9dd522fe6c53eb8c2506fa110ab9c1d92f39f5c6aeafd:
+    input_sha256: 152b45ee26db08a5a2e3843b8751adec07c0e8b5e46e7dd068744fe283efa081
+    configuration_sha256: 7e52d64a4e9f5dca5ae619fad3b5aeaba884a2586d11ffd6a4c8e605d71ae25a
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:53.220005+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.19
+            PARTIAL: 0.47
+          confidence: 0.2
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.2
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.14
+            PARTIAL: 0.31
+          confidence: 0.33
+        /assertion/relationship:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.09
+            PARTIAL: 0.25
+          confidence: 0.49
+        /assertion/fidelity:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.02
+            PARTIAL: 0.22
+          confidence: 0.64
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.07
+            PARTIAL: 0.34
+          confidence: 0.38
+        /assertion/limitations:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.58
+            PARTIAL: 0.34
+          confidence: 0.37
+        /assertion/readouts/0/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.07
+            PARTIAL: 0.4
+          confidence: 0.3
+        /assertion/readouts/0/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.09
+            PARTIAL: 0.29
+          confidence: 0.43
+        /assertion/readouts/0/direction:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.24
+            PARTIAL: 0.33
+          confidence: 0.14
+        /assertion/readouts/0/interpretation:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.22
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.13
+            PARTIAL: 0.28
+          confidence: 0.38
+      model: jev-1.13.0
+      usage:
+        input_tokens: 12504
+        output_tokens: 564
+      elapsed_seconds: 0.2276
+      request_sha256: c0e332d073390bed3078da3e283ff3a7d9d3be22f8c67bec0756d970dc508a27
+      request_sha256s:
+      - c0e332d073390bed3078da3e283ff3a7d9d3be22f8c67bec0756d970dc508a27
+  a0b17815f2795f5643160a37b4b08e933908eedb64f05ae5746559a588561272:
+    input_sha256: 6fe1fb9e873f113649b7721ec62590d0abbc5455f34a7d52aabbfbf4ed32d7b8
+    configuration_sha256: a2cd57c942e1457625d1cc63e10f27a875184caaa97405cf8904101f1a86a8d2
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:53.506049+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.34
+            PARTIAL: 0.29
+          confidence: 0.06
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.27
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.26
+            PARTIAL: 0.23
+          confidence: 0.26
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.1
+            PARTIAL: 0.16
+          confidence: 0.61
+        /assertion/direction:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.22
+            PARTIAL: 0.11
+          confidence: 0.5
+        /assertion/interpretation:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.15
+            PARTIAL: 0.23
+          confidence: 0.43
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.18
+            PARTIAL: 0.27
+          confidence: 0.33
+        /about/context/1/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.15
+            PARTIAL: 0.28
+          confidence: 0.35
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8518
+        output_tokens: 356
+      elapsed_seconds: 0.2229
+      request_sha256: 1ef7cb259a621556b88def93efd16e056f1bea5805bcc6487b375ecdca6c093a
+      request_sha256s:
+      - 1ef7cb259a621556b88def93efd16e056f1bea5805bcc6487b375ecdca6c093a
+  e0a56e13c4af60e5e1d0709eaac0a184ae0ae5af9fa76650c7592e4468ee3875:
+    input_sha256: 6ef48226f22fa5a46fbad4659789e7cb600bdac40097d0782b310337e22170ec
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:53.506897+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.03
+            PARTIAL: 0.73
+          confidence: 0.6
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.1
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.01
+            PARTIAL: 0.17
+          confidence: 0.73
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.02
+            PARTIAL: 0.82
+          confidence: 0.73
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4344
+        output_tokens: 178
+      elapsed_seconds: 0.1872
+      request_sha256: 908b9f2476730de21cb59624aa60fec3d67c7dedba54f26550dc3390eb73152a
+      request_sha256s:
+      - 908b9f2476730de21cb59624aa60fec3d67c7dedba54f26550dc3390eb73152a
+  b532bcdafbb89020f523c9835c7f9af0afac290202e8514e75e7c9b92e6d5760:
+    input_sha256: eabe75a3aa51f5d83eeac7c02c59c2a961c81b3081d12916ff2f8d182ae5d73b
+    configuration_sha256: 01e9af62b71cde6c0944f2071d2d886f0670da9f49850aca9b583b7b6367f9b5
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:53.813872+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.14
+            PARTIAL: 0.45
+          confidence: 0.18
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.3
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.32
+            PARTIAL: 0.37
+          confidence: 0.06
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.14
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/distinguishing_features:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.11
+            PARTIAL: 0.68
+          confidence: 0.52
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5329
+        output_tokens: 228
+      elapsed_seconds: 0.1642
+      request_sha256: 6082bccd167f81cc467a2b69c07d4062f8218d95b4782535ca05ac9c54ecb2a2
+      request_sha256s:
+      - 6082bccd167f81cc467a2b69c07d4062f8218d95b4782535ca05ac9c54ecb2a2
+  62f55d02e0e588cd8e4de990c4c56dd7d30d639427c6f3ac7a4eae84d51a6544:
+    input_sha256: bb3a95f50e1761e2a9cff37239c8af4111ab5c42be95a40aa9a45d0fef58b10d
+    configuration_sha256: 01e9af62b71cde6c0944f2071d2d886f0670da9f49850aca9b583b7b6367f9b5
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T21:10:53.814696+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.68
+            PARTIAL: 0.29
+          confidence: 0.52
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.86
+            PARTIAL: 0.11
+          confidence: 0.79
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.49
+            PARTIAL: 0.35
+          confidence: 0.24
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.38
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/distinguishing_features:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.7
+            PARTIAL: 0.29
+          confidence: 0.55
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5368
+        output_tokens: 236
+      elapsed_seconds: 0.2299
+      request_sha256: a8b21ebe15112870b792f33f881e3fbc422b3e4d979254747738e17cd838c187
+      request_sha256s:
+      - a8b21ebe15112870b792f33f881e3fbc422b3e4d979254747738e17cd838c187

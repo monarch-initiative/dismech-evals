@@ -3991,6 +3991,55 @@ inputs:
     - assertion_path: /clinical_burden
       evidence_path: /clinical_burden/evidence/1
       reference: PMID:31048676
+  a83fcc7a50f2879315cef80080cc826fa86f35cd35f37553401a9de197d5f758:
+    claim:
+      about:
+        disease:
+          name: Cocaine Intoxication
+          disease_term:
+            preferred_term: cocaine intoxication
+            term:
+              id: MONDO:0019544
+              label: cocaine intoxication
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Myocardial Oxygen Supply-Demand Mismatch
+        biological_scale: TISSUE
+        description: 'The defining cardiac lesion of cocaine intoxication: demand rises while supply falls,
+          in the same patient at the same time, from one drug. The risk is concentrated in the first hour
+          after use, and in the cited catheterisation study the constriction occurred in patients with
+          and without angiographic coronary disease alike.'
+        cell_types:
+        - preferred_term: cardiac myocyte
+          term:
+            id: CL:0000746
+            label: cardiac muscle cell
+      selected_evidence:
+        snippet: Cocaine use is associated with a large abrupt and transient increase in the risk of acute
+          myocardial infarction in patients who are otherwise at relatively low risk.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8
+      evidence_path: /pathophysiology/8/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:10351966
+      reference_title: Triggering of myocardial infarction by cocaine.
+      evidence_source: HUMAN_CLINICAL
+      explanation: States both the magnitude and the transience, which is what distinguishes this mechanism
+        from chronic atherosclerotic risk.
+    first_seen_at: '2026-11-16T20:42:39.124317+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:42:39.124317+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:42:39.124317+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8
+      evidence_path: /pathophysiology/8/evidence/1
+      reference: PMID:10351966
 assessments:
   c2f5468ac9d5b4129ee283dbc5e999bb0f0bc05b9f830b3bd43f7d080360da3e:
     input_sha256: 295a4277b9cc9d678e222839305c2356aebbf47c2cf7b0a232956d88532a6202
@@ -9322,3 +9371,69 @@ assessments:
       request_sha256: e051ef03c1901f6345585d17f5a8d4e8a2222fbf8ca42b4f31583731890a1305
       request_sha256s:
       - e051ef03c1901f6345585d17f5a8d4e8a2222fbf8ca42b4f31583731890a1305
+  004b1fe3068b1764ae52506cca4fb15a2bd8f74838a2f89fe5f0c6157555af2c:
+    input_sha256: a83fcc7a50f2879315cef80080cc826fa86f35cd35f37553401a9de197d5f758
+    configuration_sha256: e67b491ae62c484505988bad99f46ce8bf6266dc969655b7643de26bca2f4512
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:42:39.124317+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.08
+            PARTIAL: 0.89
+          confidence: 0.83
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.01
+            PARTIAL: 0.06
+          confidence: 0.89
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.24
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.16
+            PARTIAL: 0.39
+          confidence: 0.18
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.18
+            PARTIAL: 0.8
+          confidence: 0.7
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.45
+            PARTIAL: 0.44
+          confidence: 0.18
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.46
+            PARTIAL: 0.39
+          confidence: 0.19
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7617
+        output_tokens: 331
+      elapsed_seconds: 0.1146
+      request_sha256: 3bfabbcf14dd72f776ced83a855508c1c3dc662bfde17382eacdeafd122436da
+      request_sha256s:
+      - 3bfabbcf14dd72f776ced83a855508c1c3dc662bfde17382eacdeafd122436da

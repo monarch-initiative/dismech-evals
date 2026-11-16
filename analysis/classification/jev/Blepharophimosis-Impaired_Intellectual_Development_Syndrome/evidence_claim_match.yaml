@@ -3269,6 +3269,307 @@ inputs:
     - active: false
       observed_at: '2026-11-09T21:19:51.265306+00:00'
       source_revision: 59bf8a61bb2cca248540cbfe62d32ae8994ec07a
+  cd9466cc3e35640f7ed28510d0631dca2548dbc13b8ec4ca7c7862164476c924:
+    claim:
+      about:
+        disease:
+          name: Blepharophimosis-Impaired Intellectual Development Syndrome
+          disease_term:
+            preferred_term: blepharophimosis-impaired intellectual development syndrome
+            term:
+              id: MONDO:0859139
+              label: blepharophimosis-impaired intellectual development syndrome
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: BAF Subunit Switching in Neural Development
+            biological_scale: CELLULAR
+            description: 'The route from a BAF-complex lesion to a neurodevelopmental phenotype runs through
+              the developmentally regulated subunit composition of neural BAF complexes. SMARCA2 (Brm)
+              is one of the two ATPases found in the neural-progenitor BAF (npBAF) complex, and an obligatory
+              switch in the accessory subunits of these complexes accompanies — and is required for —
+              the transition from proliferating neural progenitors to postmitotic neurons. A SMARCA2 lesion
+              therefore acts on a complex whose correct composition and activity are rate-limiting for
+              neuronal differentiation.
+
+              '
+            notes: 'Scope caveat: this node is general BAF neurobiology, not BIS-specific. The cited work
+              characterizes the npBAF-to-nBAF subunit switch in mouse neural stem/progenitor cells; no
+              study has tested a BIS-class SMARCA2 allele in this system. It is included because it supplies
+              the only published mechanistic bridge between BAF perturbation and a neurodevelopmental
+              outcome, and its evidence items are marked PARTIAL accordingly.
+
+              '
+            cell_types:
+            - preferred_term: neural progenitor cell
+              term:
+                id: CL:0011020
+                label: neural progenitor cell
+            biological_processes:
+            - preferred_term: neuron differentiation
+              term:
+                id: GO:0030182
+                label: neuron differentiation
+              modifier: ABNORMAL
+            cellular_components:
+            - preferred_term: npBAF complex
+              term:
+                id: GO:0071564
+                label: npBAF complex
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Abnormal Craniofacial and Neurodevelopmental Patterning
+        description: Disruption of BAF activity in the neural progenitor compartment, where correct complex
+          composition is required for the progenitor-to-neuron transition, is the proposed route to the
+          developmental delay and intellectual disability arm of the BIS phenotype. This edge covers the
+          neurodevelopmental arm only; no mechanism has been proposed linking SMARCA2 to periocular or
+          midfacial morphogenesis.
+      selected_evidence:
+        snippet: "Preventing the subunit switch impairs neuronal differentiation, \nindicating that this\
+          \ molecular event is essential for the transition from neural \nstem/progenitors to postmitotic\
+          \ neurons."
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:17640523
+      reference_title: An essential switch in subunit composition of a chromatin remodeling complex during
+        neural development.
+      evidence_source: IN_VITRO
+      explanation: 'Supports the causal step from perturbed neural BAF composition to impaired neuronal
+        differentiation. PARTIAL because the link from this cell-biological defect to human intellectual
+        disability in BIS is inferred, not demonstrated.
+
+        '
+    first_seen_at: '2026-11-16T20:34:49.523746+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:34:49.523746+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:34:49.523746+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      reference: PMID:17640523
+  88f21abb139eaa071ed79e6989cbbf99564c92183dbf272d6cf820275e0c0148:
+    claim:
+      about:
+        disease:
+          name: Blepharophimosis-Impaired Intellectual Development Syndrome
+          disease_term:
+            preferred_term: blepharophimosis-impaired intellectual development syndrome
+            term:
+              id: MONDO:0859139
+              label: blepharophimosis-impaired intellectual development syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: gap_bis_smarca2_variant_mechanism
+        kind: KNOWLEDGE_GAP
+        prompt: What is the biochemical consequence of the BIS-class (non-helicase-domain) SMARCA2 variants,
+          and is BIS a loss-of-function, gain-of-function, or dominant-negative disorder?
+        rationale: 'The BIS variant class is defined positionally (outside the helicase domains) and is
+          known only to behave differently from NCBRS variants in a yeast growth assay. Whether these
+          variants reduce ATPase-dependent remodeling, alter BAF complex assembly or genomic targeting,
+          or perturb a non-catalytic regulatory function of SMARCA2 has not been established. Without
+          this, the mechanism node in this entry can only be annotated as ABNORMAL rather than INCREASED/DECREASED,
+          and no rational therapeutic target can be nominated.
+
+          '
+        attaches_to:
+        - pathophysiology#Non-Helicase-Domain SMARCA2 Variants Perturb the BAF Chromatin Remodeling Complex
+        proposed_experiments:
+        - experiment_id: exp_bis_baf_reconstitution
+          name: Biochemical reconstitution of BIS-variant BAF complexes
+          description: Reconstitute BAF complexes carrying BIS-class SMARCA2 variants and measure nucleosome
+            remodeling and ATPase activity directly, in parallel with NCBRS-class variants and wild type.
+        - experiment_id: exp_bis_baf_occupancy_chip
+          experiment_design: TARGETED_PERTURBATION
+          name: Comparative BAF genomic occupancy in isogenic lines
+          description: Perform ChIP-seq/CUT&RUN for BAF subunits in isogenic cell lines carrying BIS-class
+            versus NCBRS-class SMARCA2 variants to test whether the BIS lesion alters genomic targeting
+            rather than catalytic activity.
+        - experiment_id: exp_bis_allele_series_organoid
+          experiment_design: TARGETED_PERTURBATION
+          name: SMARCA2 allele-series modeling in human neural systems
+          description: Model a SMARCA2 allele series (BIS variants, NCBRS variants, null) in human neural
+            progenitors and cerebral organoids to test whether BIS variants phenocopy SMARCA2 knockout.
+      selected_evidence:
+        snippet: Yeast phenotype assays differentiated NCBRS from non-NCBRS SMARCA2 variants.
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/0
+      evidence_path: /discussions/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:32694869
+      reference_title: De novo SMARCA2 variants clustered outside the helicase domain cause a new recognizable
+        syndrome with intellectual disability and blepharophimosis distinct from Nicolaides-Baraitser
+        syndrome.
+      evidence_source: IN_VITRO
+      explanation: 'Marks the current limit of functional knowledge: the only published functional discrimination
+        of BIS-class SMARCA2 variants is a heterologous yeast growth phenotype, which establishes that
+        they differ from NCBRS variants but not in which direction SMARCA2 function is altered. PARTIAL
+        because it frames the gap rather than answering it.
+
+        '
+    first_seen_at: '2026-11-16T20:34:50.897430+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:34:50.897430+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:34:50.897430+00:00'
+    occurrences:
+    - assertion_path: /discussions/0
+      evidence_path: /discussions/0/evidence/0
+      reference: PMID:32694869
+  861584c657b2f19fef3a10da867bf12d2c93c6f3e49faa6a79466f9674e64ebb:
+    claim:
+      about:
+        disease:
+          name: Blepharophimosis-Impaired Intellectual Development Syndrome
+          disease_term:
+            preferred_term: blepharophimosis-impaired intellectual development syndrome
+            term:
+              id: MONDO:0859139
+              label: blepharophimosis-impaired intellectual development syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: gap_bis_natural_history_and_management
+        kind: KNOWLEDGE_GAP
+        prompt: What is the natural history of BIS, and are there condition-specific surveillance or management
+          recommendations?
+        rationale: 'BIS was delineated only in 2020 and has no GeneReviews chapter (searched: no GeneReviews
+          article exists for BIS or for a SMARCA2 disorder other than the NCBRS chapter, PMID:26468571).
+          Published data are cross-sectional dysmorphology and molecular analyses; there are no longitudinal
+          outcome data, no reported adult outcomes, and no BIS-specific management or surveillance guideline.
+          Management is therefore currently generic developmental-disability care, and this entry deliberately
+          curates only genetic counseling rather than importing the NCBRS management plan.
+
+          '
+        proposed_experiments:
+        - experiment_id: exp_bis_natural_history_registry
+          experiment_design: HUMAN_OBSERVATIONAL
+          name: Prospective BIS natural-history registry
+          description: Establish a prospective natural-history study or patient registry across the international
+            BIS referral network, collecting uniform developmental, neurologic, ophthalmologic, and adult-outcome
+            data.
+        - experiment_id: exp_bis_ophthalmologic_assessment
+          name: Systematic ophthalmologic assessment of BIS blepharophimosis
+          description: Systematically assess visual axis obstruction, amblyopia risk, and surgical need
+            in the blepharophimosis of BIS, to determine whether the eyelid surgery pathway used in other
+            blepharophimosis syndromes applies here.
+      selected_evidence:
+        snippet: Blepharophimosis with intellectual disability (BIS) is a recently recognized disorder
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38884529
+      reference_title: Blepharophimosis with intellectual disability and Helsmoortel-Van Der Aa Syndrome
+        share episignature and phenotype.
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'Supports the premise of the gap: BIS was only recently delineated, which is why no
+        longitudinal natural-history data or condition-specific management guideline yet exists. PARTIAL
+        because it establishes the recency, not the absence of guidelines per se.
+
+        '
+    first_seen_at: '2026-11-16T20:34:53.354900+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:34:53.354900+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:34:53.354900+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/0
+      reference: PMID:38884529
+  1f98e56f44d8f7d1c2d31932b03be3086120efca12240610b9616fb628961c11:
+    claim:
+      about:
+        disease:
+          name: Blepharophimosis-Impaired Intellectual Development Syndrome
+          disease_term:
+            preferred_term: blepharophimosis-impaired intellectual development syndrome
+            term:
+              id: MONDO:0859139
+              label: blepharophimosis-impaired intellectual development syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: mismatch_bis_smarca2_mouse_null
+        kind: HUMAN_MODEL_MISMATCH
+        prompt: Can any existing Smarca2 mouse model represent BIS, given that the germline Brm-null mouse
+          develops normally through BRG1 compensation while BIS is caused by a heterozygous de novo allele
+          clustered outside the helicase domains?
+        rationale: 'The available Smarca2 animal model is a germline knockout, and it does not reproduce
+          a disease phenotype: Brm-null mice develop normally, apparently because BRG1 (SMARCA4) is upregulated
+          and substitutes functionally. This is a genuine model/human mismatch rather than merely absent
+          evidence. It matters in two directions. First, it is one of the strongest arguments that BIS
+          is not caused by SMARCA2 haploinsufficiency, since removing the gene entirely in mouse produces
+          nothing resembling the human disorder. Second, it means no existing in vivo system can test
+          the actual BIS lesion, because a null allele cannot model a dominant, position-specific allele:
+          complete deletion cannot report on a lesion whose only directly evidenced property is its location
+          within SMARCA2. Nor does the null mouse produce the positive human readout of the BIS lesion,
+          the DNA methylation episignature; whether a null allele could generate that signature has never
+          been tested, which is itself part of the mismatch. (This entry does not assert the BIS variant
+          consequence class; see genetic[].notes.) Any mouse-derived negative result about SMARCA2 loss
+          must therefore not be read as evidence about BIS.
+
+          '
+        attaches_to:
+        - pathophysiology#Non-Helicase-Domain SMARCA2 Variants Perturb the BAF Chromatin Remodeling Complex
+        proposed_experiments:
+        - experiment_id: exp_bis_hotspot_knockin_mouse
+          experiment_design: TARGETED_PERTURBATION
+          name: BIS hotspot knock-in mouse
+          description: Generate heterozygous knock-in mice carrying a recurrent BIS hotspot allele (for
+            example the Arg525 or Arg937 substitutions) rather than a null allele, and assess craniofacial
+            morphogenesis, neurodevelopmental behaviour, and the blood methylation profile against the
+            human episignature.
+        - experiment_id: exp_bis_brg1_compensation_test
+          name: Test BRG1 compensation in the presence of a BIS allele
+          description: Determine whether SMARCA4/BRG1 upregulation can compensate for a BIS-class SMARCA2
+            allele as it does for a null allele, or whether the mutant BRM protein blocks compensation
+            by occupying the complex.
+      selected_evidence:
+        snippet: "BRM-/- mice develop normally, suggesting that an \nobserved up-regulation of the BRG1\
+          \ protein can functionally replace BRM in the \nSWI-SNF complexes of mutant cells."
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/2
+      evidence_path: /discussions/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:9843504
+      reference_title: Altered control of cellular proliferation in the absence of mammalian brahma (SNF2alpha).
+      evidence_source: MODEL_ORGANISM
+      explanation: 'Directly documents the mismatch: complete loss of mouse Brm gives a normal animal,
+        so this model cannot represent a dominant human SMARCA2 missense disorder, and BRG1 compensation
+        is the proposed reason.
+
+        '
+    first_seen_at: '2026-11-16T20:34:53.356085+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:34:53.356085+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:34:53.356085+00:00'
+    occurrences:
+    - assertion_path: /discussions/2
+      evidence_path: /discussions/2/evidence/0
+      reference: PMID:9843504
 assessments:
   b8c88d6f3504ff4a896682ad5c04ad8a56e1e223efba13a007044ce73df86255:
     input_sha256: 51d016590e095b53cfdd580353efee70c7c91ac245361f34215048368edf04fa
@@ -6930,3 +7231,421 @@ assessments:
       request_sha256: 61e10ea3a38fc12dd06166b71e822348d67d684db10639f406d19ac962bf49b5
       request_sha256s:
       - 61e10ea3a38fc12dd06166b71e822348d67d684db10639f406d19ac962bf49b5
+  f6b2e0bbf0f0ae46262ffbdc5fef235cb1df4290dd533e91cb0a2be0e0df5ac6:
+    input_sha256: cd9466cc3e35640f7ed28510d0631dca2548dbc13b8ec4ca7c7862164476c924
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:34:49.523746+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.2
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.52
+            PARTIAL: 0.43
+          confidence: 0.28
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.09
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.08
+            PARTIAL: 0.81
+          confidence: 0.72
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.1
+            PARTIAL: 0.67
+          confidence: 0.5
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5805
+        output_tokens: 228
+      elapsed_seconds: 0.1993
+      request_sha256: f9fe45051f235ee716e4bcaa03c74a0fe9d1a780ae9e059d53fe5facc847f78c
+      request_sha256s:
+      - f9fe45051f235ee716e4bcaa03c74a0fe9d1a780ae9e059d53fe5facc847f78c
+  462399e47c84b4890fc16d92ca103626578099615dc4ab21b89d5ce3fa0a2495:
+    input_sha256: 88f21abb139eaa071ed79e6989cbbf99564c92183dbf272d6cf820275e0c0148
+    configuration_sha256: 5d570ea4807fde72a002c934382257ddf6aa8153ccc04342ebd2c0eb9c72ffdb
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:34:50.897430+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.18
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.2
+            PARTIAL: 0.35
+          confidence: 0.18
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.59
+            PARTIAL: 0.22
+          confidence: 0.38
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.52
+            PARTIAL: 0.18
+          confidence: 0.28
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.17
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.28
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/attaches_to:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.18
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/proposed_experiments/0/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.66
+            PARTIAL: 0.22
+          confidence: 0.49
+        /assertion/proposed_experiments/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.57
+            PARTIAL: 0.35
+          confidence: 0.35
+        /assertion/proposed_experiments/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.57
+            PARTIAL: 0.39
+          confidence: 0.35
+        /assertion/proposed_experiments/1/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.63
+            PARTIAL: 0.26
+          confidence: 0.44
+        /assertion/proposed_experiments/1/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.78
+            PARTIAL: 0.19
+          confidence: 0.67
+        /assertion/proposed_experiments/1/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.65
+            PARTIAL: 0.28
+          confidence: 0.48
+        /assertion/proposed_experiments/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.68
+            PARTIAL: 0.28
+          confidence: 0.52
+        /assertion/proposed_experiments/2/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.71
+            PARTIAL: 0.19
+          confidence: 0.56
+        /assertion/proposed_experiments/2/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.83
+            PARTIAL: 0.14
+          confidence: 0.74
+        /assertion/proposed_experiments/2/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.75
+            PARTIAL: 0.22
+          confidence: 0.62
+        /assertion/proposed_experiments/2/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.71
+            PARTIAL: 0.26
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 18149
+        output_tokens: 927
+      elapsed_seconds: 0.2651
+      request_sha256: ef5711b02a308607ac99ae948c704ac83ab66164a1aa7b0af34f153b9f494d05
+      request_sha256s:
+      - ef5711b02a308607ac99ae948c704ac83ab66164a1aa7b0af34f153b9f494d05
+  363569d8033893904b4774f216b4110fec168621ac249e3b59afad414cf41e48:
+    input_sha256: 861584c657b2f19fef3a10da867bf12d2c93c6f3e49faa6a79466f9674e64ebb
+    configuration_sha256: ae80bd265b801a68551457dce3d9a47692625f72387fd3c4db2bcc34a5266152
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:34:53.354900+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.12
+            PARTIAL: 0.59
+          confidence: 0.38
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.8
+            PARTIAL: 0.12
+          confidence: 0.7
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.71
+            PARTIAL: 0.17
+          confidence: 0.56
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.35
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.26
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/proposed_experiments/0/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.62
+            PARTIAL: 0.23
+          confidence: 0.43
+        /assertion/proposed_experiments/0/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.77
+            PARTIAL: 0.21
+          confidence: 0.66
+        /assertion/proposed_experiments/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.53
+            PARTIAL: 0.34
+          confidence: 0.3
+        /assertion/proposed_experiments/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.59
+            PARTIAL: 0.36
+          confidence: 0.38
+        /assertion/proposed_experiments/1/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.67
+            PARTIAL: 0.21
+          confidence: 0.5
+        /assertion/proposed_experiments/1/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.36
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/proposed_experiments/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.52
+            PARTIAL: 0.44
+          confidence: 0.28
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13124
+        output_tokens: 658
+      elapsed_seconds: 0.163
+      request_sha256: 24b48a0b9ebb637cb50418bd8d395307c7900b7799ca00c9f53b306b0a2bc398
+      request_sha256s:
+      - 24b48a0b9ebb637cb50418bd8d395307c7900b7799ca00c9f53b306b0a2bc398
+  0e865740b072c2c71aa70300af1fe945d97f9b06f70a45abb83860f61b553f8f:
+    input_sha256: 1f98e56f44d8f7d1c2d31932b03be3086120efca12240610b9616fb628961c11
+    configuration_sha256: c50edc3c8477b0309e698bcd6d88b704e0dbc6bddb3bbb6025856ca85d941441
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:34:53.356085+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.15
+            PARTIAL: 0.26
+          confidence: 0.38
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.33
+            PARTIAL: 0.33
+          confidence: 0.01
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.67
+            PARTIAL: 0.2
+          confidence: 0.5
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.49
+            PARTIAL: 0.17
+          confidence: 0.24
+        /assertion/prompt:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.09
+            PARTIAL: 0.42
+          confidence: 0.24
+        /assertion/rationale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.15
+            PARTIAL: 0.4
+          confidence: 0.18
+        /assertion/attaches_to:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.26
+            PARTIAL: 0.32
+          confidence: 0.13
+        /assertion/proposed_experiments/0/experiment_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.74
+            PARTIAL: 0.19
+          confidence: 0.61
+        /assertion/proposed_experiments/0/experiment_design:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.7
+            PARTIAL: 0.23
+          confidence: 0.55
+        /assertion/proposed_experiments/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.59
+            PARTIAL: 0.3
+          confidence: 0.38
+        /assertion/proposed_experiments/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.61
+            PARTIAL: 0.32
+          confidence: 0.42
+        /assertion/proposed_experiments/1/experiment_id:
+          label: MATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.34
+            PARTIAL: 0.31
+          confidence: 0.02
+        /assertion/proposed_experiments/1/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.15
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/proposed_experiments/1/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.17
+            PARTIAL: 0.7
+          confidence: 0.55
+      model: jev-1.13.0
+      usage:
+        input_tokens: 14471
+        output_tokens: 696
+      elapsed_seconds: 0.1959
+      request_sha256: 09fb0b0953ce3379473b62ef99448c7b6813b3f396bb9ae87796fb9677c17c9b
+      request_sha256s:
+      - 09fb0b0953ce3379473b62ef99448c7b6813b3f396bb9ae87796fb9677c17c9b

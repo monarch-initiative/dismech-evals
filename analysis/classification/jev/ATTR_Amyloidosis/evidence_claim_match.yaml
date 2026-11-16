@@ -5545,6 +5545,67 @@ inputs:
     - assertion_path: /discussions/0
       evidence_path: /discussions/0/evidence/1
       reference: PMID:38844302
+  f95d20021fd09f35b9753956d038ba89181a3749979319ad7b291ab53f6fe60b:
+    claim:
+      about:
+        disease:
+          name: Hereditary Transthyretin Amyloidosis
+          disease_term:
+            preferred_term: familial amyloid neuropathy
+            term:
+              id: MONDO:0007100
+              label: familial amyloid neuropathy
+        context:
+        - path: /pathophysiology/5
+          value:
+            name: Peripheral and Autonomic Nerve Injury
+            description: Endoneurial, dorsal-root-ganglion, and sympathetic-ganglion amyloid is associated
+              with Schwann-cell atrophy and blood-nerve barrier disruption, producing a length-dependent
+              sensory-predominant neuropathy with generalized autonomic failure.
+            role: organ_dysfunction
+            conforms_to: amyloidogenesis#Organ Dysfunction
+            cell_types:
+            - preferred_term: Schwann cell
+              term:
+                id: CL:0002573
+                label: Schwann cell
+            locations:
+            - preferred_term: peripheral nervous system
+              term:
+                id: UBERON:0000010
+                label: peripheral nervous system
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Orthostatic hypotension due to autonomic dysfunction
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        intermediate_mechanisms:
+        - impaired autonomic regulation of vascular tone
+        description: Dysautonomia impairs vascular-tone responses to standing.
+      selected_evidence:
+        snippet: HP:0004926 | Orthostatic hypotension due to autonomic dysfunction | Frequent (79-30%)
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/5/downstream/2
+      evidence_path: /pathophysiology/5/downstream/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/5
+    evidence_metadata:
+      reference: ORPHA:271861
+      reference_title: Hereditary ATTR amyloidosis
+      evidence_source: OTHER
+      explanation: Orphanet reports the specifically autonomic form of orthostatic hypotension as frequent.
+    first_seen_at: '2026-11-16T20:20:44.100894+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:20:44.100894+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:20:44.100894+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/5/downstream/2
+      evidence_path: /pathophysiology/5/downstream/2/evidence/0
+      reference: ORPHA:271861
 assessments:
   59ec5604c3f129ba6a27298b5e6eb17c60316031a38249ef846ca0556a54277a:
     input_sha256: 75eb68eafe559295126bd2ce665c343a5506d503d80b8d5403a5f6f0e21e152f
@@ -13578,3 +13639,69 @@ assessments:
       request_sha256: 10375452bdf8546700be2f5c560badc020f6116cdfda1ad1f0c9c6b0e5051c3a
       request_sha256s:
       - 10375452bdf8546700be2f5c560badc020f6116cdfda1ad1f0c9c6b0e5051c3a
+  8115d3d66902815c0a06ccd592b41eb6ccaa345f3e9c8d6a422a9ddc4e6ef540:
+    input_sha256: f95d20021fd09f35b9753956d038ba89181a3749979319ad7b291ab53f6fe60b
+    configuration_sha256: 173939322d3756299507443af686180124576749096dc844d810fdedb5e0ccfc
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:20:44.100894+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.16
+            PARTIAL: 0.45
+          confidence: 0.18
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.42
+            PARTIAL: 0.36
+          confidence: 0.13
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.05
+            PARTIAL: 0.12
+          confidence: 0.74
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.21
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/intermediate_mechanisms:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.3
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.22
+            PARTIAL: 0.41
+          confidence: 0.11
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.18
+            PARTIAL: 0.21
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7505
+        output_tokens: 324
+      elapsed_seconds: 0.115
+      request_sha256: e823e948a210f58963ab6d568368ca435a35e3fd52df8f9b380ccfb7df97cd0c
+      request_sha256s:
+      - e823e948a210f58963ab6d568368ca435a35e3fd52df8f9b380ccfb7df97cd0c

@@ -4083,6 +4083,139 @@ inputs:
     - assertion_path: /treatments/5
       evidence_path: /treatments/5/evidence/1
       reference: url:https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html
+  4830fc89d94431b9b750daf06a51d7283ed3dad3108d6148cf4355cc0a0bd13b:
+    claim:
+      about:
+        disease:
+          name: CD27-related lymphoproliferative and immune disorder
+          disease_term:
+            preferred_term: CD27-related lymphoproliferative and immune disorder
+            term:
+              id: MONDO:0014054
+              label: lymphoproliferative syndrome 2
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Impaired EBV-specific cytotoxic T-cell immunity
+            description: CD27 deficiency compromises expansion and effector differentiation of protective
+              EBV-specific CD8-positive T cells, especially lytic antigen responses, allowing persistent
+              EBV infection and defective clearance of EBV-transformed B cells.
+            cell_types:
+            - preferred_term: CD8-positive alpha-beta T cell
+              term:
+                id: CL:0000625
+                label: CD8-positive, alpha-beta T cell
+            biological_processes:
+            - preferred_term: T cell proliferation
+              term:
+                id: GO:0042098
+                label: T cell proliferation
+              modifier: DECREASED
+            - preferred_term: T cell activation
+              term:
+                id: GO:0042110
+                label: T cell activation
+              modifier: DECREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: EBV-driven lymphoproliferation and hyperinflammation
+        description: Persistent viral burden promotes uncontrolled EBV-associated immune pathology.
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+      selected_evidence:
+        snippet: Phenotypes varied from asymptomatic memory B-cell deficiency (n=3) to EBV-associated
+          hemophagocytosis and lymphoproliferative disorder (LPD; n=3) and malignant lymphoma (n=2; +1
+          after LPD).
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:22801960
+      reference_title: Combined immunodeficiency with life-threatening EBV-associated lymphoproliferative
+        disorder in patients lacking functional CD27.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Cohort data show that defective EBV-specific cytotoxicity in CD27 deficiency progresses
+        to EBV-associated hemophagocytosis, lymphoproliferation, and lymphoma.
+    first_seen_at: '2026-11-16T20:19:24.698966+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:19:24.698966+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:19:24.698966+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      reference: PMID:22801960
+  83851d1b47d611e71b3a4591e63861b03c30273e04433c04a2f0abc523bfee0a:
+    claim:
+      about:
+        disease:
+          name: CD27-related lymphoproliferative and immune disorder
+          disease_term:
+            preferred_term: CD27-related lymphoproliferative and immune disorder
+            term:
+              id: MONDO:0014054
+              label: lymphoproliferative syndrome 2
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Loss of CD27-CD70 costimulation
+            description: Biallelic CD27/TNFRSF7 variants reduce or abolish cell-surface CD27 and disrupt
+              CD27-CD70 signaling. This removes a key TNF-receptor-family costimulatory input required
+              for effective adaptive antiviral responses.
+            genes:
+            - preferred_term: CD27
+              term:
+                id: hgnc:11922
+                label: CD27
+            cell_types:
+            - preferred_term: CD8-positive alpha-beta T cell
+              term:
+                id: CL:0000625
+                label: CD8-positive, alpha-beta T cell
+            biological_processes:
+            - preferred_term: T cell costimulation
+              term:
+                id: GO:0031295
+                label: T cell costimulation
+              modifier: DECREASED
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Reduced innate cytotoxic lymphocyte function
+        description: Loss of CD27 signaling also weakens NK and iNKT-cell mediated antiviral surveillance.
+        causal_link_type: DIRECT
+      selected_evidence:
+        snippet: In severely affected patients, numbers of iNKT cells and NK-cell function were reduced.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:22801960
+      reference_title: Combined immunodeficiency with life-threatening EBV-associated lymphoproliferative
+        disorder in patients lacking functional CD27.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Demonstrates that CD27 loss leads to reduced iNKT cell numbers and impaired NK function
+        in severely affected patients, supporting the causal link from disrupted CD27-CD70 signaling to
+        innate cytotoxic lymphocyte dysfunction.
+    first_seen_at: '2026-11-16T20:19:24.692791+00:00'
+    first_seen_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    last_seen_at: '2026-11-16T20:19:24.692791+00:00'
+    active: true
+    active_as_of: '2026-11-16T20:19:24.692791+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      reference: PMID:22801960
 assessments:
   ab4f7736852b82c848c0d17dd9c07530eb1e3408de2cf508d7be4d5bfb781b01:
     input_sha256: a5227d7f105fb5463392662f8790e1ab2532ff7f818f55e9f17584bdf3d19408
@@ -9394,3 +9527,121 @@ assessments:
       request_sha256: 4fe34bd9c1379edc8acc3cb3edbd21aa0076486ca22039ffd5d0eb293465869c
       request_sha256s:
       - 4fe34bd9c1379edc8acc3cb3edbd21aa0076486ca22039ffd5d0eb293465869c
+  581ccdd44263f388ff3b5340746722ea77b11258b68e52b9c2d78d761d348105:
+    input_sha256: 4830fc89d94431b9b750daf06a51d7283ed3dad3108d6148cf4355cc0a0bd13b
+    configuration_sha256: 2ea8b4e53ab22f45281fe984f84b65b6a73b42c1243cb0d092b35352cc05b436
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:19:24.698966+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.04
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.07
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.01
+            PARTIAL: 0.31
+          confidence: 0.52
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.03
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.12
+            PARTIAL: 0.61
+          confidence: 0.42
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.38
+            PARTIAL: 0.49
+          confidence: 0.24
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6608
+        output_tokens: 273
+      elapsed_seconds: 0.3244
+      request_sha256: 9b7af7a3f80663eb1a431d591db1de4b70024b13e046055871452f21b2c65341
+      request_sha256s:
+      - 9b7af7a3f80663eb1a431d591db1de4b70024b13e046055871452f21b2c65341
+  a1efdecbd8f7db33c58b0cbc51885aa6be2f9780de7017cbfdf1297c9323f753:
+    input_sha256: 83851d1b47d611e71b3a4591e63861b03c30273e04433c04a2f0abc523bfee0a
+    configuration_sha256: 2ea8b4e53ab22f45281fe984f84b65b6a73b42c1243cb0d092b35352cc05b436
+    model: jev-1.13.0
+    assessment_source_revision: 09ce31cd7a38a03122f5e9a9869792b5b61c1f91
+    status: assessed
+    assessed_at: '2026-11-16T20:19:24.692791+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.06
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.09
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.03
+            PARTIAL: 0.34
+          confidence: 0.44
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.03
+            PARTIAL: 0.45
+          confidence: 0.28
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.1
+            PARTIAL: 0.77
+          confidence: 0.66
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.29
+            PARTIAL: 0.26
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6571
+        output_tokens: 271
+      elapsed_seconds: 0.1705
+      request_sha256: 1124ad4256a2250d509c9001520fb04991688cc421ff709cc652b3c57af8aea5
+      request_sha256s:
+      - 1124ad4256a2250d509c9001520fb04991688cc421ff709cc652b3c57af8aea5

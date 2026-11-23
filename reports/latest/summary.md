@@ -2,7 +2,7 @@
 
 # Jev claim/evidence audit
 
-4082 entries; 362622 assertion/evidence pairs; 292007 assessed (224523 reused); 7368 API/unassessed errors; 755 invalid inputs.
+4158 entries; 372104 assertion/evidence pairs; 305349 assessed (290584 reused); 2450 API/unassessed errors; 830 invalid inputs.
 
 Model judgments prioritize recuration; they are not curated labels or measures of disease-entry truth.
 PARTIAL means incomplete, weak, mixed or uncertain snippet support. Missing evidence and failed requests have no model label.
@@ -16,19 +16,19 @@ Full reports: `entries.csv`, `aspects.csv`; provenance and exact inputs: `manife
 | Fanconi_Anemia | 191 | 317 | 474 |
 | Primary_Ciliary_Dyskinesia | 163 | 242 | 570 |
 | Neuroblastoma | 162 | 221 | 880 |
-| Parkinson's Disease | 129 | 200 | 443 |
+| Parkinson's Disease | 136 | 209 | 462 |
+| Alzheimer Disease | 122 | 189 | 553 |
 | BRPF1-Related Intellectual Disability | 122 | 211 | 338 |
 | Autosomal Recessive Non-Syndromic Intellectual Disability | 112 | 137 | 304 |
 | Wilson Disease | 112 | 205 | 336 |
-| Alzheimer Disease | 111 | 161 | 501 |
-| Baraitser-Winter Cerebrofrontofacial Syndrome | 107 | 196 | 258 |
+| Baraitser-Winter Cerebrofrontofacial Syndrome | 108 | 198 | 259 |
 | Autosomal Recessive Spinocerebellar Ataxia 16 | 102 | 155 | 259 |
-| Amyotrophic Lateral Sclerosis | 99 | 155 | 343 |
+| Amyotrophic Lateral Sclerosis | 100 | 157 | 349 |
 | MELAS Syndrome | 98 | 187 | 380 |
 | Autosomal Agammaglobulinemia | 98 | 181 | 265 |
 | Noonan Syndrome | 94 | 176 | 333 |
 | CHD8-Related Neurodevelopmental Disorder with Overgrowth | 92 | 133 | 232 |
-| Hyperinsulinemic Hypoglycemia | 89 | 134 | 219 |
+| Hyperinsulinemic Hypoglycemia | 89 | 136 | 227 |
 | Cystic Fibrosis | 88 | 160 | 273 |
 | Autosomal Dominant Hypercholesterolemia 3 | 87 | 129 | 202 |
 | Genetic Developmental and Epileptic Encephalopathy | 87 | 148 | 280 |

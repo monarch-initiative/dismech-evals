@@ -2,7 +2,7 @@
 
 # Jev claim/evidence audit
 
-4158 entries; 372104 assertion/evidence pairs; 305349 assessed (290584 reused); 2450 API/unassessed errors; 830 invalid inputs.
+4248 entries; 388027 assertion/evidence pairs; 301722 assessed (301722 reused); 20258 API/unassessed errors; 882 invalid inputs.
 
 Model judgments prioritize recuration; they are not curated labels or measures of disease-entry truth.
 PARTIAL means incomplete, weak, mixed or uncertain snippet support. Missing evidence and failed requests have no model label.
@@ -16,7 +16,7 @@ Full reports: `entries.csv`, `aspects.csv`; provenance and exact inputs: `manife
 | Fanconi_Anemia | 191 | 317 | 474 |
 | Primary_Ciliary_Dyskinesia | 163 | 242 | 570 |
 | Neuroblastoma | 162 | 221 | 880 |
-| Parkinson's Disease | 136 | 209 | 462 |
+| Parkinson's Disease | 129 | 199 | 437 |
 | Alzheimer Disease | 122 | 189 | 553 |
 | BRPF1-Related Intellectual Disability | 122 | 211 | 338 |
 | Autosomal Recessive Non-Syndromic Intellectual Disability | 112 | 137 | 304 |

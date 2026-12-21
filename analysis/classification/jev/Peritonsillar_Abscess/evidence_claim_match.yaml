@@ -1961,6 +1961,69 @@ inputs:
     - assertion_path: /diagnosis/2
       evidence_path: /diagnosis/2/evidence/0
       reference: PMID:10435129
+  da4b68e93cba684d9b9df96c87f747ce6deb51187cd53bc6fa368ec185d33cba:
+    claim:
+      about:
+        disease:
+          name: Peritonsillar Abscess
+          disease_term:
+            preferred_term: peritonsillar abscess
+            term:
+              id: MONDO:0005906
+              label: peritonsillar abscess
+        context: []
+      assertion_type: Definition
+      assertion:
+        name: 'HDR UK Phenotype Library PH902: Quinsy'
+        definition_type: PHENOTYPE_ALGORITHM
+        source_reference: HDRUK:PH902
+        description: HDR UK Phenotype Library phenotype PH902 (version 1883; Clinical-Coded Phenotype
+          template). The code lists below are the library's resolved code export, one per concept. How
+          the concepts combine (any one code, a code together with a prescription, a count within a window)
+          is set out in the library's own definition and implementation text, cached with the record;
+          this transcription does not restate it.
+        scope: 'UK EHR: CPRD GOLD'
+        criteria_sets:
+        - name: Library concept code lists
+          description: One item per concept in the library's resolved code export.
+          inclusion_criteria:
+          - preferred_term: Quinsy - Primary Care
+            code_lists:
+            - name: Quinsy - Primary Care
+              code_system: READ2
+              source_reference: HDRUK:PH902
+              codes:
+              - id: READ2:H15..00
+                label: Peritonsillar abscess - quinsy
+              - id: READ2:H15..11
+                label: Quinsy
+        notes: Transcribed from https://phenotypes.healthdatagateway.org/phenotypes/PH902/version/1883/detail/
+          by `just hdruk-definition`. HDR UK tags the record MONDO:0005906 (peritonsillar abscess). The
+          library record has no validation section.
+      selected_evidence:
+        snippet: Ontology | MONDO:0005906 peritonsillar abscess
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: HDRUK:PH902
+      evidence_source: OTHER
+      reference_title: Quinsy
+      explanation: The library record's own ontology tag names this disease; the code lists are checked
+        code by code against the same record by `just check-codelists`.
+    first_seen_at: '2026-12-21T19:38:01.367596+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:38:01.367596+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:38:01.367596+00:00'
+    occurrences:
+    - assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      reference: HDRUK:PH902
 assessments:
   cf6093e29a5209b97f9ddb957352f076789f773bc46739fdb938908c06162303:
     input_sha256: ea5909f7967d445242d9f5ae5d54f41c64b4c89cbaadc3b5a7883e227807f31e
@@ -4746,3 +4809,146 @@ assessments:
       request_sha256: 0dc5f494d75d1ac9af9771f3df3583072718a4b7975ea6e794c667e3a50d241c
       request_sha256s:
       - 0dc5f494d75d1ac9af9771f3df3583072718a4b7975ea6e794c667e3a50d241c
+  8f0e2419844956c6bf13af9a9603dbeed61e36ea0a7514ffbc5761cf7a46e441:
+    input_sha256: da4b68e93cba684d9b9df96c87f747ce6deb51187cd53bc6fa368ec185d33cba
+    configuration_sha256: 197d29e290b3a4a6cffe3e733ce634dde741de5ef74e636571bfaffba9d759de
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:38:01.367596+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.06
+            PARTIAL: 0.26
+          confidence: 0.52
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.65
+            PARTIAL: 0.21
+          confidence: 0.48
+        /assertion/definition_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.74
+            PARTIAL: 0.16
+          confidence: 0.61
+        /assertion/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.88
+            PARTIAL: 0.09
+          confidence: 0.82
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.62
+            PARTIAL: 0.23
+          confidence: 0.43
+        /assertion/scope:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.77
+            PARTIAL: 0.21
+          confidence: 0.66
+        /assertion/criteria_sets/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.79
+            PARTIAL: 0.16
+          confidence: 0.68
+        /assertion/criteria_sets/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.67
+            PARTIAL: 0.22
+          confidence: 0.5
+        /assertion/criteria_sets/0/inclusion_criteria/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.48
+            PARTIAL: 0.34
+          confidence: 0.22
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.65
+            PARTIAL: 0.25
+          confidence: 0.48
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.88
+            PARTIAL: 0.1
+          confidence: 0.82
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.87
+            PARTIAL: 0.1
+          confidence: 0.8
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.81
+            PARTIAL: 0.14
+          confidence: 0.72
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.37
+            PARTIAL: 0.3
+          confidence: 0.06
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.86
+            PARTIAL: 0.11
+          confidence: 0.79
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.65
+            PARTIAL: 0.21
+          confidence: 0.48
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.17
+            PARTIAL: 0.26
+          confidence: 0.35
+      model: jev-1.13.0
+      usage:
+        input_tokens: 18023
+        output_tokens: 1006
+      elapsed_seconds: 0.1772
+      request_sha256: 6bc854f2504b2df7d061bbaeabba87c51d2d170f4f7ef253212132308517b908
+      request_sha256s:
+      - 6bc854f2504b2df7d061bbaeabba87c51d2d170f4f7ef253212132308517b908

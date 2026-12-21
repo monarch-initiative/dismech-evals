@@ -1395,6 +1395,641 @@ inputs:
     - assertion_path: /environmental/0/influences_mechanisms/0
       evidence_path: /environmental/0/influences_mechanisms/0/evidence/0
       reference: PMID:12007715
+  149660ca19f11945aed43d4a6b867e2d54967987a0e3d5608b610a9443afcb38:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: PTCH1 Loss with SMO Disinhibition
+            description: PTCH1 normally suppresses SMO in the absence of Hedgehog ligand. Germline PTCH1
+              pathogenic variants, followed by somatic second-hit events in target tissues, remove this
+              restraint and increase smoothened signaling pathway activity.
+            conforms_to: hedgehog_pathway_activation#Loss of Hedgehog Pathway Negative Regulation
+            genetic_context:
+              gene:
+                preferred_term: PTCH1
+                term:
+                  id: hgnc:9585
+                  label: PTCH1
+              functional_impact_category: LOSS_OF_FUNCTION
+              description: Germline plus somatic loss-of-function of the negative-regulator tumor suppressor
+                PTCH1; gene-level loss disinhibits SMO, giving net pathway activation.
+            genes:
+            - preferred_term: PTCH1
+              term:
+                id: hgnc:9585
+                label: PTCH1
+            molecular_functions:
+            - preferred_term: hedgehog receptor activity
+              term:
+                id: GO:0008158
+                label: hedgehog receptor activity
+              modifier: DECREASED
+            biological_processes:
+            - preferred_term: smoothened signaling pathway
+              modifier: INCREASED
+              term:
+                id: GO:0007224
+                label: smoothened signaling pathway
+            - preferred_term: negative regulation of smoothened signaling pathway
+              modifier: DECREASED
+              term:
+                id: GO:0045879
+                label: negative regulation of smoothened signaling pathway
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Abnormal Rib Morphology
+        causal_link_type: DIRECT
+        description: Bifid and otherwise malformed ribs are a developmental consequence of reduced PTCH1
+          dosage during embryonic patterning, not of the proliferative programme that produces the tumours.
+          They are therefore wired from the germline lesion rather than from the proliferation node.
+      selected_evidence:
+        snippet: Patients with variants were more likely to be diagnosed earlier (p=0.02), have jaw cysts
+          (p=0.002) and have bifid ribs (p=0.003) or any skeletal abnormality (p=0.003) than patients
+          with no identified mutation.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:28596197
+      reference_title: First evidence of genotype-phenotype correlations in Gorlin syndrome.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Associates bifid ribs and skeletal abnormality with mutation-positive status in a cohort
+        dominated by PTCH1. The cohort statistic is the link; the developmental timing is not stated in
+        this sentence, so the item is marked indirect.
+    first_seen_at: '2026-12-21T20:05:08.766906+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:08.766906+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:08.766906+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:28596197
+  f71fc7f25bd15e547d76354547a186b3a9f428039cbf69722e926cd5f0a5079c:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: GLI-Driven Proliferative Signaling
+            conforms_to: hedgehog_pathway_activation#Constitutive GLI Transcriptional Output
+            description: Disinhibited Smoothened activity releases GLI1 and GLI2 into the nucleus, where
+              they activate pro-proliferative target genes that are normally silent in adult tissue. This
+              node sits below the SMO drug target, which is why it is also the point at which SMO-independent
+              resistance would act.
+            biological_scale: MOLECULAR
+            biological_processes:
+            - preferred_term: smoothened signaling pathway
+              modifier: INCREASED
+              term:
+                id: GO:0007224
+                label: smoothened signaling pathway
+            - preferred_term: positive regulation of transcription by RNA polymerase II
+              modifier: INCREASED
+              term:
+                id: GO:0045944
+                label: positive regulation of transcription by RNA polymerase II
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hedgehog-Driven Progenitor Proliferation
+        causal_link_type: DIRECT
+        description: GLI target-gene transcription reactivates a developmental proliferative programme
+          in the Hedgehog-responsive progenitors of the affected tissues.
+      selected_evidence:
+        snippet: Approximately, 85% of sporadic BCCs carry mutations in Hedgehog pathway genes, especially
+          in PTCH, SUFU and SMO genes, which lead to the aberrant activation of GLI transcriptional factors,
+          typically silent in cells of adult individuals.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:37947611
+      reference_title: Signaling Pathways and Therapeutic Strategies in Advanced Basal Cell Carcinoma.
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: OTHER
+      explanation: Links the GLI activation to the tumours it produces in this pathway; the step from
+        transcriptional output to progenitor proliferation is the module's claim rather than this sentence's,
+        so the item is marked indirect.
+    first_seen_at: '2026-12-21T20:05:09.060929+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.060929+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.060929+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      reference: PMID:37947611
+  f9ab3d7073beaa9107761f39ac823d964b7b819f9183367bc6e57a14daff9384:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: PTCH1 Loss with SMO Disinhibition
+            description: PTCH1 normally suppresses SMO in the absence of Hedgehog ligand. Germline PTCH1
+              pathogenic variants, followed by somatic second-hit events in target tissues, remove this
+              restraint and increase smoothened signaling pathway activity.
+            conforms_to: hedgehog_pathway_activation#Loss of Hedgehog Pathway Negative Regulation
+            genetic_context:
+              gene:
+                preferred_term: PTCH1
+                term:
+                  id: hgnc:9585
+                  label: PTCH1
+              functional_impact_category: LOSS_OF_FUNCTION
+              description: Germline plus somatic loss-of-function of the negative-regulator tumor suppressor
+                PTCH1; gene-level loss disinhibits SMO, giving net pathway activation.
+            genes:
+            - preferred_term: PTCH1
+              term:
+                id: hgnc:9585
+                label: PTCH1
+            molecular_functions:
+            - preferred_term: hedgehog receptor activity
+              term:
+                id: GO:0008158
+                label: hedgehog receptor activity
+              modifier: DECREASED
+            biological_processes:
+            - preferred_term: smoothened signaling pathway
+              modifier: INCREASED
+              term:
+                id: GO:0007224
+                label: smoothened signaling pathway
+            - preferred_term: negative regulation of smoothened signaling pathway
+              modifier: DECREASED
+              term:
+                id: GO:0045879
+                label: negative regulation of smoothened signaling pathway
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: SMO-Targetable Dependence
+        causal_link_type: DIRECT
+        description: Because the lesion removes a negative regulator that sits above SMO, the resulting
+          pathway activity still runs through SMO, which is what leaves PTCH1-driven disease open to SMO
+          blockade.
+      selected_evidence:
+        snippet: Vismodegib reduces the basal-cell carcinoma tumor burden and blocks growth of new basal-cell
+          carcinomas in patients with the basal-cell nevus syndrome.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:22670904
+      reference_title: Inhibiting the hedgehog pathway in patients with the basal-cell nevus syndrome.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Shows the SMO inhibitor reducing tumour burden in basal cell nevus syndrome, which
+        is the clinical demonstration that the dependence exists. The inference from drug response back
+        to the position of the lesion in the pathway is ours, so the item is marked indirect.
+    first_seen_at: '2026-12-21T20:05:09.058207+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.058207+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.058207+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      reference: PMID:22670904
+  d91677204f61e463cc02f1d31235f1c28eac489685a6494b822064b5d630d119:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: GLI-Driven Proliferative Signaling
+        conforms_to: hedgehog_pathway_activation#Constitutive GLI Transcriptional Output
+        description: Disinhibited Smoothened activity releases GLI1 and GLI2 into the nucleus, where they
+          activate pro-proliferative target genes that are normally silent in adult tissue. This node
+          sits below the SMO drug target, which is why it is also the point at which SMO-independent resistance
+          would act.
+        biological_scale: MOLECULAR
+        biological_processes:
+        - preferred_term: smoothened signaling pathway
+          modifier: INCREASED
+          term:
+            id: GO:0007224
+            label: smoothened signaling pathway
+        - preferred_term: positive regulation of transcription by RNA polymerase II
+          modifier: INCREASED
+          term:
+            id: GO:0045944
+            label: positive regulation of transcription by RNA polymerase II
+      selected_evidence:
+        snippet: Approximately, 85% of sporadic BCCs carry mutations in Hedgehog pathway genes, especially
+          in PTCH, SUFU and SMO genes, which lead to the aberrant activation of GLI transcriptional factors,
+          typically silent in cells of adult individuals.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:37947611
+      reference_title: Signaling Pathways and Therapeutic Strategies in Advanced Basal Cell Carcinoma.
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: OTHER
+      explanation: States that PTCH-pathway lesions converge on aberrant activation of GLI transcription
+        factors that are normally silent in adult cells, which is this node.
+    first_seen_at: '2026-12-21T20:05:09.060010+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.060010+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.060010+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      reference: PMID:37947611
+  dd7814d394f6df21804d6c50116c0c11775b6c1609260f981b697fef25174bc4:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Hedgehog-Driven Progenitor Proliferation
+        conforms_to: hedgehog_pathway_activation#Hedgehog-Driven Proliferation and Tumorigenesis
+        description: 'Unchecked proliferation of the Hedgehog-responsive progenitor of each affected tissue:
+          epidermal basal cells for the basal cell carcinomas, cerebellar granule cell precursors for
+          the medulloblastomas, and the odontogenic epithelium for the jaw keratocysts. The module''s
+          generic progenitor is substituted here by the tissue-specific cells this syndrome affects.'
+        biological_scale: CELLULAR
+        cell_types:
+        - preferred_term: basal cell of epidermis
+          term:
+            id: CL:0002187
+            label: basal cell of epidermis
+        - preferred_term: cerebellar granule cell precursor
+          term:
+            id: CL:0002362
+            label: cerebellar granule cell precursor
+        biological_processes:
+        - preferred_term: cell population proliferation
+          modifier: INCREASED
+          term:
+            id: GO:0008283
+            label: cell population proliferation
+      selected_evidence:
+        snippet: BCCs (varying clinically from flesh-colored papules to ulcerating plaques and in diameter
+          from 1 to 10 mm) are most commonly located on the face, back and chest. The number of BBCs varies
+          from a few to several thousand.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:19032739
+      reference_title: Nevoid basal cell carcinoma syndrome (Gorlin syndrome).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents the tumour burden this proliferation produces in the skin, which is the dominant
+        clinical expression of the node in this syndrome.
+    first_seen_at: '2026-12-21T20:05:09.132753+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.132753+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.132753+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2
+      evidence_path: /pathophysiology/2/evidence/0
+      reference: PMID:19032739
+  06b1b483ce3aef191716ceee89f17345b78b2d978e471a0a4c595440963a38cc:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Hedgehog-Driven Progenitor Proliferation
+            conforms_to: hedgehog_pathway_activation#Hedgehog-Driven Proliferation and Tumorigenesis
+            description: 'Unchecked proliferation of the Hedgehog-responsive progenitor of each affected
+              tissue: epidermal basal cells for the basal cell carcinomas, cerebellar granule cell precursors
+              for the medulloblastomas, and the odontogenic epithelium for the jaw keratocysts. The module''s
+              generic progenitor is substituted here by the tissue-specific cells this syndrome affects.'
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: basal cell of epidermis
+              term:
+                id: CL:0002187
+                label: basal cell of epidermis
+            - preferred_term: cerebellar granule cell precursor
+              term:
+                id: CL:0002362
+                label: cerebellar granule cell precursor
+            biological_processes:
+            - preferred_term: cell population proliferation
+              modifier: INCREASED
+              term:
+                id: GO:0008283
+                label: cell population proliferation
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Multiple Basal Cell Carcinomas
+        causal_link_type: DIRECT
+        description: Proliferation of epidermal basal cells after a somatic second hit produces the multiple
+          basal cell carcinomas, in numbers running from a few to several thousand.
+      selected_evidence:
+        snippet: BCCs (varying clinically from flesh-colored papules to ulcerating plaques and in diameter
+          from 1 to 10 mm) are most commonly located on the face, back and chest. The number of BBCs varies
+          from a few to several thousand.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:19032739
+      reference_title: Nevoid basal cell carcinoma syndrome (Gorlin syndrome).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Describes the multiplicity and distribution of the carcinomas this edge asserts.
+    first_seen_at: '2026-12-21T20:05:09.273330+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.273330+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.273330+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      reference: PMID:19032739
+  1560124039d3e0580112d48aa3504356c7a008189e7cc1dd7f8a671b9de0f2d6:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Hedgehog-Driven Progenitor Proliferation
+            conforms_to: hedgehog_pathway_activation#Hedgehog-Driven Proliferation and Tumorigenesis
+            description: 'Unchecked proliferation of the Hedgehog-responsive progenitor of each affected
+              tissue: epidermal basal cells for the basal cell carcinomas, cerebellar granule cell precursors
+              for the medulloblastomas, and the odontogenic epithelium for the jaw keratocysts. The module''s
+              generic progenitor is substituted here by the tissue-specific cells this syndrome affects.'
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: basal cell of epidermis
+              term:
+                id: CL:0002187
+                label: basal cell of epidermis
+            - preferred_term: cerebellar granule cell precursor
+              term:
+                id: CL:0002362
+                label: cerebellar granule cell precursor
+            biological_processes:
+            - preferred_term: cell population proliferation
+              modifier: INCREASED
+              term:
+                id: GO:0008283
+                label: cell population proliferation
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Medulloblastoma
+        causal_link_type: DIRECT
+        description: Proliferation of cerebellar granule cell precursors produces SHH-subgroup medulloblastoma.
+          The risk is low in PTCH1 carriers, under 2%, which is why the phenotype is recorded as very
+          rare while still following from this node.
+      selected_evidence:
+        snippet: We found a < 2% risk in PTCH1 mutation-positive individuals, with a risk up to 20× higher
+          in SUFU mutation-positive individuals.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/2
+      evidence_path: /pathophysiology/2/downstream/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:25403219
+      reference_title: Germline mutations in SUFU cause Gorlin syndrome-associated childhood medulloblastoma
+        and redefine the risk associated with PTCH1 mutations.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Quantifies the medulloblastoma risk in PTCH1 carriers and contrasts it with SUFU, which
+        is what makes this edge real but rare.
+    first_seen_at: '2026-12-21T20:05:09.501593+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.501593+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.501593+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/2
+      evidence_path: /pathophysiology/2/downstream/2/evidence/0
+      reference: PMID:25403219
+  82e6f964377f5f55015b7f92b95c084ca82ed09bfeab1fce1106e4add926fe21:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Hedgehog-Driven Progenitor Proliferation
+            conforms_to: hedgehog_pathway_activation#Hedgehog-Driven Proliferation and Tumorigenesis
+            description: 'Unchecked proliferation of the Hedgehog-responsive progenitor of each affected
+              tissue: epidermal basal cells for the basal cell carcinomas, cerebellar granule cell precursors
+              for the medulloblastomas, and the odontogenic epithelium for the jaw keratocysts. The module''s
+              generic progenitor is substituted here by the tissue-specific cells this syndrome affects.'
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: basal cell of epidermis
+              term:
+                id: CL:0002187
+                label: basal cell of epidermis
+            - preferred_term: cerebellar granule cell precursor
+              term:
+                id: CL:0002362
+                label: cerebellar granule cell precursor
+            biological_processes:
+            - preferred_term: cell population proliferation
+              modifier: INCREASED
+              term:
+                id: GO:0008283
+                label: cell population proliferation
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Odontogenic Keratocysts of the Jaw
+        causal_link_type: DIRECT
+        description: The same pathway activation in odontogenic epithelium produces the recurrent jaw
+          keratocysts, which are the most penetrant feature of PTCH1-related disease.
+      selected_evidence:
+        snippet: Patients with variants were more likely to be diagnosed earlier (p=0.02), have jaw cysts
+          (p=0.002) and have bifid ribs (p=0.003) or any skeletal abnormality (p=0.003) than patients
+          with no identified mutation.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:28596197
+      reference_title: First evidence of genotype-phenotype correlations in Gorlin syndrome.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Associates jaw cysts with mutation-positive status in a genotype-phenotype cohort dominated
+        by PTCH1, which is the genotype this entry models.
+    first_seen_at: '2026-12-21T20:05:09.500652+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.500652+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.500652+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/1
+      reference: PMID:28596197
+  3de65d39daf350beb69e467330f50a652492a1c2576a50e95ab6c3b93b1eb188:
+    claim:
+      about:
+        disease:
+          name: PTCH1-related nevoid basal cell carcinoma syndrome
+          disease_term:
+            preferred_term: basal cell nevus syndrome 1
+            term:
+              id: MONDO:0958174
+              label: basal cell nevus syndrome 1
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Hedgehog-Driven Progenitor Proliferation
+            conforms_to: hedgehog_pathway_activation#Hedgehog-Driven Proliferation and Tumorigenesis
+            description: 'Unchecked proliferation of the Hedgehog-responsive progenitor of each affected
+              tissue: epidermal basal cells for the basal cell carcinomas, cerebellar granule cell precursors
+              for the medulloblastomas, and the odontogenic epithelium for the jaw keratocysts. The module''s
+              generic progenitor is substituted here by the tissue-specific cells this syndrome affects.'
+            biological_scale: CELLULAR
+            cell_types:
+            - preferred_term: basal cell of epidermis
+              term:
+                id: CL:0002187
+                label: basal cell of epidermis
+            - preferred_term: cerebellar granule cell precursor
+              term:
+                id: CL:0002362
+                label: cerebellar granule cell precursor
+            biological_processes:
+            - preferred_term: cell population proliferation
+              modifier: INCREASED
+              term:
+                id: GO:0008283
+                label: cell population proliferation
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Odontogenic Keratocysts of the Jaw
+        causal_link_type: DIRECT
+        description: The same pathway activation in odontogenic epithelium produces the recurrent jaw
+          keratocysts, which are the most penetrant feature of PTCH1-related disease.
+      selected_evidence:
+        snippet: Recurrent jaw cysts occur in 90% of patients.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:19032739
+      reference_title: Nevoid basal cell carcinoma syndrome (Gorlin syndrome).
+      evidence_source: HUMAN_CLINICAL
+      explanation: Quantifies the jaw cysts at 90% of patients, the penetrance this edge carries.
+    first_seen_at: '2026-12-21T20:05:09.499475+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:05:09.499475+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:05:09.499475+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      reference: PMID:19032739
 assessments:
   319aa8152850b55c4dc2f91c8ac378540a51fd51d853b88db1d876a8b4322e9b:
     input_sha256: 069c91d6087cb539209c7519aaa1040cfd07281f053ce11c131d583259ea95d4
@@ -3363,3 +3998,625 @@ assessments:
       request_sha256: e28f3d0549c9177759e86c58e3ebb076106b25f5ac6a702135400bac04edb5d9
       request_sha256s:
       - e28f3d0549c9177759e86c58e3ebb076106b25f5ac6a702135400bac04edb5d9
+  9f266c2378d4e6ae837017995ac4f68b5f1392674e58a9a199d5b91263c5f7aa:
+    input_sha256: 149660ca19f11945aed43d4a6b867e2d54967987a0e3d5608b610a9443afcb38
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:08.766906+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.19
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.03
+            PARTIAL: 0.4
+          confidence: 0.35
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.04
+            PARTIAL: 0.28
+          confidence: 0.52
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.49
+            PARTIAL: 0.43
+          confidence: 0.24
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.29
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.33
+            PARTIAL: 0.36
+          confidence: 0.04
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6859
+        output_tokens: 274
+      elapsed_seconds: 0.1672
+      request_sha256: b8559b1e48f3b0d225e138751fbe9fcf29ad938ef61c4e7427947ccb58d9535a
+      request_sha256s:
+      - b8559b1e48f3b0d225e138751fbe9fcf29ad938ef61c4e7427947ccb58d9535a
+  576515f4a2f9d45ecb0d0469cfeb1d8b0ae1cd2afbefa2c96c3494652523f3b6:
+    input_sha256: f71fc7f25bd15e547d76354547a186b3a9f428039cbf69722e926cd5f0a5079c
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.060929+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.08
+            PARTIAL: 0.79
+          confidence: 0.68
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.11
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.1
+            PARTIAL: 0.7
+          confidence: 0.55
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.36
+            PARTIAL: 0.32
+          confidence: 0.04
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.05
+            PARTIAL: 0.82
+          confidence: 0.73
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.08
+            PARTIAL: 0.36
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6638
+        output_tokens: 275
+      elapsed_seconds: 0.1387
+      request_sha256: 218fe5076ce69f6d3a3b13cfc6b909c1c12364efad5da8427840c65ede63ee44
+      request_sha256s:
+      - 218fe5076ce69f6d3a3b13cfc6b909c1c12364efad5da8427840c65ede63ee44
+  1b83a9cee491a40a0fffdda4dcb85f82fc7ba8b7333eff8a811828f88c39f26d:
+    input_sha256: f9ab3d7073beaa9107761f39ac823d964b7b819f9183367bc6e57a14daff9384
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.058207+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.04
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.04
+            PARTIAL: 0.4
+          confidence: 0.34
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.38
+            PARTIAL: 0.39
+          confidence: 0.09
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.06
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.21
+            PARTIAL: 0.42
+          confidence: 0.13
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6810
+        output_tokens: 272
+      elapsed_seconds: 0.1951
+      request_sha256: 38349eadf2a9829d289bc3494cf451ed45a6ca537acb760bcc6f03ee6249d19c
+      request_sha256s:
+      - 38349eadf2a9829d289bc3494cf451ed45a6ca537acb760bcc6f03ee6249d19c
+  eea8354c86fa72808b3911a1abd9f00529bd1cf512ce26371edaa728864ad54f:
+    input_sha256: d91677204f61e463cc02f1d31235f1c28eac489685a6494b822064b5d630d119
+    configuration_sha256: b324dfc74ed3d274b3d410f87de9b2d03f22d3975e249c1c2b8ac9b2675454c8
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.060010+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.04
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.12
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.02
+            PARTIAL: 0.23
+          confidence: 0.62
+        /assertion/conforms_to:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.19
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.06
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.04
+            PARTIAL: 0.08
+          confidence: 0.82
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.02
+            PARTIAL: 0.24
+          confidence: 0.61
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.01
+            PARTIAL: 0.06
+          confidence: 0.89
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.02
+            PARTIAL: 0.22
+          confidence: 0.64
+        /assertion/biological_processes/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.04
+            PARTIAL: 0.34
+          confidence: 0.43
+        /assertion/biological_processes/1/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.03
+            PARTIAL: 0.21
+          confidence: 0.64
+        /assertion/biological_processes/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.06
+            PARTIAL: 0.39
+          confidence: 0.33
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13188
+        output_tokens: 595
+      elapsed_seconds: 0.2108
+      request_sha256: 851c7b046f67ca370d691d0d78cbb181a6a11d9bde9b09c03222535fd62cbb5c
+      request_sha256s:
+      - 851c7b046f67ca370d691d0d78cbb181a6a11d9bde9b09c03222535fd62cbb5c
+  8e77a40e49d4a9a7c42d461d470dc68487488189fb5a1d88e58fdf87bd829013:
+    input_sha256: dd7814d394f6df21804d6c50116c0c11775b6c1609260f981b697fef25174bc4
+    configuration_sha256: 83b81f681bd8af653ea6ebee7e8f170af324441c33189e91f1549c4033aae5de
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.132753+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.36
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.05
+            PARTIAL: 0.41
+          confidence: 0.31
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.49
+            PARTIAL: 0.47
+          confidence: 0.24
+        /assertion/conforms_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.65
+            PARTIAL: 0.32
+          confidence: 0.48
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.51
+            PARTIAL: 0.48
+          confidence: 0.26
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.33
+            PARTIAL: 0.32
+          confidence: 0.02
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.19
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.28
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.91
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.9
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.22
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.14
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.23
+            PARTIAL: 0.68
+          confidence: 0.52
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13962
+        output_tokens: 650
+      elapsed_seconds: 0.1389
+      request_sha256: 067f85567c504a8807d3007f63a8c9fc29162caa71667b8663e632f519fa6d24
+      request_sha256s:
+      - 067f85567c504a8807d3007f63a8c9fc29162caa71667b8663e632f519fa6d24
+  268361861dea820a372d778e3257dda2b8b5a324a3b89c5d50750217849e7c7d:
+    input_sha256: 06b1b483ce3aef191716ceee89f17345b78b2d978e471a0a4c595440963a38cc
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.273330+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.15
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.13
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.41
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.16
+            PARTIAL: 0.77
+          confidence: 0.66
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.29
+            PARTIAL: 0.36
+          confidence: 0.04
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6682
+        output_tokens: 273
+      elapsed_seconds: 0.1479
+      request_sha256: c36a61943e2a6b83f2c8e41528ced77219373fdd9f49df3da098bb23f85b01f5
+      request_sha256s:
+      - c36a61943e2a6b83f2c8e41528ced77219373fdd9f49df3da098bb23f85b01f5
+  f1fe41ed5208f68aea0e9549a43665869c5d9da3deda9659637c80a7220c9372:
+    input_sha256: 1560124039d3e0580112d48aa3504356c7a008189e7cc1dd7f8a671b9de0f2d6
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.501593+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.26
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.05
+            PARTIAL: 0.15
+          confidence: 0.7
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.34
+            PARTIAL: 0.35
+          confidence: 0.02
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.6
+            PARTIAL: 0.28
+          confidence: 0.4
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.43
+            PARTIAL: 0.4
+          confidence: 0.14
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.32
+            PARTIAL: 0.36
+          confidence: 0.04
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6692
+        output_tokens: 277
+      elapsed_seconds: 0.1812
+      request_sha256: 1cfc8f197475486e5cf58d6c4660f202dcb9e57ec3194dfc3cc006aa91eb31c7
+      request_sha256s:
+      - 1cfc8f197475486e5cf58d6c4660f202dcb9e57ec3194dfc3cc006aa91eb31c7
+  ae1d0852bb26a53bb30f1c8025ae31d3dfb60ca689e7b2d2abb73a43e9d95589:
+    input_sha256: 82e6f964377f5f55015b7f92b95c084ca82ed09bfeab1fce1106e4add926fe21
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.500652+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.24
+            PARTIAL: 0.71
+          confidence: 0.56
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.04
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.04
+            PARTIAL: 0.24
+          confidence: 0.58
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.52
+            PARTIAL: 0.42
+          confidence: 0.28
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.34
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.41
+            PARTIAL: 0.42
+          confidence: 0.13
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6712
+        output_tokens: 275
+      elapsed_seconds: 0.1875
+      request_sha256: fc6a811882c5bdae20bae1fdb5c4b05b74972ce37d9f76040f2ac48c5dab6c54
+      request_sha256s:
+      - fc6a811882c5bdae20bae1fdb5c4b05b74972ce37d9f76040f2ac48c5dab6c54
+  ba83f1eacc8ceb04627b3a25ce24405d795189ad288da593ca9a00d0fb8ae72c:
+    input_sha256: 3de65d39daf350beb69e467330f50a652492a1c2576a50e95ab6c3b93b1eb188
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:05:09.499475+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.27
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.14
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.04
+            PARTIAL: 0.18
+          confidence: 0.67
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.6
+            PARTIAL: 0.33
+          confidence: 0.4
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.29
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.37
+            PARTIAL: 0.38
+          confidence: 0.07
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6660
+        output_tokens: 275
+      elapsed_seconds: 0.1831
+      request_sha256: b47525a78da2ae8a4a445ae27497adc3866661e61b92a8ea37715b65dd38a990
+      request_sha256s:
+      - b47525a78da2ae8a4a445ae27497adc3866661e61b92a8ea37715b65dd38a990

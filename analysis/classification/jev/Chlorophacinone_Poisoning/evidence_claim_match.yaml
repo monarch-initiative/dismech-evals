@@ -5557,6 +5557,1441 @@ inputs:
     - assertion_path: /biochemical/1
       evidence_path: /biochemical/1/evidence/1
       reference: PMID:40974629
+  89a752e006af8b8aa91d72ad3bdd9d9d3704a3d8edd1b754bbc548a4680251ee:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Systemic Chlorophacinone Exposure
+            biological_scale: ORGANISM
+            description: Chlorophacinone enters the body by ingestion of bait or concentrate. Inhalational
+              and transcutaneous routes are documented for the anticoagulant rodenticides as a class;
+              the cited source does not attribute either specifically to chlorophacinone. Ingested doses
+              reported in human cases span roughly 100 mg to nearly 2 g, and plasma concentrations after
+              a large deliberate ingestion reach the tens of mg/L.
+            chemical_entities:
+            - preferred_term: chlorophacinone
+              term:
+                id: CHEBI:81796
+                label: Chlorophacinone
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Nausea
+        causal_link_type: INDIRECT_UNKNOWN_INTERMEDIATES
+        description: 'Nausea cannot be downstream of the coagulopathy in this entry: the only source for
+          it records it eight hours after ingestion with a still-normal prothrombin index, which places
+          it before the clotting defect had developed. It is therefore attached to the exposure itself.
+          The route is left as unknown intermediates because no cited source states one - a direct gastric
+          or central emetic effect of a large ingestion is the obvious candidate and is not established
+          here.'
+      selected_evidence:
+        snippet: The examination revealed excitation and nausea, with a normal prothrombin index (PI).
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:10216974
+      reference_title: Toxicological management of chlorophacinone poisoning.
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'This is the sentence that both supports the edge and constrains it: nausea is present
+        while the prothrombin index is still normal, so the exposure and not the coagulopathy is its upstream
+        node.'
+    first_seen_at: '2026-12-21T20:30:18.061515+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:18.061515+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:18.061515+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:10216974
+  f9b3b4f57512932a7e072aeed0c0d3cfd9b7601eb3295a50394b71ec5a10f837:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/4
+          value:
+            name: Functional Deficiency of Coagulation Factors II, VII, IX and X
+            biological_scale: MOLECULAR
+            description: Circulating activity of prothrombin and factors VII, IX and X falls. Because
+              factor VII has the shortest half-life of the four, the prothrombin time and INR move first;
+              the activated partial thromboplastin time follows as factors IX, X and II decline.
+            notes: The order in which the four factors fall, and the resulting fact that the prothrombin
+              time moves before the activated partial thromboplastin time, follows from their differing
+              plasma half-lives. That is standard coagulation physiology and is not demonstrated in any
+              source cited in this entry, which report the depressed factor activities without measuring
+              the sequence. The ordering is stated because it explains the delayed onset and the assay
+              pattern, not because a cited paper establishes it.
+            genes:
+            - preferred_term: F2
+              term:
+                id: hgnc:3535
+                label: F2
+            - preferred_term: F7
+              term:
+                id: hgnc:3544
+                label: F7
+            - preferred_term: F9
+              term:
+                id: hgnc:3551
+                label: F9
+            - preferred_term: F10
+              term:
+                id: hgnc:3528
+                label: F10
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Reduced Factor VII Activity
+        causal_link_type: DIRECT
+        description: Factor VII is one of the four factors this node names, and its activity falls first
+          because its plasma half-life is the shortest of them. The assay is the direct readout of the
+          node, not a separate process.
+      selected_evidence:
+        snippet: Prothrombin time (and vitamin K dependent factors VII and X) finally normalized only
+          7 weeks after chlorophacinone ingestion.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /pathophysiology/4/downstream/0
+      evidence_path: /pathophysiology/4/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/4
+    evidence_metadata:
+      reference: PMID:3222685
+      reference_title: '[Prolonged anticoagulation following chlorophacinone poisoning].'
+      evidence_source: HUMAN_CLINICAL
+      explanation: A chlorophacinone case in which factor VII and factor X activity were followed directly
+        and took seven weeks to recover, which is the factor deficiency this node asserts.
+    first_seen_at: '2026-12-21T20:30:19.051855+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:19.051855+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:19.051855+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/4/downstream/0
+      evidence_path: /pathophysiology/4/downstream/0/evidence/0
+      reference: PMID:3222685
+  3b901c84c3aaed13790e9722327c2661c5cc68f88517034d499b55a17a470464:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/6
+          value:
+            name: Prolonged Coagulopathy
+            biological_scale: ORGANISM
+            description: The clotting defect is global, severe and long-lived. Prothrombin time, INR and
+              activated partial thromboplastin time are grossly prolonged, often beyond the measurable
+              range of the assay, and normalization can take weeks to months after a single large ingestion.
+            biological_processes:
+            - preferred_term: blood coagulation
+              modifier: DECREASED
+              term:
+                id: GO:0007596
+                label: blood coagulation
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Prolonged Prothrombin Time
+        causal_link_type: DIRECT
+        description: The prothrombin time is the assay that reads out this node most directly, and it
+          moves first because it is the most sensitive to factor VII. The node's own description names
+          it, so this edge decomposes that claim.
+      selected_evidence:
+        snippet: Her Quick time at admission was less than 10% (Prothrombin time 79 sec., normal control
+          12 sec.).
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /pathophysiology/6/downstream/0
+      evidence_path: /pathophysiology/6/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/6
+    evidence_metadata:
+      reference: PMID:3222685
+      reference_title: '[Prolonged anticoagulation following chlorophacinone poisoning].'
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'Gives the magnitude in a chlorophacinone-poisoned patient: a prothrombin time of 79
+        seconds against a 12-second control.'
+    first_seen_at: '2026-12-21T20:30:19.064085+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:19.064085+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:19.064085+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6/downstream/0
+      evidence_path: /pathophysiology/6/downstream/0/evidence/0
+      reference: PMID:3222685
+  60db514a1307788772f21ddd3af23bf27382cc3dc08cb5ab76fad430026b6199:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/4
+          value:
+            name: Functional Deficiency of Coagulation Factors II, VII, IX and X
+            biological_scale: MOLECULAR
+            description: Circulating activity of prothrombin and factors VII, IX and X falls. Because
+              factor VII has the shortest half-life of the four, the prothrombin time and INR move first;
+              the activated partial thromboplastin time follows as factors IX, X and II decline.
+            notes: The order in which the four factors fall, and the resulting fact that the prothrombin
+              time moves before the activated partial thromboplastin time, follows from their differing
+              plasma half-lives. That is standard coagulation physiology and is not demonstrated in any
+              source cited in this entry, which report the depressed factor activities without measuring
+              the sequence. The ordering is stated because it explains the delayed onset and the assay
+              pattern, not because a cited paper establishes it.
+            genes:
+            - preferred_term: F2
+              term:
+                id: hgnc:3535
+                label: F2
+            - preferred_term: F7
+              term:
+                id: hgnc:3544
+                label: F7
+            - preferred_term: F9
+              term:
+                id: hgnc:3551
+                label: F9
+            - preferred_term: F10
+              term:
+                id: hgnc:3528
+                label: F10
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Reduced Factor X Activity
+        causal_link_type: DIRECT
+        description: Factor X is a second of the four factors this node names. Its activity was measured
+          alongside factor VII in the chlorophacinone case and recovered on the same prolonged timescale.
+      selected_evidence:
+        snippet: Prothrombin time (and vitamin K dependent factors VII and X) finally normalized only
+          7 weeks after chlorophacinone ingestion.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /pathophysiology/4/downstream/1
+      evidence_path: /pathophysiology/4/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/4
+    evidence_metadata:
+      reference: PMID:3222685
+      reference_title: '[Prolonged anticoagulation following chlorophacinone poisoning].'
+      evidence_source: HUMAN_CLINICAL
+      explanation: A chlorophacinone case in which factor VII and factor X activity were followed directly
+        and took seven weeks to recover, which is the factor deficiency this node asserts.
+    first_seen_at: '2026-12-21T20:30:19.052759+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:19.052759+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:19.052759+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/4/downstream/1
+      evidence_path: /pathophysiology/4/downstream/1/evidence/0
+      reference: PMID:3222685
+  1d330b53ad8d7c9dd5225d7d662ef139664bcd8ef854b5d8b8fb13b218e51467:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/6
+          value:
+            name: Prolonged Coagulopathy
+            biological_scale: ORGANISM
+            description: The clotting defect is global, severe and long-lived. Prothrombin time, INR and
+              activated partial thromboplastin time are grossly prolonged, often beyond the measurable
+              range of the assay, and normalization can take weeks to months after a single large ingestion.
+            biological_processes:
+            - preferred_term: blood coagulation
+              modifier: DECREASED
+              term:
+                id: GO:0007596
+                label: blood coagulation
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Prolonged Prothrombin Time
+        causal_link_type: DIRECT
+        description: The prothrombin time is the assay that reads out this node most directly, and it
+          moves first because it is the most sensitive to factor VII. The node's own description names
+          it, so this edge decomposes that claim.
+      selected_evidence:
+        snippet: Most patients present with coagulation assay values beyond measurable limits.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/6/downstream/0
+      evidence_path: /pathophysiology/6/downstream/0/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/6
+    evidence_metadata:
+      reference: PMID:26239439
+      reference_title: 'Long-Acting Anticoagulant Rodenticide (Superwarfarin) Poisoning: A Review of Its
+        Historical Development, Epidemiology, and Clinical Management.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes that the derangement is typically beyond assay range, which is the severity
+        this node describes. Marked indirect because the review speaks for the class without a chlorophacinone
+        stratum.
+    first_seen_at: '2026-12-21T20:30:19.492236+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:19.492236+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:19.492236+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6/downstream/0
+      evidence_path: /pathophysiology/6/downstream/0/evidence/1
+      reference: PMID:26239439
+  07fb93bd70334d86ef3d74d9fe35bd9ae28d62aba655602670b4b33bc5ee9568:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hematuria
+        causal_link_type: DIRECT
+        description: Bleeding into the urinary tract is the single most frequently reported site of this
+          node's multifocal haemorrhage, which is why the node's own description singles it out.
+      selected_evidence:
+        snippet: The most frequently reported bleeding sites are mucocutaneous, with hematuria being the
+          most common feature.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/0
+      evidence_path: /pathophysiology/7/downstream/0/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:26239439
+      reference_title: 'Long-Acting Anticoagulant Rodenticide (Superwarfarin) Poisoning: A Review of Its
+        Historical Development, Epidemiology, and Clinical Management.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the mucocutaneous predominance that this node's description asserts, and
+        names haematuria as the commonest site. Marked indirect because the review reports the class.
+    first_seen_at: '2026-12-21T20:30:20.784478+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:20.784478+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:20.784478+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/0
+      evidence_path: /pathophysiology/7/downstream/0/evidence/1
+      reference: PMID:26239439
+  ce879e82d22f89b81e885d93bef8a5423805922df58ba49b052fcab00d839edc:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hematuria
+        causal_link_type: DIRECT
+        description: Bleeding into the urinary tract is the single most frequently reported site of this
+          node's multifocal haemorrhage, which is why the node's own description singles it out.
+      selected_evidence:
+        snippet: Multi-organ hemorrhage was the predominant clinical manifestation, with hematuria being
+          the most frequently reported symptom (n = 39).
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/0
+      evidence_path: /pathophysiology/7/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:40974629
+      reference_title: 'A retrospective analysis of 88 anticoagulant rodenticide poisoning cases: Characteristics
+        and forensic implications.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Confirms across 88 human poisonings that the haemorrhage is multi-organ and that this
+        site is the commonest. Marked indirect because the series pools rodenticides.
+    first_seen_at: '2026-12-21T20:30:20.783675+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:20.783675+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:20.783675+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/0
+      evidence_path: /pathophysiology/7/downstream/0/evidence/0
+      reference: PMID:40974629
+  de4d384a9ec640556f98238aa93cd1136b4e84d5421ce5d6e0e58c50c1b80b34:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/6
+          value:
+            name: Prolonged Coagulopathy
+            biological_scale: ORGANISM
+            description: The clotting defect is global, severe and long-lived. Prothrombin time, INR and
+              activated partial thromboplastin time are grossly prolonged, often beyond the measurable
+              range of the assay, and normalization can take weeks to months after a single large ingestion.
+            biological_processes:
+            - preferred_term: blood coagulation
+              modifier: DECREASED
+              term:
+                id: GO:0007596
+                label: blood coagulation
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Prolonged Activated Partial Thromboplastin Time
+        causal_link_type: DIRECT
+        description: The activated partial thromboplastin time is the second assay this node's description
+          names, prolonged through loss of factors IX, X and II from the intrinsic and common pathways
+          rather than through any additional mechanism.
+      selected_evidence:
+        snippet: 'Coagulation function tests revealed average values of aPTT, PT, and INR of aPTT: 110
+          (3.71 ∼ 212) s, PT: 100 (11.6 ∼ 300) s and INR: 9 (0.98 ∼ 38.2), respectively, all significantly
+          exceeding normal ranges.'
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/6/downstream/1
+      evidence_path: /pathophysiology/6/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/6
+    evidence_metadata:
+      reference: PMID:40974629
+      reference_title: 'A retrospective analysis of 88 anticoagulant rodenticide poisoning cases: Characteristics
+        and forensic implications.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Reports aPTT prolongation together with PT and INR across 88 poisonings, which is the
+        global clotting defect this node claims. Marked indirect because the series pools agents.
+    first_seen_at: '2026-12-21T20:30:20.780635+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:20.780635+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:20.780635+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6/downstream/1
+      evidence_path: /pathophysiology/6/downstream/1/evidence/0
+      reference: PMID:40974629
+  34100d7f9dfa5b9b63675e35a45bac7de1194f990b5602af4e1b866fb63ff09a:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Epistaxis
+        causal_link_type: DIRECT
+        description: Nasal mucosal bleeding is one of the mucocutaneous sites that predominate in this
+          node, and needs no mechanism beyond the absent clotting factors.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/1
+      evidence_path: /pathophysiology/7/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:21.248916+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:21.248916+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:21.248916+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/1
+      evidence_path: /pathophysiology/7/downstream/1/evidence/0
+      reference: PMID:16499407
+  5c91714ed873845cdd2c3f18799a8c3df5ed71ce562d3427b05d80ed42a30d80:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Epistaxis
+        causal_link_type: DIRECT
+        description: Nasal mucosal bleeding is one of the mucocutaneous sites that predominate in this
+          node, and needs no mechanism beyond the absent clotting factors.
+      selected_evidence:
+        snippet: The most frequently reported bleeding sites are mucocutaneous, with hematuria being the
+          most common feature.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/1
+      evidence_path: /pathophysiology/7/downstream/1/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:26239439
+      reference_title: 'Long-Acting Anticoagulant Rodenticide (Superwarfarin) Poisoning: A Review of Its
+        Historical Development, Epidemiology, and Clinical Management.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the mucocutaneous predominance that this node's description asserts, and
+        names haematuria as the commonest site. Marked indirect because the review reports the class.
+    first_seen_at: '2026-12-21T20:30:22.583405+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:22.583405+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:22.583405+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/1
+      evidence_path: /pathophysiology/7/downstream/1/evidence/1
+      reference: PMID:26239439
+  7548800527e0c3d804115e51ff91a0a05d8e360a094056fd60445ace5fafe594:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Gingival Bleeding
+        causal_link_type: DIRECT
+        description: Gingival bleeding is a second mucocutaneous site of the same haemorrhage, typically
+          provoked by ordinary oral trauma that would not bleed with intact haemostasis.
+      selected_evidence:
+        snippet: The most frequently reported bleeding sites are mucocutaneous, with hematuria being the
+          most common feature.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/2
+      evidence_path: /pathophysiology/7/downstream/2/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:26239439
+      reference_title: 'Long-Acting Anticoagulant Rodenticide (Superwarfarin) Poisoning: A Review of Its
+        Historical Development, Epidemiology, and Clinical Management.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the mucocutaneous predominance that this node's description asserts, and
+        names haematuria as the commonest site. Marked indirect because the review reports the class.
+    first_seen_at: '2026-12-21T20:30:22.584951+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:22.584951+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:22.584951+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/2
+      evidence_path: /pathophysiology/7/downstream/2/evidence/1
+      reference: PMID:26239439
+  ef32d05c2509d9d443d5725972b1b99f06e3afee812204ce910e0d6ece86c966:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Gingival Bleeding
+        causal_link_type: DIRECT
+        description: Gingival bleeding is a second mucocutaneous site of the same haemorrhage, typically
+          provoked by ordinary oral trauma that would not bleed with intact haemostasis.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/2
+      evidence_path: /pathophysiology/7/downstream/2/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:22.584159+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:22.584159+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:22.584159+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/2
+      evidence_path: /pathophysiology/7/downstream/2/evidence/0
+      reference: PMID:16499407
+  d01097f164a7cadad45c7f1f05f6da4f32e2911d1c673a4e794f055107a7e8d0:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Widespread Bruising
+        causal_link_type: DIRECT
+        description: Bleeding into skin and subcutaneous tissue at sites of minor or unrecalled trauma
+          gives the widespread bruising that is usually what brings the patient in.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/3
+      evidence_path: /pathophysiology/7/downstream/3/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:23.049533+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:23.049533+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:23.049533+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/3
+      evidence_path: /pathophysiology/7/downstream/3/evidence/0
+      reference: PMID:16499407
+  527fd7a29f28fa019c59be7c62975c0506d2716b0aad913b52ece3a0912242dc:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Gastrointestinal Hemorrhage
+        causal_link_type: DIRECT
+        description: Bleeding into the gastrointestinal tract is one of the internal sites this node's
+          haemorrhage reaches, and is among the sites the cited review enumerates.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/4
+      evidence_path: /pathophysiology/7/downstream/4/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:24.463249+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:24.463249+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:24.463249+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/4
+      evidence_path: /pathophysiology/7/downstream/4/evidence/0
+      reference: PMID:16499407
+  8b6cf03253d0af9704065be5a5ed8ecb08e7b7ca2d6cd297bfb6b832b4a1274b:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hematochezia
+        causal_link_type: DIRECT
+        description: Rectal bleeding is the lower gastrointestinal expression of the same haemorrhage,
+          recorded separately in the cited enumeration because it is reported as its own presenting sign.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/5
+      evidence_path: /pathophysiology/7/downstream/5/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:24.463994+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:24.463994+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:24.463994+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/5
+      evidence_path: /pathophysiology/7/downstream/5/evidence/0
+      reference: PMID:16499407
+  ad2a1b327b8881a8997ec6cd069a0594384ed0bcc558526bc082da33ceaef822:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Widespread Bruising
+        causal_link_type: DIRECT
+        description: Bleeding into skin and subcutaneous tissue at sites of minor or unrecalled trauma
+          gives the widespread bruising that is usually what brings the patient in.
+      selected_evidence:
+        snippet: The most frequently reported bleeding sites are mucocutaneous, with hematuria being the
+          most common feature.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/3
+      evidence_path: /pathophysiology/7/downstream/3/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:26239439
+      reference_title: 'Long-Acting Anticoagulant Rodenticide (Superwarfarin) Poisoning: A Review of Its
+        Historical Development, Epidemiology, and Clinical Management.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the mucocutaneous predominance that this node's description asserts, and
+        names haematuria as the commonest site. Marked indirect because the review reports the class.
+    first_seen_at: '2026-12-21T20:30:24.462428+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:24.462428+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:24.462428+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/3
+      evidence_path: /pathophysiology/7/downstream/3/evidence/1
+      reference: PMID:26239439
+  0ee7813282e2012d74645615aaef8b29f08db2961b5554323fd852ca32946d6a:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Intracranial Hemorrhage
+        causal_link_type: DIRECT
+        description: 'The central nervous system is one of the compartments this node''s description names,
+          and it is the one that matters most: intracranial haemorrhage is the commonest reported cause
+          of death in this poisoning.'
+      selected_evidence:
+        snippet: Deaths were most commonly associated with intracranial hemorrhage.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/6
+      evidence_path: /pathophysiology/7/downstream/6/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:26239439
+      reference_title: 'Long-Acting Anticoagulant Rodenticide (Superwarfarin) Poisoning: A Review of Its
+        Historical Development, Epidemiology, and Clinical Management.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Identifies intracranial haemorrhage as the leading fatal event across 174 reviewed
+        cases, which establishes both that this node reaches the cranium and why that matters. Marked
+        indirect because the review does not stratify by agent.
+    first_seen_at: '2026-12-21T20:30:24.939320+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:24.939320+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:24.939320+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/6
+      evidence_path: /pathophysiology/7/downstream/6/evidence/0
+      reference: PMID:26239439
+  a2f77c46780408fc7306f8d9a0bfc07e44a3a7e7f73ffc85cd081f52d76191fc:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Menorrhagia
+        causal_link_type: DIRECT
+        description: Menstrual bleeding becomes heavy and prolonged for the same reason bleeding at any
+          other site does, and in menstruating patients it can be the presenting manifestation of this
+          node.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/8
+      evidence_path: /pathophysiology/7/downstream/8/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:26.372220+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:26.372220+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:26.372220+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/8
+      evidence_path: /pathophysiology/7/downstream/8/evidence/0
+      reference: PMID:16499407
+  a125c6f6daa42a3cd511e627a1ebf2f3c1bc97ba233c9b73ec0e4ec56a33f680:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hemoperitoneum
+        causal_link_type: DIRECT
+        description: Haemorrhage into the serous cavities is named in this node's description, and the
+          peritoneum is where it has been reported to occur without any provoking injury.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/7
+      evidence_path: /pathophysiology/7/downstream/7/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:26.371167+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:26.371167+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:26.371167+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/7
+      evidence_path: /pathophysiology/7/downstream/7/evidence/1
+      reference: PMID:16499407
+  086ceaede04d83369e6443cb4f57efee056eab52c8d4d3cb1004ca064a3189a5:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hemoperitoneum
+        causal_link_type: DIRECT
+        description: Haemorrhage into the serous cavities is named in this node's description, and the
+          peritoneum is where it has been reported to occur without any provoking injury.
+      selected_evidence:
+        snippet: Spontaneous haemoperitoneum has been described.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/7
+      evidence_path: /pathophysiology/7/downstream/7/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Records haemoperitoneum as an observed site of bleeding in anticoagulant rodenticide
+        poisoning, with no trauma required. Marked indirect because the statement is class-level.
+    first_seen_at: '2026-12-21T20:30:26.370171+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:26.370171+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:26.370171+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/7
+      evidence_path: /pathophysiology/7/downstream/7/evidence/0
+      reference: PMID:16499407
+  d35d9f56a2bba25e5d9f14ddd56a0f87b1541b019ddbe75007e0105e84d4bd04:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Anemia
+        causal_link_type: DIRECT
+        description: The anaemia is the cumulative consequence of blood loss across these sites rather
+          than a separate haematological lesion, which is why the cited enumeration closes by noting that
+          anaemia may result.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/9
+      evidence_path: /pathophysiology/7/downstream/9/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: This single sentence enumerates the bleeding sites that this node's description summarises
+        as multifocal, so each edge it supports decomposes the node rather than adding a claim. Marked
+        indirect because the sentence is class-level and names no chlorophacinone stratum.
+    first_seen_at: '2026-12-21T20:30:26.865283+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:26.865283+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:26.865283+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/9
+      evidence_path: /pathophysiology/7/downstream/9/evidence/0
+      reference: PMID:16499407
+  a9f3da99cfd66a5ca836ec8f2a1bb379f3e2ffe98a83379a099f5d1564617f39:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Anemia
+        causal_link_type: DIRECT
+        description: The anaemia is the cumulative consequence of blood loss across these sites rather
+          than a separate haematological lesion, which is why the cited enumeration closes by noting that
+          anaemia may result.
+      selected_evidence:
+        snippet: Multi-organ hemorrhage was the predominant clinical manifestation, with hematuria being
+          the most frequently reported symptom (n = 39).
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/9
+      evidence_path: /pathophysiology/7/downstream/9/evidence/1
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:40974629
+      reference_title: 'A retrospective analysis of 88 anticoagulant rodenticide poisoning cases: Characteristics
+        and forensic implications.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Confirms across 88 human poisonings that the haemorrhage is multi-organ and that this
+        site is the commonest. Marked indirect because the series pools rodenticides.
+    first_seen_at: '2026-12-21T20:30:28.351032+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:28.351032+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:28.351032+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/9
+      evidence_path: /pathophysiology/7/downstream/9/evidence/1
+      reference: PMID:40974629
+  4d317847ddb60e20144e681574767a90ea0975acebdc43b6db09b49e1e953520:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Hypovolemic Shock and Death
+            biological_scale: ORGANISM
+            description: Death follows either exsanguinating blood loss with hypovolaemic shock or haemorrhage
+              into the central nervous system. Intracranial haemorrhage is the most commonly reported
+              cause of death in this class of poisoning.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hypovolemic Shock
+        causal_link_type: DIRECT
+        description: 'Hypovolaemic shock is the circulatory half of what this node describes: blood loss
+          outpaces compensation and tissue perfusion fails. The phenotype is the clinical form the node
+          takes in a patient who has not yet died of it.'
+      selected_evidence:
+        snippet: Severe blood loss may result in hypovolaemic shock, coma and death.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/0
+      evidence_path: /pathophysiology/8/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names shock and coma together as the consequences of severe blood loss, which is exactly
+        the fan-out this node carries. Marked indirect because the sentence is class-level.
+    first_seen_at: '2026-12-21T20:30:28.355789+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:28.355789+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:28.355789+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/0
+      evidence_path: /pathophysiology/8/downstream/0/evidence/0
+      reference: PMID:16499407
+  7358275754e939ec029e09d815e168b875fab1ed4cb4e5ca746099cfd24a2055:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: Multicompartment Hemorrhage
+            biological_scale: ORGANISM
+            description: Bleeding is characteristically multifocal rather than confined to one site. Mucocutaneous
+              bleeding predominates, with haematuria the single most frequently reported manifestation,
+              and haemorrhage into serous cavities, muscle and the central nervous system also occurs.
+            biological_processes:
+            - preferred_term: hemostasis
+              modifier: DECREASED
+              term:
+                id: GO:0007599
+                label: hemostasis
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Acute Compartment Syndrome
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        intermediate_mechanisms:
+        - Haematoma expanding within a closed osteofascial compartment
+        - Compartment pressure rising above capillary perfusion pressure
+        - Ischaemic injury to the muscle and nerve enclosed by that compartment
+        description: 'Bleeding into muscle is one of the compartments this node''s description names,
+          but compartment syndrome does not follow from the bleeding alone: the haematoma has to be inside
+          a closed fascial space and has to raise the pressure within it above perfusion pressure. The
+          edge is graded indirect with those steps named.'
+      selected_evidence:
+        snippet: The early manifestations of this patient were mainly coagulation dysfunction, and finally
+          acute osteofascial compartment syndrome.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/10
+      evidence_path: /pathophysiology/7/downstream/10/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: PMID:32447894
+      reference_title: '[A case of acute osteofascial compartment syndrome caused by rodenticide poisoning].'
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'Reports the sequence this edge asserts in one patient: the coagulation defect first,
+        the compartment syndrome as its end point. Marked indirect because the case names the agent only
+        as an anticoagulant rodenticide.'
+    first_seen_at: '2026-12-21T20:30:28.351876+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:28.351876+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:28.351876+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/10
+      evidence_path: /pathophysiology/7/downstream/10/evidence/0
+      reference: PMID:32447894
+  bf4cae5d0532a545e4b9b0c58fe269fa86c9e5fc875ec4d82b304310ff1feaf3:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Hypovolemic Shock and Death
+            biological_scale: ORGANISM
+            description: Death follows either exsanguinating blood loss with hypovolaemic shock or haemorrhage
+              into the central nervous system. Intracranial haemorrhage is the most commonly reported
+              cause of death in this class of poisoning.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Coma
+        causal_link_type: DIRECT
+        description: Coma arises on either of the two routes this node names - global hypoperfusion from
+          exsanguination, or intracranial haemorrhage - and the cited source names it alongside shock
+          as a consequence of severe blood loss.
+      selected_evidence:
+        snippet: Severe blood loss may result in hypovolaemic shock, coma and death.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/1
+      evidence_path: /pathophysiology/8/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Names shock and coma together as the consequences of severe blood loss, which is exactly
+        the fan-out this node carries. Marked indirect because the sentence is class-level.
+    first_seen_at: '2026-12-21T20:30:28.856531+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:28.856531+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:28.856531+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/1
+      evidence_path: /pathophysiology/8/downstream/1/evidence/0
+      reference: PMID:16499407
+  da5dd6f2c9e9b6a895ca17a18aaca13df52151523bb7db913314a00d722d18fb:
+    claim:
+      about:
+        disease:
+          name: Chlorophacinone Poisoning
+        context:
+        - path: /phenotypes/4
+          value:
+            category: Hematologic
+            name: Hematuria
+            description: Blood in the urine, frequently with flank pain from clot passage. This is the
+              single most commonly reported bleeding manifestation of anticoagulant rodenticide poisoning.
+            phenotype_term:
+              preferred_term: Hematuria
+              term:
+                id: HP:0000790
+                label: Hematuria
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Flank Pain
+        causal_link_type: DIRECT
+        description: The cited source reports flank pain as an accompaniment of the haematuria rather
+          than as an independent finding, which fits clot colic in the upper urinary tract. Attaching
+          it to the haematuria keeps that dependency visible instead of filing it as another bleeding
+          site.
+      selected_evidence:
+        snippet: Substantial ingestion produces epistaxis, gingival bleeding, widespread bruising, haematomas,
+          haematuria with flank pain, menorrhagia, gastrointestinal bleeding, rectal bleeding and haemorrhage
+          into any internal organ; anaemia may result.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /phenotypes/4/sequelae/0
+      evidence_path: /phenotypes/4/sequelae/0/evidence/0
+      context_paths:
+      - /name
+      - /phenotypes/4
+    evidence_metadata:
+      reference: PMID:16499407
+      reference_title: Anticoagulant rodenticides.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The phrase 'haematuria with flank pain' pairs the two in the source, which is the dependency
+        this edge records. Marked indirect because the sentence is class-level.
+    first_seen_at: '2026-12-21T20:30:30.360026+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:30:30.360026+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:30:30.360026+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/4/sequelae/0
+      evidence_path: /phenotypes/4/sequelae/0/evidence/0
+      reference: PMID:16499407
 assessments:
   ab422a47062a5bf056975e3a4e9544029e4e57f9f52d43c807414cd85552da90:
     input_sha256: e6599af7dff09dccbd140a7b9e890c1f6d28691bb965269610d9413365750bc2
@@ -13460,3 +14895,1544 @@ assessments:
       request_sha256: d9751375fda27459f69009386e705f238c8fed382a61a3c3c8793dde07c0dde8
       request_sha256s:
       - d9751375fda27459f69009386e705f238c8fed382a61a3c3c8793dde07c0dde8
+  c71b57ee67b4f205a7c1aba09f9394ebfe4100528f3514e996d209ccfc705e57:
+    input_sha256: 89a752e006af8b8aa91d72ad3bdd9d9d3704a3d8edd1b754bbc548a4680251ee
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:18.061515+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.19
+            PARTIAL: 0.56
+          confidence: 0.34
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.12
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.04
+            PARTIAL: 0.15
+          confidence: 0.72
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.39
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.2
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.33
+            PARTIAL: 0.39
+          confidence: 0.09
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6498
+        output_tokens: 273
+      elapsed_seconds: 0.1782
+      request_sha256: 78a2acbe5830b8d27161c62b418f19d9bee4f4e7bb0ed7d35d2315b52ab29e74
+      request_sha256s:
+      - 78a2acbe5830b8d27161c62b418f19d9bee4f4e7bb0ed7d35d2315b52ab29e74
+  885262de92910175412b70a8e03808a64c6dd632f1eac8afdf39a5a15e9e5aa6:
+    input_sha256: f9b3b4f57512932a7e072aeed0c0d3cfd9b7601eb3295a50394b71ec5a10f837
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:19.051855+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.19
+            PARTIAL: 0.65
+          confidence: 0.48
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.04
+            PARTIAL: 0.32
+          confidence: 0.46
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.31
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.29
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.1
+            PARTIAL: 0.47
+          confidence: 0.2
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6649
+        output_tokens: 272
+      elapsed_seconds: 0.2204
+      request_sha256: ff46eb0fe47ef8e632f3c2ede0b9142106bae24b2b338d8f9e2b271d81316c05
+      request_sha256s:
+      - ff46eb0fe47ef8e632f3c2ede0b9142106bae24b2b338d8f9e2b271d81316c05
+  6cd4482f510d985d20f8d1fcf7adb04cef0b8cf58b848d5d0f770850bc0c376d:
+    input_sha256: 3b901c84c3aaed13790e9722327c2661c5cc68f88517034d499b55a17a470464
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:19.064085+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.14
+            PARTIAL: 0.38
+          confidence: 0.22
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.16
+            PARTIAL: 0.68
+          confidence: 0.52
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.05
+            PARTIAL: 0.1
+          confidence: 0.77
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.27
+            PARTIAL: 0.37
+          confidence: 0.06
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.38
+            PARTIAL: 0.36
+          confidence: 0.07
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.15
+            PARTIAL: 0.46
+          confidence: 0.19
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6490
+        output_tokens: 274
+      elapsed_seconds: 0.3233
+      request_sha256: b02359b811c9e66407d2e6df35e494573cbc6b7c840eea4bcc1943de1ba7851e
+      request_sha256s:
+      - b02359b811c9e66407d2e6df35e494573cbc6b7c840eea4bcc1943de1ba7851e
+  ae6c10ad52902b19849923798edc70db0b818fcdb6f8a3f0b1120623f4796219:
+    input_sha256: 60db514a1307788772f21ddd3af23bf27382cc3dc08cb5ab76fad430026b6199
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:19.052759+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.1
+            PARTIAL: 0.28
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.0
+            PARTIAL: 0.02
+          confidence: 0.97
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.03
+            PARTIAL: 0.15
+          confidence: 0.73
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.2
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.09
+            PARTIAL: 0.34
+          confidence: 0.35
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.12
+            PARTIAL: 0.26
+          confidence: 0.43
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6642
+        output_tokens: 269
+      elapsed_seconds: 0.303
+      request_sha256: f1f1b410fd706fb546927af49d65f26a4ff944e26f04287a35319fcc9128f7ee
+      request_sha256s:
+      - f1f1b410fd706fb546927af49d65f26a4ff944e26f04287a35319fcc9128f7ee
+  a170db3b45da11a42116cd9d2cf7320b1ce69b5918750af01d36debc7177f957:
+    input_sha256: 1d330b53ad8d7c9dd5225d7d662ef139664bcd8ef854b5d8b8fb13b218e51467
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:19.492236+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.24
+            PARTIAL: 0.64
+          confidence: 0.46
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.09
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.1
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.59
+            PARTIAL: 0.31
+          confidence: 0.38
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.62
+            PARTIAL: 0.34
+          confidence: 0.43
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.06
+            PARTIAL: 0.43
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6475
+        output_tokens: 277
+      elapsed_seconds: 0.1985
+      request_sha256: d00bc3ee7ce42e897940e6c08d3150ff907e1708099209f0553bd2cf29b371ac
+      request_sha256s:
+      - d00bc3ee7ce42e897940e6c08d3150ff907e1708099209f0553bd2cf29b371ac
+  319eaece74db44bbab42656fed10c72d064e33b378902d0b5233a664c2718dbb:
+    input_sha256: 07fb93bd70334d86ef3d74d9fe35bd9ae28d62aba655602670b4b33bc5ee9568
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:20.784478+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.18
+            PARTIAL: 0.44
+          confidence: 0.16
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.07
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.04
+            PARTIAL: 0.15
+          confidence: 0.72
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.53
+            PARTIAL: 0.26
+          confidence: 0.3
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.07
+            PARTIAL: 0.21
+          confidence: 0.58
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.08
+            PARTIAL: 0.21
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6418
+        output_tokens: 273
+      elapsed_seconds: 0.1573
+      request_sha256: 113d3b3b7e68241ecf70f67fe4264ce1d4868c4fa174ec377acf38a4c675c12d
+      request_sha256s:
+      - 113d3b3b7e68241ecf70f67fe4264ce1d4868c4fa174ec377acf38a4c675c12d
+  2d07bd712dd61cec5294b33d046e27594fad2b607a4f8281646c3d72b475839d:
+    input_sha256: ce879e82d22f89b81e885d93bef8a5423805922df58ba49b052fcab00d839edc
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:20.783675+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.14
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.07
+            PARTIAL: 0.83
+          confidence: 0.74
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.05
+            PARTIAL: 0.2
+          confidence: 0.62
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.46
+            PARTIAL: 0.33
+          confidence: 0.19
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.06
+            PARTIAL: 0.3
+          confidence: 0.46
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.06
+            PARTIAL: 0.38
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6426
+        output_tokens: 273
+      elapsed_seconds: 0.2075
+      request_sha256: 8dc97200ebd4edae4403de187809b96cef9735d49b2e300eab734468b6742d3c
+      request_sha256s:
+      - 8dc97200ebd4edae4403de187809b96cef9735d49b2e300eab734468b6742d3c
+  fc95941d8433c3b3853f543648d888b6dbbcba6358a2152d80d7fb33b9a29983:
+    input_sha256: de4d384a9ec640556f98238aa93cd1136b4e84d5421ce5d6e0e58c50c1b80b34
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:20.780635+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.22
+            PARTIAL: 0.61
+          confidence: 0.42
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.11
+            PARTIAL: 0.77
+          confidence: 0.66
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.04
+            PARTIAL: 0.29
+          confidence: 0.5
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.48
+            PARTIAL: 0.38
+          confidence: 0.22
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.5
+            PARTIAL: 0.46
+          confidence: 0.25
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.08
+            PARTIAL: 0.41
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6546
+        output_tokens: 276
+      elapsed_seconds: 0.1841
+      request_sha256: 82d6b93cd0d2c67c18c1c7b608ccf4a043102b279f2a28fdca6aa6f5541ddf32
+      request_sha256s:
+      - 82d6b93cd0d2c67c18c1c7b608ccf4a043102b279f2a28fdca6aa6f5541ddf32
+  576ed6a20476a2e3429e076577898700d80e667ce3d3554f6b56b47d8a50a7c0:
+    input_sha256: 34100d7f9dfa5b9b63675e35a45bac7de1194f990b5602af4e1b866fb63ff09a
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:21.248916+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.09
+            PARTIAL: 0.44
+          confidence: 0.2
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.04
+            PARTIAL: 0.47
+          confidence: 0.24
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.02
+            PARTIAL: 0.09
+          confidence: 0.83
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.38
+            PARTIAL: 0.33
+          confidence: 0.07
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.14
+            PARTIAL: 0.48
+          confidence: 0.22
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.06
+            PARTIAL: 0.24
+          confidence: 0.55
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6450
+        output_tokens: 272
+      elapsed_seconds: 0.1525
+      request_sha256: 7679c25c03b315f3cb9345159d59b12b2b91a6aef91d3c127d0e6afc13403793
+      request_sha256s:
+      - 7679c25c03b315f3cb9345159d59b12b2b91a6aef91d3c127d0e6afc13403793
+  6c3b4ebb76b0bd760e8fef380981a0d727d42ba392b87693853e2b71e78d0a50:
+    input_sha256: 5c91714ed873845cdd2c3f18799a8c3df5ed71ce562d3427b05d80ed42a30d80
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:22.583405+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.16
+            PARTIAL: 0.71
+          confidence: 0.56
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.09
+            PARTIAL: 0.43
+          confidence: 0.22
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.09
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.52
+            PARTIAL: 0.34
+          confidence: 0.28
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.17
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.08
+            PARTIAL: 0.32
+          confidence: 0.4
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6414
+        output_tokens: 274
+      elapsed_seconds: 0.1945
+      request_sha256: 5f66b904aa1f12e7fe6d3f83bb1e8d8d8fcc0d5136715b8a7d997bfa95c59b7d
+      request_sha256s:
+      - 5f66b904aa1f12e7fe6d3f83bb1e8d8d8fcc0d5136715b8a7d997bfa95c59b7d
+  0a282ce2d8e62ae7fe23e71bfb578ebfa7c1a1986bf325e54214cd5f25a4f0d8:
+    input_sha256: 7548800527e0c3d804115e51ff91a0a05d8e360a094056fd60445ace5fafe594
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:22.584951+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.21
+            PARTIAL: 0.74
+          confidence: 0.61
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.09
+            PARTIAL: 0.39
+          confidence: 0.28
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.14
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.62
+            PARTIAL: 0.32
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.22
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.08
+            PARTIAL: 0.39
+          confidence: 0.3
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6421
+        output_tokens: 274
+      elapsed_seconds: 0.2294
+      request_sha256: 08d9eb38ff16084c40a202e1349e61607ac4cd69f3e72f8f83f6543ad40207ff
+      request_sha256s:
+      - 08d9eb38ff16084c40a202e1349e61607ac4cd69f3e72f8f83f6543ad40207ff
+  2c8dd4524f0ac9c4d70410ce4e806aaaf09803dced3ad7cc61142da97d75c6eb:
+    input_sha256: ef32d05c2509d9d443d5725972b1b99f06e3afee812204ce910e0d6ece86c966
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:22.584159+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.06
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.05
+            PARTIAL: 0.43
+          confidence: 0.28
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.03
+            PARTIAL: 0.23
+          confidence: 0.61
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.38
+            PARTIAL: 0.37
+          confidence: 0.07
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.05
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.06
+            PARTIAL: 0.23
+          confidence: 0.56
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6457
+        output_tokens: 273
+      elapsed_seconds: 0.1611
+      request_sha256: 4f9fd9c208174f699aeb21ea51cf2cba3a2ba6069fa7ae1ba7dd7ebeb5f3fc99
+      request_sha256s:
+      - 4f9fd9c208174f699aeb21ea51cf2cba3a2ba6069fa7ae1ba7dd7ebeb5f3fc99
+  8c23edc78d7c135319d32dd1937103f218cd4d81b293e2f65b3e880647d64979:
+    input_sha256: d01097f164a7cadad45c7f1f05f6da4f32e2911d1c673a4e794f055107a7e8d0
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:23.049533+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.09
+            PARTIAL: 0.5
+          confidence: 0.25
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.03
+            PARTIAL: 0.4
+          confidence: 0.35
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.28
+            PARTIAL: 0.34
+          confidence: 0.07
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.07
+            PARTIAL: 0.49
+          confidence: 0.24
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.07
+            PARTIAL: 0.24
+          confidence: 0.53
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6454
+        output_tokens: 270
+      elapsed_seconds: 0.1799
+      request_sha256: 48678c972e2751f0d4c3bce4e3d9aa65956be42e1dc58d818cf69995d4566d0c
+      request_sha256s:
+      - 48678c972e2751f0d4c3bce4e3d9aa65956be42e1dc58d818cf69995d4566d0c
+  d602ae6a8d6d047cf50ea2f92af7ddba3ade7c6bad33c1ab920833ddf000e3db:
+    input_sha256: 527fd7a29f28fa019c59be7c62975c0506d2716b0aad913b52ece3a0912242dc
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:24.463249+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.11
+            PARTIAL: 0.3
+          confidence: 0.38
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.06
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.02
+            PARTIAL: 0.1
+          confidence: 0.82
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.45
+            PARTIAL: 0.23
+          confidence: 0.18
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.07
+            PARTIAL: 0.15
+          confidence: 0.67
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.1
+            PARTIAL: 0.27
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6456
+        output_tokens: 272
+      elapsed_seconds: 0.2121
+      request_sha256: 3f0f43590ce75434a0a84b6643ddc509987f9b2c070bbe506cd21dd325715b1d
+      request_sha256s:
+      - 3f0f43590ce75434a0a84b6643ddc509987f9b2c070bbe506cd21dd325715b1d
+  49ca29b67aed20519a4e212628fd35acd6de6f93d4ba820ec9346f7d7603f354:
+    input_sha256: 8b6cf03253d0af9704065be5a5ed8ecb08e7b7ca2d6cd297bfb6b832b4a1274b
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:24.463994+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.06
+            PARTIAL: 0.3
+          confidence: 0.46
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.06
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.02
+            PARTIAL: 0.09
+          confidence: 0.83
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.46
+            PARTIAL: 0.25
+          confidence: 0.19
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.08
+            PARTIAL: 0.35
+          confidence: 0.35
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.06
+            PARTIAL: 0.26
+          confidence: 0.52
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6450
+        output_tokens: 272
+      elapsed_seconds: 0.3651
+      request_sha256: 2686ff47d7a524cce734bf5480e2decc20e685941ccbafa60ce2719898b6d907
+      request_sha256s:
+      - 2686ff47d7a524cce734bf5480e2decc20e685941ccbafa60ce2719898b6d907
+  0b97d2939daca3394ed47e8f365f2ad596d66c0764db5356126b52fb75a68e5d:
+    input_sha256: ad2a1b327b8881a8997ec6cd069a0594384ed0bcc558526bc082da33ceaef822
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:24.462428+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.22
+            PARTIAL: 0.68
+          confidence: 0.52
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.07
+            PARTIAL: 0.36
+          confidence: 0.35
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.14
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.43
+            PARTIAL: 0.36
+          confidence: 0.14
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.2
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.09
+            PARTIAL: 0.37
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6418
+        output_tokens: 274
+      elapsed_seconds: 0.2556
+      request_sha256: cd6919c9dfb5187e4039549c84078ba117a069c3a10cdacb4b0b58a366a57c82
+      request_sha256s:
+      - cd6919c9dfb5187e4039549c84078ba117a069c3a10cdacb4b0b58a366a57c82
+  4998643da4dbcc1103478f82aff7dde0470de970c4c2a2a4cb0a5eea6762fd43:
+    input_sha256: 0ee7813282e2012d74645615aaef8b29f08db2961b5554323fd852ca32946d6a
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:24.939320+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.11
+            PARTIAL: 0.54
+          confidence: 0.31
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.06
+            PARTIAL: 0.68
+          confidence: 0.52
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.03
+            PARTIAL: 0.16
+          confidence: 0.72
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.48
+            PARTIAL: 0.33
+          confidence: 0.22
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.1
+            PARTIAL: 0.48
+          confidence: 0.22
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.11
+            PARTIAL: 0.35
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6424
+        output_tokens: 274
+      elapsed_seconds: 0.1554
+      request_sha256: 899e2dc0b55c4929c7862d16bb5761bd3a2a16dcc2b29884a43e3fb56816a5c2
+      request_sha256s:
+      - 899e2dc0b55c4929c7862d16bb5761bd3a2a16dcc2b29884a43e3fb56816a5c2
+  e848f41ebc83810517e41944d39ccf8182e22557860f27249ae5c91f9e149c37:
+    input_sha256: a2f77c46780408fc7306f8d9a0bfc07e44a3a7e7f73ffc85cd081f52d76191fc
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:26.372220+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.04
+            PARTIAL: 0.48
+          confidence: 0.22
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.05
+            PARTIAL: 0.45
+          confidence: 0.25
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.02
+            PARTIAL: 0.1
+          confidence: 0.82
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.35
+            PARTIAL: 0.35
+          confidence: 0.02
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.04
+            PARTIAL: 0.56
+          confidence: 0.34
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.11
+            PARTIAL: 0.28
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6452
+        output_tokens: 271
+      elapsed_seconds: 0.195
+      request_sha256: 24dee1a80b72cb76df5193750a8095bfd7d5a4c31a7eb4ba10e392889f1bb82e
+      request_sha256s:
+      - 24dee1a80b72cb76df5193750a8095bfd7d5a4c31a7eb4ba10e392889f1bb82e
+  db922062c303b6f3b03ff64ca17dce55449be021c640d9f1fcf516558f542a68:
+    input_sha256: a125c6f6daa42a3cd511e627a1ebf2f3c1bc97ba233c9b73ec0e4ec56a33f680
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:26.371167+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.08
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.06
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.08
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.44
+            PARTIAL: 0.42
+          confidence: 0.16
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.13
+            PARTIAL: 0.73
+          confidence: 0.6
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.06
+            PARTIAL: 0.31
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6455
+        output_tokens: 275
+      elapsed_seconds: 0.2117
+      request_sha256: 205aa5c420095773ed2221c21a5502a0d844c51e03e3926dff14f8ba6c5df578
+      request_sha256s:
+      - 205aa5c420095773ed2221c21a5502a0d844c51e03e3926dff14f8ba6c5df578
+  b22ad275d163feeca9ecc0672d36a5c7d72cd4fd36f260fc5361f43cc595be98:
+    input_sha256: 086ceaede04d83369e6443cb4f57efee056eab52c8d4d3cb1004ca064a3189a5
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:26.370171+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.15
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.12
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.03
+            PARTIAL: 0.23
+          confidence: 0.61
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.34
+            PARTIAL: 0.33
+          confidence: 0.01
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.07
+            PARTIAL: 0.45
+          confidence: 0.22
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.14
+            PARTIAL: 0.32
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6410
+        output_tokens: 273
+      elapsed_seconds: 0.1974
+      request_sha256: a0634fd58404e43b1c1066a2897155e0dbf231435901ea418300ca8b3a22dc8b
+      request_sha256s:
+      - a0634fd58404e43b1c1066a2897155e0dbf231435901ea418300ca8b3a22dc8b
+  c0353b224af7c76ee00cf32a38b0daf78977cf5f17495b459731024afd5dc6b9:
+    input_sha256: d35d9f56a2bba25e5d9f14ddd56a0f87b1541b019ddbe75007e0105e84d4bd04
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:26.865283+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.07
+            PARTIAL: 0.32
+          confidence: 0.42
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.05
+            PARTIAL: 0.37
+          confidence: 0.37
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.44
+            PARTIAL: 0.26
+          confidence: 0.16
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.05
+            PARTIAL: 0.36
+          confidence: 0.38
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.05
+            PARTIAL: 0.21
+          confidence: 0.61
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6453
+        output_tokens: 271
+      elapsed_seconds: 0.1613
+      request_sha256: 23e247f4297505e17ed0a224d7c0f7ab4b0c2a4807518145654607aad92a5bd0
+      request_sha256s:
+      - 23e247f4297505e17ed0a224d7c0f7ab4b0c2a4807518145654607aad92a5bd0
+  d248f36ce21dabf77d065e35efb44151efb6a1999fff54eff1c3ebe3beb00a64:
+    input_sha256: a9f3da99cfd66a5ca836ec8f2a1bb379f3e2ffe98a83379a099f5d1564617f39
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:28.351032+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.18
+            PARTIAL: 0.74
+          confidence: 0.61
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.07
+            PARTIAL: 0.7
+          confidence: 0.55
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.23
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.51
+            PARTIAL: 0.28
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.16
+            PARTIAL: 0.75
+          confidence: 0.62
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.08
+            PARTIAL: 0.47
+          confidence: 0.2
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6425
+        output_tokens: 276
+      elapsed_seconds: 0.1949
+      request_sha256: 1e20cb5cd3f88cffe7c84770e540157faed08052c577cbdab328646de81b51f1
+      request_sha256s:
+      - 1e20cb5cd3f88cffe7c84770e540157faed08052c577cbdab328646de81b51f1
+  bfc504edaea1ba58ba1a0d8f10dd93cc8144a023c04bb8cd545813fb192104a4:
+    input_sha256: 4d317847ddb60e20144e681574767a90ea0975acebdc43b6db09b49e1e953520
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:28.355789+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.15
+            PARTIAL: 0.54
+          confidence: 0.31
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.16
+            PARTIAL: 0.74
+          confidence: 0.61
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.04
+            PARTIAL: 0.29
+          confidence: 0.5
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.5
+            PARTIAL: 0.27
+          confidence: 0.25
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.12
+            PARTIAL: 0.36
+          confidence: 0.28
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.09
+            PARTIAL: 0.41
+          confidence: 0.25
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6348
+        output_tokens: 273
+      elapsed_seconds: 0.1799
+      request_sha256: 430d28c29517d89b7c7420a378778485368c7f6e0f7b91fe7e59ebd506a2701f
+      request_sha256s:
+      - 430d28c29517d89b7c7420a378778485368c7f6e0f7b91fe7e59ebd506a2701f
+  7f7f4321b87c95c89d07429e49cf608ae3f3b8bdaa51536698e87c18a94fe135:
+    input_sha256: 7358275754e939ec029e09d815e168b875fab1ed4cb4e5ca746099cfd24a2055
+    configuration_sha256: 173939322d3756299507443af686180124576749096dc844d810fdedb5e0ccfc
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:28.351876+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.06
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.11
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.05
+            PARTIAL: 0.43
+          confidence: 0.28
+        /assertion/intermediate_mechanisms:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.18
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.1
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.23
+            PARTIAL: 0.37
+          confidence: 0.1
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7462
+        output_tokens: 321
+      elapsed_seconds: 0.1782
+      request_sha256: a75101e9f2e2a30d546538c96e72b0b510d5fd68d9941d1ccec323d9cf74422e
+      request_sha256s:
+      - a75101e9f2e2a30d546538c96e72b0b510d5fd68d9941d1ccec323d9cf74422e
+  3b3e8649231ea5e3e20ebaf95d1497688965e2c6828ac9669c5f1a66a912dc6c:
+    input_sha256: bf4cae5d0532a545e4b9b0c58fe269fa86c9e5fc875ec4d82b304310ff1feaf3
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:28.856531+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.1
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.18
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.03
+            PARTIAL: 0.26
+          confidence: 0.56
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.54
+            PARTIAL: 0.29
+          confidence: 0.31
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.17
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.12
+            PARTIAL: 0.39
+          confidence: 0.24
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6348
+        output_tokens: 274
+      elapsed_seconds: 0.1478
+      request_sha256: c386d87d3d5949abef25e377737a80d343bc2a514d5ab22a205019805e781546
+      request_sha256s:
+      - c386d87d3d5949abef25e377737a80d343bc2a514d5ab22a205019805e781546
+  1a3ad5a33c753d1aaae2966d953943539c35fec03f52cba6ebee8cf360bf11f7:
+    input_sha256: da5dd6f2c9e9b6a895ca17a18aaca13df52151523bb7db913314a00d722d18fb
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:30:30.360026+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.08
+            PARTIAL: 0.42
+          confidence: 0.25
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.06
+            PARTIAL: 0.38
+          confidence: 0.34
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.04
+            PARTIAL: 0.25
+          confidence: 0.56
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.32
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.09
+            PARTIAL: 0.4
+          confidence: 0.26
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.05
+            PARTIAL: 0.14
+          confidence: 0.72
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6422
+        output_tokens: 269
+      elapsed_seconds: 0.1292
+      request_sha256: 64216ce74131406b1d3bc37664f0159ead456f4157f6dfb6adb64dccf07f5352
+      request_sha256s:
+      - 64216ce74131406b1d3bc37664f0159ead456f4157f6dfb6adb64dccf07f5352

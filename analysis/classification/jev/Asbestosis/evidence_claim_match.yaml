@@ -3609,6 +3609,82 @@ inputs:
     - assertion_path: /discussions/0
       evidence_path: /discussions/0/evidence/0
       reference: PMID:41438854
+  dd760155426338cf7a1f49d402b38140123a3ee01b138492ee4fef2a7b185892:
+    claim:
+      about:
+        disease:
+          name: Asbestosis
+          disease_term:
+            preferred_term: asbestosis
+            term:
+              id: MONDO:0016466
+              label: asbestosis
+        context: []
+      assertion_type: Definition
+      assertion:
+        name: 'HDR UK Phenotype Library PH107: Asbestosis'
+        definition_type: PHENOTYPE_ALGORITHM
+        source_reference: HDRUK:PH107
+        description: HDR UK Phenotype Library phenotype PH107 (version 214; Clinical-Coded Phenotype template).
+          The code lists below are the library's resolved code export, one per concept. How the concepts
+          combine (any one code, a code together with a prescription, a count within a window) is set
+          out in the library's own definition and implementation text, cached with the record; this transcription
+          does not restate it.
+        scope: 'UK EHR: CPRD GOLD; HES Admitted Patient Care data for CPRD GOLD'
+        criteria_sets:
+        - name: Library concept code lists
+          description: One item per concept in the library's resolved code export.
+          inclusion_criteria:
+          - preferred_term: Asbestosis - Primary care
+            code_lists:
+            - name: Asbestosis - Primary care
+              code_system: READ2
+              source_reference: HDRUK:PH107
+              codes:
+              - id: READ2:H41..00
+                label: Asbestosis
+              - id: READ2:H410.00
+                label: Pleural plaque disease due to asbestosis
+              - id: READ2:H410.11
+                label: Asbestos-induced pleural plaque
+              - id: READ2:H41z.00
+                label: Asbestosis NOS
+          - preferred_term: Asbestosis - Secondary care - Diagnoses
+            code_lists:
+            - name: Asbestosis - Secondary care - Diagnoses
+              code_system: ICD10
+              source_reference: HDRUK:PH107
+              codes:
+              - id: ICD10:J61
+                label: Pneumoconiosis due to asbestos and other mineral fibres
+        notes: 'Transcribed from https://phenotypes.healthdatagateway.org/phenotypes/PH107/version/214/detail/
+          by `just hdruk-definition`. HDR UK tags the record MONDO:0016466 (asbestosis). Coding systems
+          with no dismech code system, not transcribed: Med codes (4 codes). The library record has no
+          validation section.'
+      selected_evidence:
+        snippet: Ontology | MONDO:0016466 asbestosis
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: HDRUK:PH107
+      evidence_source: OTHER
+      reference_title: Asbestosis
+      explanation: The library record's own ontology tag names this disease; the code lists are checked
+        code by code against the same record by `just check-codelists`.
+    first_seen_at: '2026-12-21T19:20:15.512887+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:20:15.512887+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:20:15.512887+00:00'
+    occurrences:
+    - assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      reference: HDRUK:PH107
 assessments:
   1312c4901b69767ad0433e2fa6cf52f71585313f9cd0168ff9131a7b7d4db8e6:
     input_sha256: 29d64362819c85b9e1c7375976732b6eef9d16953baf61914617adfb855c6e60
@@ -8802,3 +8878,216 @@ assessments:
       request_sha256: 586aec985ffc9222eadff2cb17e37f18518ca75db75f4d478a0137dcc1cf68f0
       request_sha256s:
       - 586aec985ffc9222eadff2cb17e37f18518ca75db75f4d478a0137dcc1cf68f0
+  421af1fd80dce6f1a4400ea95ae9ce65dfe0da7899622589e324071bebf5b84a:
+    input_sha256: dd760155426338cf7a1f49d402b38140123a3ee01b138492ee4fef2a7b185892
+    configuration_sha256: 30fd3cb76d80707d47ed78cac2e6caa5705b9b69efadfa9e0aa94dccbd84b64a
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:20:15.512887+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.12
+            PARTIAL: 0.33
+          confidence: 0.33
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.3
+            PARTIAL: 0.28
+          confidence: 0.13
+        /assertion/definition_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.69
+            PARTIAL: 0.17
+          confidence: 0.53
+        /assertion/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.86
+            PARTIAL: 0.11
+          confidence: 0.79
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.63
+            PARTIAL: 0.23
+          confidence: 0.44
+        /assertion/scope:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.82
+            PARTIAL: 0.16
+          confidence: 0.73
+        /assertion/criteria_sets/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.69
+            PARTIAL: 0.2
+          confidence: 0.53
+        /assertion/criteria_sets/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.69
+            PARTIAL: 0.23
+          confidence: 0.53
+        /assertion/criteria_sets/0/inclusion_criteria/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.51
+            PARTIAL: 0.34
+          confidence: 0.26
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.54
+            PARTIAL: 0.29
+          confidence: 0.31
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.82
+            PARTIAL: 0.14
+          confidence: 0.73
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.84
+            PARTIAL: 0.13
+          confidence: 0.76
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.79
+            PARTIAL: 0.15
+          confidence: 0.68
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/label:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.23
+            PARTIAL: 0.2
+          confidence: 0.35
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.82
+            PARTIAL: 0.13
+          confidence: 0.73
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.71
+            PARTIAL: 0.2
+          confidence: 0.56
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/2/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.79
+            PARTIAL: 0.15
+          confidence: 0.68
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/2/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.6
+            PARTIAL: 0.26
+          confidence: 0.4
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/3/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.75
+            PARTIAL: 0.18
+          confidence: 0.62
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/3/label:
+          label: MATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.34
+            PARTIAL: 0.31
+          confidence: 0.02
+        /assertion/criteria_sets/0/inclusion_criteria/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.54
+            PARTIAL: 0.27
+          confidence: 0.31
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.58
+            PARTIAL: 0.26
+          confidence: 0.37
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.77
+            PARTIAL: 0.17
+          confidence: 0.66
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.8
+            PARTIAL: 0.15
+          confidence: 0.7
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.79
+            PARTIAL: 0.13
+          confidence: 0.68
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/0/label:
+          label: MATCH
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.35
+            PARTIAL: 0.19
+          confidence: 0.19
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.34
+            PARTIAL: 0.31
+          confidence: 0.02
+      model: jev-1.13.0
+      usage:
+        input_tokens: 27839
+        output_tokens: 1662
+      elapsed_seconds: 0.3668
+      request_sha256: 81445a5b71d69d7953a18cabfcbe647118e0c91319d85a405861a415d86deef4
+      request_sha256s:
+      - 81445a5b71d69d7953a18cabfcbe647118e0c91319d85a405861a415d86deef4

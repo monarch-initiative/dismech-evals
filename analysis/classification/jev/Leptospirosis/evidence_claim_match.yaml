@@ -7175,6 +7175,102 @@ inputs:
     - assertion_path: /datasets/3
       evidence_path: /datasets/3/evidence/0
       reference: GEO:GSE105104
+  6e75ab8ccd7990757b2e6b042d5b2fa1b02e3b395d5f4b867cb41f647b538b00:
+    claim:
+      about:
+        disease:
+          name: Leptospirosis
+          disease_term:
+            preferred_term: leptospirosis
+            term:
+              id: MONDO:0005825
+              label: leptospirosis
+        context:
+        - path: /pathophysiology/6
+          value:
+            name: Acute systemic immune activation with TNF and interferon signaling
+            description: Disseminated leptospiral infection triggers acute systemic immune activation
+              characterized by broad upregulation of inflammatory mediators including TNF signaling, type
+              I interferon responses, neutrophil activation, and acute-phase host factors. This response
+              encompasses both protective host-defense mechanisms and pathogenic inflammatory dysregulation
+              that contributes to severity spectrum and multi-organ phenotypes.
+            genes:
+            - preferred_term: SERPINA1
+              term:
+                id: hgnc:8941
+                label: SERPINA1
+            - preferred_term: BASP1
+              term:
+                id: hgnc:957
+                label: BASP1
+            - preferred_term: ORM1
+              term:
+                id: hgnc:8498
+                label: ORM1
+            - preferred_term: NAMPT
+              term:
+                id: hgnc:30092
+                label: NAMPT
+            - preferred_term: GCA
+              term:
+                id: hgnc:15990
+                label: GCA
+            biological_processes:
+            - preferred_term: response to molecule of bacterial origin
+              modifier: INCREASED
+              term:
+                id: GO:0002237
+                label: response to molecule of bacterial origin
+            - preferred_term: tumor necrosis factor production
+              modifier: INCREASED
+              term:
+                id: GO:0032640
+                label: tumor necrosis factor production
+            - preferred_term: type I interferon-mediated signaling pathway
+              modifier: INCREASED
+              term:
+                id: GO:0060337
+                label: type I interferon-mediated signaling pathway
+            - preferred_term: neutrophil degranulation
+              modifier: INCREASED
+              term:
+                id: GO:0043312
+                label: neutrophil degranulation
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Thrombocytopenia
+        description: The IMMUNOLEPTO study hypothesizes that innate immune activation underlies thrombocytopenia
+          in severe leptospirosis.
+      selected_evidence:
+        snippet: The research hypothesis is based on a suspected strong involvement of the immune system
+          in the genesis of serious manifestations of the disease (hepatitis, renal failure, thrombocytopenia,
+          intra-alveolar hemorrhage).
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/6/downstream/1
+      evidence_path: /pathophysiology/6/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/6
+    evidence_metadata:
+      reference: clinicaltrials:NCT05413720
+      reference_title: Study of the Innate Immune Response to the Acute Phase of Human Leptospirosis -
+        IMMUNOLEPTO
+      evidence_source: HUMAN_CLINICAL
+      explanation: A registered study hypothesis, not a result; it names the immune system as suspected
+        driver of thrombocytopenia.
+    first_seen_at: '2026-12-21T21:20:04.674438+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T21:20:04.674438+00:00'
+    active: true
+    active_as_of: '2026-12-21T21:20:04.674438+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6/downstream/1
+      evidence_path: /pathophysiology/6/downstream/1/evidence/0
+      reference: clinicaltrials:NCT05413720
 assessments:
   69cff6f1f79115e66c10615a380033abf73deae951bc0a30752b5117dd58e1d1:
     input_sha256: e467d8e15bb84ef7b97046f630e164c6ea4cb1e8127dd4971ae015f025072899
@@ -16603,3 +16699,55 @@ assessments:
       request_sha256: cb80ad6786d2cf050e167abe4d696bc0a0f51e8a4a975f655121c7312322ca68
       request_sha256s:
       - cb80ad6786d2cf050e167abe4d696bc0a0f51e8a4a975f655121c7312322ca68
+  20b78b5d38ed3bfac5e41de38579d1aa2785ba78c9c2c193bfe42da7743e9a3d:
+    input_sha256: 6e75ab8ccd7990757b2e6b042d5b2fa1b02e3b395d5f4b867cb41f647b538b00
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T21:20:04.674438+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.02
+            PARTIAL: 0.57
+          confidence: 0.35
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.01
+            PARTIAL: 0.14
+          confidence: 0.77
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.03
+            PARTIAL: 0.22
+          confidence: 0.62
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.03
+            PARTIAL: 0.55
+          confidence: 0.33
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.12
+            PARTIAL: 0.49
+          confidence: 0.24
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5883
+        output_tokens: 224
+      elapsed_seconds: 0.1531
+      request_sha256: 8b5c00c359d88ad37b6b2b361a9ac3772e3518ce755736d8b13a5b69e6cae3f0
+      request_sha256s:
+      - 8b5c00c359d88ad37b6b2b361a9ac3772e3518ce755736d8b13a5b69e6cae3f0

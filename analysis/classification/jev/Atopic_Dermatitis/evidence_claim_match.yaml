@@ -5451,6 +5451,56 @@ inputs:
     - assertion_path: /discussions/0
       evidence_path: /discussions/0/evidence/2
       reference: PMID:31252032
+  31d5c3b411e70871f6ac9f762e62f49a3ddc4555d5be45cf16070baeb924edd7:
+    claim:
+      about:
+        disease:
+          name: Atopic Dermatitis
+          disease_term:
+            preferred_term: atopic dermatitis
+            term:
+              id: MONDO:0004980
+              label: atopic eczema
+        context: []
+      assertion_type: Genetic
+      assertion:
+        name: EMSY
+        gene_term:
+          preferred_term: EMSY
+          term:
+            id: hgnc:18071
+            label: EMSY
+        association: Associated
+        notes: Chromatin remodeling factor identified in GWAS. C11orf30, the gene named in the 11q13.5
+          association, is the former HGNC symbol of EMSY; this locus is OMIM's atopic dermatitis 7 (ATOD7,
+          OMIM:613064) in phenotypic series PS603165.
+      selected_evidence:
+        snippet: Highly significant association was found with allele A of rs7927894 on chromosome 11q13.5,
+          located 38 kb downstream of C11orf30 (P(combined) = 7.6 x 10(-10)).
+        supports: SUPPORT
+    origin:
+      assertion_path: /genetic/4
+      evidence_path: /genetic/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:19349984
+      reference_title: A common variant on chromosome 11q13 is associated with atopic dermatitis.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Genome-wide association study with independent replication that established the 11q13.5
+        susceptibility locus near C11orf30 (EMSY). The signal is intergenic, so it places risk near EMSY
+        without showing that EMSY is the effector gene.
+    first_seen_at: '2026-12-21T20:04:18.368742+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:04:18.368742+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:04:18.368742+00:00'
+    occurrences:
+    - assertion_path: /genetic/4
+      evidence_path: /genetic/4/evidence/0
+      reference: PMID:19349984
 assessments:
   b8737e109c313ebb0063b09d8ab9270c68acaf1f8599c66dacc397d1ddc6f8f7:
     input_sha256: 7110c3e54ead1d29cfbe73a53d595731b6b6c5b7257fa0b094933ed6a05dea6d
@@ -13186,3 +13236,69 @@ assessments:
       request_sha256: 215955fcff76e75716111be18d9829c49e4963fe26d6dc0e1dc6bda164a536c3
       request_sha256s:
       - 215955fcff76e75716111be18d9829c49e4963fe26d6dc0e1dc6bda164a536c3
+  32822bb67a8e6e9dace722cdf442c7ac01cd3f6e4841ef36f5a6df5b62f7be74:
+    input_sha256: 31d5c3b411e70871f6ac9f762e62f49a3ddc4555d5be45cf16070baeb924edd7
+    configuration_sha256: fe85bc4b67ea2397e296d943ea7ecc13b63fba973d22e551d10b18a39dc0d578
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:04:18.368742+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.05
+            PARTIAL: 0.35
+          confidence: 0.4
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.17
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.24
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/gene_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.18
+            PARTIAL: 0.39
+          confidence: 0.14
+        /assertion/gene_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.15
+            PARTIAL: 0.42
+          confidence: 0.14
+        /assertion/association:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.03
+            PARTIAL: 0.19
+          confidence: 0.67
+        /assertion/notes:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.16
+            PARTIAL: 0.55
+          confidence: 0.33
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7287
+        output_tokens: 319
+      elapsed_seconds: 0.2998
+      request_sha256: 8ef1d639df741d7bf7a3e65c154dca30c079a5a626002c85178d61907029382f
+      request_sha256s:
+      - 8ef1d639df741d7bf7a3e65c154dca30c079a5a626002c85178d61907029382f

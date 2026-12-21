@@ -4561,6 +4561,1764 @@ inputs:
     - assertion_path: /clinical_burden
       evidence_path: /clinical_burden/evidence/3
       reference: PMID:42178058
+  abd3a26ea10b08a054839916d36d246b7265b691b47e31df853d2932d894c2d9:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: Effector Cell Engagement of Target Antigen
+            biological_scale: CELLULAR
+            conforms_to: cytokine_storm_hyperinflammation#Uncontrolled Immune Activation Trigger
+            description: 'The initiating event is engagement of target antigen by an infused or redirected
+              immune effector cell. Signalling through the chimeric antigen receptor, or through a bispecific
+              antibody bridging the effector cell to its target, drives effector cell proliferation, cytokine
+              secretion and target cell lysis. The magnitude of this engagement scales with antigen burden
+              and with infused cell dose. Host properties matter too: pre-existing neurological comorbidity
+              was an independent risk factor for the neurological arm in multivariable analysis, so this
+              node is not the only determinant of severity. The engagement need not be antigen-receptor
+              mediated. Where the exposure is an antibody that opsonises its target, the effector is a
+              natural killer cell whose low-affinity Fc-gamma receptor CD16 is ligated by the coated target
+              cell, and that ligation rather than any receptor on the target is what releases the cytokines.
+              Both routes are bound here, because the node is the single entry point of the chain and
+              the consensus definition it follows covers T cells and other immune effector cells alike.'
+            cell_types:
+            - preferred_term: T cell
+              term:
+                id: CL:0000084
+                label: T cell
+            - preferred_term: natural killer cell
+              term:
+                id: CL:0000623
+                label: natural killer cell
+            biological_processes:
+            - preferred_term: T cell activation
+              modifier: INCREASED
+              term:
+                id: GO:0042110
+                label: T cell activation
+            - preferred_term: CD16 ligation on natural killer cells
+              modifier: INCREASED
+              term:
+                id: GO:0038094
+                label: Fc-gamma receptor signaling pathway
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Effector Cytokine Release
+        causal_link_type: DIRECT
+        description: Receptor signalling on antigen engagement is what induces the effector cytokine output;
+          without target engagement the infused cells do not produce the syndrome.
+      selected_evidence:
+        snippet: When CD19-specific CAR-T cells encounter CD19+ target cells in vivo, signaling through
+          the CAR induces CAR-T cell proliferation, cytokine secretion, and target cell lysis
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:29025771
+      reference_title: Endothelial Activation and Blood-Brain Barrier Disruption in Neurotoxicity after
+        Adoptive Immunotherapy with CD19 CAR-T Cells.
+      quote_role: BACKGROUND
+      evidence_source: HUMAN_CLINICAL
+      explanation: States the causal step from antigen engagement to cytokine secretion. Quoted from the
+        publication's introduction, where it restates established clinical pharmacology rather than this
+        study's own result.
+    first_seen_at: '2026-12-21T20:23:43.382191+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:43.382191+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:43.382191+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:29025771
+  aa8f5c14d6a861d509503efc3764446ef5d9d263fd64cfd06cb6cd7c5b0fc045:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Effector Cell Engagement of Target Antigen
+        biological_scale: CELLULAR
+        conforms_to: cytokine_storm_hyperinflammation#Uncontrolled Immune Activation Trigger
+        description: 'The initiating event is engagement of target antigen by an infused or redirected
+          immune effector cell. Signalling through the chimeric antigen receptor, or through a bispecific
+          antibody bridging the effector cell to its target, drives effector cell proliferation, cytokine
+          secretion and target cell lysis. The magnitude of this engagement scales with antigen burden
+          and with infused cell dose. Host properties matter too: pre-existing neurological comorbidity
+          was an independent risk factor for the neurological arm in multivariable analysis, so this node
+          is not the only determinant of severity. The engagement need not be antigen-receptor mediated.
+          Where the exposure is an antibody that opsonises its target, the effector is a natural killer
+          cell whose low-affinity Fc-gamma receptor CD16 is ligated by the coated target cell, and that
+          ligation rather than any receptor on the target is what releases the cytokines. Both routes
+          are bound here, because the node is the single entry point of the chain and the consensus definition
+          it follows covers T cells and other immune effector cells alike.'
+        cell_types:
+        - preferred_term: T cell
+          term:
+            id: CL:0000084
+            label: T cell
+        - preferred_term: natural killer cell
+          term:
+            id: CL:0000623
+            label: natural killer cell
+        biological_processes:
+        - preferred_term: T cell activation
+          modifier: INCREASED
+          term:
+            id: GO:0042110
+            label: T cell activation
+        - preferred_term: CD16 ligation on natural killer cells
+          modifier: INCREASED
+          term:
+            id: GO:0038094
+            label: Fc-gamma receptor signaling pathway
+      selected_evidence:
+        snippet: indicates that cytokine release results from ligation of CD16 on the NK cells, rather
+          than Fc-receptor (FcR)-dependent cross-linking of CD52 on the targeted cell
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:8981930
+      reference_title: 'Mechanism of first-dose cytokine-release syndrome by CAMPATH 1-H: involvement
+        of CD16 (FcgammaRIII) and CD11a/CD18 (LFA-1) on NK cells.'
+      evidence_source: IN_VITRO
+      quote_role: PRIMARY_RESULT
+      explanation: Source for the natural killer cell and the Fc-gamma receptor process bound on this
+        node. It also locates the engagement on the effector cell rather than the target, which is what
+        makes this the same node as the antigen-receptor route rather than a parallel one.
+    first_seen_at: '2026-12-21T20:23:43.380942+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:43.380942+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:43.380942+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/1
+      reference: PMID:8981930
+  1d86500934fd4c8f024d16dae951047e2edfee8720a4b313bc41c49621114ce2:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Effector Cell Engagement of Target Antigen
+        biological_scale: CELLULAR
+        conforms_to: cytokine_storm_hyperinflammation#Uncontrolled Immune Activation Trigger
+        description: 'The initiating event is engagement of target antigen by an infused or redirected
+          immune effector cell. Signalling through the chimeric antigen receptor, or through a bispecific
+          antibody bridging the effector cell to its target, drives effector cell proliferation, cytokine
+          secretion and target cell lysis. The magnitude of this engagement scales with antigen burden
+          and with infused cell dose. Host properties matter too: pre-existing neurological comorbidity
+          was an independent risk factor for the neurological arm in multivariable analysis, so this node
+          is not the only determinant of severity. The engagement need not be antigen-receptor mediated.
+          Where the exposure is an antibody that opsonises its target, the effector is a natural killer
+          cell whose low-affinity Fc-gamma receptor CD16 is ligated by the coated target cell, and that
+          ligation rather than any receptor on the target is what releases the cytokines. Both routes
+          are bound here, because the node is the single entry point of the chain and the consensus definition
+          it follows covers T cells and other immune effector cells alike.'
+        cell_types:
+        - preferred_term: T cell
+          term:
+            id: CL:0000084
+            label: T cell
+        - preferred_term: natural killer cell
+          term:
+            id: CL:0000623
+            label: natural killer cell
+        biological_processes:
+        - preferred_term: T cell activation
+          modifier: INCREASED
+          term:
+            id: GO:0042110
+            label: T cell activation
+        - preferred_term: CD16 ligation on natural killer cells
+          modifier: INCREASED
+          term:
+            id: GO:0038094
+            label: Fc-gamma receptor signaling pathway
+      selected_evidence:
+        snippet: Multivariable analysis showed that preexisting neurologic comorbidities (p=0.0023)
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:29025771
+      reference_title: Endothelial Activation and Blood-Brain Barrier Disruption in Neurotoxicity after
+        Adoptive Immunotherapy with CD19 CAR-T Cells.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Source for this node's statement that host properties contribute alongside antigen
+        burden and cell dose. The multivariable model is of neurotoxicity risk, not of CRS magnitude.
+    first_seen_at: '2026-12-21T20:23:43.379766+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:43.379766+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:43.379766+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0
+      evidence_path: /pathophysiology/0/evidence/0
+      reference: PMID:29025771
+  8108e7447c31d921240ec8b991459ce2b89531abfe485ef8c48490297bd70152:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Effector Cytokine Release
+        biological_scale: CELLULAR
+        description: 'Activated effector cells secrete tumour necrosis factor. This is an upstream signal
+          of the syndrome rather than one of its dominant mediators: it acts on the host myeloid compartment,
+          which then supplies the interleukin-1 and interleukin-6 that produce the systemic illness. Selective
+          disruption of effector-derived TNF in a mouse model reduces macrophage accumulation and host
+          cytokine induction and changes CRS severity, which places TNF upstream of the myeloid amplifier.
+          Interferon gamma and GM-CSF are also described as effector cytokines in CRS, and interferon
+          gamma is measured at high concentration in serum and cerebrospinal fluid, but none of the sources
+          cited here attributes its production to the effector cells specifically, so no such process
+          is bound on this node. The effector is not always a T cell. Under an opsonising antibody the
+          tumour necrosis factor comes from the natural killer cell, shown with purified natural killer
+          cells releasing it on contact with opsonised targets and with antibody blockade of their Fc-gamma
+          receptor abolishing the release. The process bound here therefore holds for both effectors,
+          while the interferon gamma gap above is unaffected: that source attributes tumour necrosis factor
+          to a cell and interferon gamma to none.'
+        cell_types:
+        - preferred_term: T cell
+          term:
+            id: CL:0000084
+            label: T cell
+        - preferred_term: natural killer cell
+          term:
+            id: CL:0000623
+            label: natural killer cell
+        biological_processes:
+        - preferred_term: tumor necrosis factor production
+          modifier: INCREASED
+          term:
+            id: GO:0032640
+            label: tumor necrosis factor production
+      selected_evidence:
+        snippet: CAR T cell-derived TNF promotes the accumulation of pro-inflammatory monocyte-derived
+          macrophages at the tumor site
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:42627932
+      reference_title: CAR T cell-derived TNF is an early determinant of cytokine release syndrome severity.
+      evidence_source: MODEL_ORGANISM
+      explanation: Attributes TNF production to the effector cells themselves, which is the claim this
+        node and its bound process make.
+    first_seen_at: '2026-12-21T20:23:43.885476+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:43.885476+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:43.885476+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/0
+      reference: PMID:42627932
+  77d4672e32349eb9dd3dc805ccd4344bafbd43bbe9a98bc8eb30c50635e85c8f:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Effector Cytokine Release
+        biological_scale: CELLULAR
+        description: 'Activated effector cells secrete tumour necrosis factor. This is an upstream signal
+          of the syndrome rather than one of its dominant mediators: it acts on the host myeloid compartment,
+          which then supplies the interleukin-1 and interleukin-6 that produce the systemic illness. Selective
+          disruption of effector-derived TNF in a mouse model reduces macrophage accumulation and host
+          cytokine induction and changes CRS severity, which places TNF upstream of the myeloid amplifier.
+          Interferon gamma and GM-CSF are also described as effector cytokines in CRS, and interferon
+          gamma is measured at high concentration in serum and cerebrospinal fluid, but none of the sources
+          cited here attributes its production to the effector cells specifically, so no such process
+          is bound on this node. The effector is not always a T cell. Under an opsonising antibody the
+          tumour necrosis factor comes from the natural killer cell, shown with purified natural killer
+          cells releasing it on contact with opsonised targets and with antibody blockade of their Fc-gamma
+          receptor abolishing the release. The process bound here therefore holds for both effectors,
+          while the interferon gamma gap above is unaffected: that source attributes tumour necrosis factor
+          to a cell and interferon gamma to none.'
+        cell_types:
+        - preferred_term: T cell
+          term:
+            id: CL:0000084
+            label: T cell
+        - preferred_term: natural killer cell
+          term:
+            id: CL:0000623
+            label: natural killer cell
+        biological_processes:
+        - preferred_term: tumor necrosis factor production
+          modifier: INCREASED
+          term:
+            id: GO:0032640
+            label: tumor necrosis factor production
+      selected_evidence:
+        snippet: Cross-linking antibody opsonized CD4 T lymphocytes failed to stimulate TNFalpha release,
+          which together with the observation that TNFalpha release by purified natural killer (NK) cells
+          stimulated by fixed autologous CAMPATH 1-H-opsonized targets was inhibited with anti-CD16
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:8981930
+      reference_title: 'Mechanism of first-dose cytokine-release syndrome by CAMPATH 1-H: involvement
+        of CD16 (FcgammaRIII) and CD11a/CD18 (LFA-1) on NK cells.'
+      evidence_source: IN_VITRO
+      quote_role: PRIMARY_RESULT
+      explanation: Source for the natural killer cell bound on this node. It attributes the tumour necrosis
+        factor to that cell by two results together, the negative one on opsonised T cells and the positive
+        one on purified natural killer cells under Fc-gamma receptor blockade.
+    first_seen_at: '2026-12-21T20:23:44.907350+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:44.907350+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:44.907350+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/2
+      reference: PMID:8981930
+  2a2c1bedaf0738460d91c083c8716e32d93c1dc4e42361810b8ec4e9fa859e25:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Effector Cytokine Release
+        biological_scale: CELLULAR
+        description: 'Activated effector cells secrete tumour necrosis factor. This is an upstream signal
+          of the syndrome rather than one of its dominant mediators: it acts on the host myeloid compartment,
+          which then supplies the interleukin-1 and interleukin-6 that produce the systemic illness. Selective
+          disruption of effector-derived TNF in a mouse model reduces macrophage accumulation and host
+          cytokine induction and changes CRS severity, which places TNF upstream of the myeloid amplifier.
+          Interferon gamma and GM-CSF are also described as effector cytokines in CRS, and interferon
+          gamma is measured at high concentration in serum and cerebrospinal fluid, but none of the sources
+          cited here attributes its production to the effector cells specifically, so no such process
+          is bound on this node. The effector is not always a T cell. Under an opsonising antibody the
+          tumour necrosis factor comes from the natural killer cell, shown with purified natural killer
+          cells releasing it on contact with opsonised targets and with antibody blockade of their Fc-gamma
+          receptor abolishing the release. The process bound here therefore holds for both effectors,
+          while the interferon gamma gap above is unaffected: that source attributes tumour necrosis factor
+          to a cell and interferon gamma to none.'
+        cell_types:
+        - preferred_term: T cell
+          term:
+            id: CL:0000084
+            label: T cell
+        - preferred_term: natural killer cell
+          term:
+            id: CL:0000623
+            label: natural killer cell
+        biological_processes:
+        - preferred_term: tumor necrosis factor production
+          modifier: INCREASED
+          term:
+            id: GO:0032640
+            label: tumor necrosis factor production
+      selected_evidence:
+        snippet: TNF-α drives early macrophage activation and endothelial injury, whereas IL-6 amplifies
+          systemic inflammation.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:42500657
+      reference_title: Dual Inhibition of TNF-α and IL-6R mitigates cytokine release syndrome via protection
+        of endothelial integrity and reduction of organ damage in mouse models.
+      evidence_source: MODEL_ORGANISM
+      quote_role: BACKGROUND
+      explanation: An independent group's statement of the same division of labour between the effector
+        cytokine of this node and the myeloid amplifier downstream.
+    first_seen_at: '2026-12-21T20:23:44.906142+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:44.906142+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:44.906142+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1
+      evidence_path: /pathophysiology/1/evidence/1
+      reference: PMID:42500657
+  d9e0218a6280c2cba29b34ef28d19cd78d152582fc9ba770889864615a1cdeb2:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: Effector Cytokine Release
+            biological_scale: CELLULAR
+            description: 'Activated effector cells secrete tumour necrosis factor. This is an upstream
+              signal of the syndrome rather than one of its dominant mediators: it acts on the host myeloid
+              compartment, which then supplies the interleukin-1 and interleukin-6 that produce the systemic
+              illness. Selective disruption of effector-derived TNF in a mouse model reduces macrophage
+              accumulation and host cytokine induction and changes CRS severity, which places TNF upstream
+              of the myeloid amplifier. Interferon gamma and GM-CSF are also described as effector cytokines
+              in CRS, and interferon gamma is measured at high concentration in serum and cerebrospinal
+              fluid, but none of the sources cited here attributes its production to the effector cells
+              specifically, so no such process is bound on this node. The effector is not always a T cell.
+              Under an opsonising antibody the tumour necrosis factor comes from the natural killer cell,
+              shown with purified natural killer cells releasing it on contact with opsonised targets
+              and with antibody blockade of their Fc-gamma receptor abolishing the release. The process
+              bound here therefore holds for both effectors, while the interferon gamma gap above is unaffected:
+              that source attributes tumour necrosis factor to a cell and interferon gamma to none.'
+            cell_types:
+            - preferred_term: T cell
+              term:
+                id: CL:0000084
+                label: T cell
+            - preferred_term: natural killer cell
+              term:
+                id: CL:0000623
+                label: natural killer cell
+            biological_processes:
+            - preferred_term: tumor necrosis factor production
+              modifier: INCREASED
+              term:
+                id: GO:0032640
+                label: tumor necrosis factor production
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Myeloid Recruitment and Cytokine Amplification
+        causal_link_type: DIRECT
+        hypothesis_groups:
+        - tnf_upstream_of_myeloid_amplification
+        description: Effector-derived TNF drives accumulation of pro-inflammatory monocyte-derived macrophages
+          at the tumour site and induces host IL-6 and IL-1 beta, making this edge the link between the
+          engineered cell and the host amplifier.
+      selected_evidence:
+        snippet: CAR T cell-derived TNF promotes the accumulation of pro-inflammatory monocyte-derived
+          macrophages at the tumor site and the induction of host-derived cytokines including IL-6 and
+          IL-1β
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:42627932
+      reference_title: CAR T cell-derived TNF is an early determinant of cytokine release syndrome severity.
+      evidence_source: MODEL_ORGANISM
+      explanation: 'Directly supports the edge: effector-cell TNF causes the myeloid accumulation and
+        host cytokine induction of the downstream node.'
+    first_seen_at: '2026-12-21T20:23:44.908700+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:44.908700+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:44.908700+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      reference: PMID:42627932
+  e7ffb23d43e7cfe7a1092c619ea2b4e0f355b1ca204a330fd2248db666cde156:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Corticosteroid therapy
+        description: Corticosteroids are one of the two CRS-specific interventions the consensus panel
+          names, alongside anti-cytokine therapy. In the largest characterised neurotoxicity cohort, dexamethasone
+          was given with tocilizumab to most patients treated for neurological toxicity, which is the
+          basis for binding dexamethasone here. Early, prolonged or high-dose use was once withheld out
+          of concern that broad immunosuppression would abrogate the antitumour response; retrospective
+          data do not support that concern for treatment started after CRS is established, while the pre-emptive
+          and prophylactic question remains open. The one interventional study cited here was done in
+          the muromonab-CD3 route, and found the effect on cytokine release to depend on both dose and
+          timing relative to the triggering injection.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: dexamethasone
+            term:
+              id: NCIT:C422
+              label: Dexamethasone
+      selected_evidence:
+        snippet: these organ dysfunctions are usually managed symptomatically as per standard guidelines
+          and do not influence the decision to use CRS-specific interventions such as anti-cytokine therapy
+          and corticosteroids
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:30592986
+      reference_title: ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated
+        with Immune Effector Cells.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Names corticosteroids as one of the CRS-specific interventions, which is what establishes
+        this as a treatment of the syndrome rather than supportive care.
+    first_seen_at: '2026-12-21T20:23:45.335137+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:45.335137+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:45.335137+00:00'
+    occurrences:
+    - assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/0
+      reference: PMID:30592986
+  9f353e8de1daa83176f3138d91e1f1939d739c6408b15a22be3db53d0eecc3bd:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Corticosteroid therapy
+        description: Corticosteroids are one of the two CRS-specific interventions the consensus panel
+          names, alongside anti-cytokine therapy. In the largest characterised neurotoxicity cohort, dexamethasone
+          was given with tocilizumab to most patients treated for neurological toxicity, which is the
+          basis for binding dexamethasone here. Early, prolonged or high-dose use was once withheld out
+          of concern that broad immunosuppression would abrogate the antitumour response; retrospective
+          data do not support that concern for treatment started after CRS is established, while the pre-emptive
+          and prophylactic question remains open. The one interventional study cited here was done in
+          the muromonab-CD3 route, and found the effect on cytokine release to depend on both dose and
+          timing relative to the triggering injection.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: dexamethasone
+            term:
+              id: NCIT:C422
+              label: Dexamethasone
+      selected_evidence:
+        snippet: Results confirm that when corticosteroids are given in sufficient amount and, importantly,
+          1 hr before the first OKT3 injection, they significantly decrease the release of both tumor
+          necrosis factor and interferon gamma.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/3
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1899732
+      reference_title: Corticosteroid inhibition of the OKT3-induced cytokine-related syndrome--dosage
+        and kinetics prerequisites.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: A randomised human study of the intervention itself, and the only interventional source
+        on this record. It establishes that the effect on cytokine release depends on dose and on timing
+        relative to the triggering exposure. Measured in the muromonab-CD3 route rather than in an engineered-cell-product
+        recipient, so read the timing result as established for that setting.
+    first_seen_at: '2026-12-21T20:23:46.439253+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:46.439253+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:46.439253+00:00'
+    occurrences:
+    - assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/3
+      reference: PMID:1899732
+  2dc2023edf790e2505b0b5db59a34ac79c6922a8913917f6abe3095e08c6834d:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Corticosteroid therapy
+        description: Corticosteroids are one of the two CRS-specific interventions the consensus panel
+          names, alongside anti-cytokine therapy. In the largest characterised neurotoxicity cohort, dexamethasone
+          was given with tocilizumab to most patients treated for neurological toxicity, which is the
+          basis for binding dexamethasone here. Early, prolonged or high-dose use was once withheld out
+          of concern that broad immunosuppression would abrogate the antitumour response; retrospective
+          data do not support that concern for treatment started after CRS is established, while the pre-emptive
+          and prophylactic question remains open. The one interventional study cited here was done in
+          the muromonab-CD3 route, and found the effect on cytokine release to depend on both dose and
+          timing relative to the triggering injection.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: dexamethasone
+            term:
+              id: NCIT:C422
+              label: Dexamethasone
+      selected_evidence:
+        snippet: Though prospective clinical trials evaluating the timing of intervention are lacking,
+          retrospective analyses suggest that this is not the case, at least when such therapies are implemented
+          after CRS is well under way
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:30592986
+      reference_title: ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated
+        with Immune Effector Cells.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: The panel's own answer to the antitumour-abrogation concern, quoted because the preceding
+        sentence states the concern alone and would otherwise read as the current position.
+    first_seen_at: '2026-12-21T20:23:46.438184+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:46.438184+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:46.438184+00:00'
+    occurrences:
+    - assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/2
+      reference: PMID:30592986
+  f421e28459a4bf3960aa2c8a6c737151d1e789ca820bfc14bdca091b97f04190:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Treatment
+      assertion:
+        name: Corticosteroid therapy
+        description: Corticosteroids are one of the two CRS-specific interventions the consensus panel
+          names, alongside anti-cytokine therapy. In the largest characterised neurotoxicity cohort, dexamethasone
+          was given with tocilizumab to most patients treated for neurological toxicity, which is the
+          basis for binding dexamethasone here. Early, prolonged or high-dose use was once withheld out
+          of concern that broad immunosuppression would abrogate the antitumour response; retrospective
+          data do not support that concern for treatment started after CRS is established, while the pre-emptive
+          and prophylactic question remains open. The one interventional study cited here was done in
+          the muromonab-CD3 route, and found the effect on cytokine release to depend on both dose and
+          timing relative to the triggering injection.
+        therapeutic_modality: SMALL_MOLECULE
+        treatment_term:
+          preferred_term: Pharmacotherapy
+          term:
+            id: NCIT:C15986
+            label: Pharmacotherapy
+          therapeutic_agent:
+          - preferred_term: dexamethasone
+            term:
+              id: NCIT:C422
+              label: Dexamethasone
+      selected_evidence:
+        snippet: Twenty of 53 patients diagnosed with neurotoxicity (38%) received tocilizumab (4–8 mg/kg
+          IV) and dexamethasone
+        supports: SUPPORT
+    origin:
+      assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:29025771
+      reference_title: Endothelial Activation and Blood-Brain Barrier Disruption in Neurotoxicity after
+        Adoptive Immunotherapy with CD19 CAR-T Cells.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Documents dexamethasone in actual use for this indication, and is the source for the
+        specific agent bound above.
+    first_seen_at: '2026-12-21T20:23:46.437015+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:46.437015+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:46.437015+00:00'
+    occurrences:
+    - assertion_path: /treatments/3
+      evidence_path: /treatments/3/evidence/1
+      reference: PMID:29025771
+  7981a28f94cb9f81fe333a9b43eb0498f390680ecb1ec2814fdedf6fef1c76e6:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Environmental
+      assertion:
+        name: Muromonab-CD3 for allograft rejection
+        description: 'The third documented exposure route, and the oldest. Muromonab-CD3, also reported
+          as OKT3, is a monoclonal antibody against the CD3 component of the T-cell receptor complex,
+          given to prevent or reverse renal allograft rejection. It differs from the two routes above
+          in how it reaches the first node: the antibody binds and activates the recipient''s own T cells
+          directly, rather than bridging an effector cell to a target cell or being an infused effector
+          product. It is also the earliest of the three by two decades, and the dose-and-timing basis
+          for the corticosteroid pre-treatment that the consensus panel later named as a CRS-specific
+          intervention was worked out here.'
+        exposure_term:
+          preferred_term: exposure to muromonab-CD3
+          term:
+            id: ECTO:9001747
+            label: exposure to immunosuppressive agent
+        notes: 'ECTO has no class for exposure to muromonab-CD3, to an anti-CD3 antibody, or to a monoclonal
+          antibody at all. Searched on 2026-11-29 through the OLS ECTO index, as free-text queries against
+          the OLS search endpoint with ontology=ecto: muromonab, anti-CD3, antilymphocyte and immunoglobulin
+          each return no ECTO term at all, and monoclonal antibody returns only CHEBI and RO terms with
+          no exposure class among them. ECTO:9001747 is bound for the same reason it is bound on the anti-thymocyte
+          globulin entry above, that being the indication the agent is given for here. ECTO:9001933 exposure
+          to T-cell proliferation inhibitor was found by the same search and rejected: the therapeutic
+          purpose is immunosuppression, but the claim this exposure makes is T-cell activation, so that
+          class would contradict the mechanism link recorded above.'
+      selected_evidence:
+        snippet: the acute OKT3-induced clinical syndrome is related to massive release in the circulation
+          of some cytokines, among which are tumor necrosis factor and interferon gamma
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /environmental/2
+      evidence_path: /environmental/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:1899732
+      reference_title: Corticosteroid inhibition of the OKT3-induced cytokine-related syndrome--dosage
+        and kinetics prerequisites.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: The study's own extended series of 27 consecutive renal allograft recipients, attributing
+        the syndrome that follows this exposure to circulating cytokine release. This is the entry-level
+        claim that the exposure causes this disease.
+    first_seen_at: '2026-12-21T20:23:46.835727+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:46.835727+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:46.835727+00:00'
+    occurrences:
+    - assertion_path: /environmental/2
+      evidence_path: /environmental/2/evidence/0
+      reference: PMID:1899732
+  c8ac83fde3f1c2497a0b5b13721f3182b9b7835e796f7c6affe883ca21f47e03:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Environmental
+      assertion:
+        name: Muromonab-CD3 for allograft rejection
+        description: 'The third documented exposure route, and the oldest. Muromonab-CD3, also reported
+          as OKT3, is a monoclonal antibody against the CD3 component of the T-cell receptor complex,
+          given to prevent or reverse renal allograft rejection. It differs from the two routes above
+          in how it reaches the first node: the antibody binds and activates the recipient''s own T cells
+          directly, rather than bridging an effector cell to a target cell or being an infused effector
+          product. It is also the earliest of the three by two decades, and the dose-and-timing basis
+          for the corticosteroid pre-treatment that the consensus panel later named as a CRS-specific
+          intervention was worked out here.'
+        exposure_term:
+          preferred_term: exposure to muromonab-CD3
+          term:
+            id: ECTO:9001747
+            label: exposure to immunosuppressive agent
+        notes: 'ECTO has no class for exposure to muromonab-CD3, to an anti-CD3 antibody, or to a monoclonal
+          antibody at all. Searched on 2026-11-29 through the OLS ECTO index, as free-text queries against
+          the OLS search endpoint with ontology=ecto: muromonab, anti-CD3, antilymphocyte and immunoglobulin
+          each return no ECTO term at all, and monoclonal antibody returns only CHEBI and RO terms with
+          no exposure class among them. ECTO:9001747 is bound for the same reason it is bound on the anti-thymocyte
+          globulin entry above, that being the indication the agent is given for here. ECTO:9001933 exposure
+          to T-cell proliferation inhibitor was found by the same search and rejected: the therapeutic
+          purpose is immunosuppression, but the claim this exposure makes is T-cell activation, so that
+          class would contradict the mechanism link recorded above.'
+      selected_evidence:
+        snippet: 'These mAbs include: alemtuzumab, muromonab-CD3, rituximab, tosituzumab, CP-870,893,
+          LO-CD2a/BTI-322 and TGN1412. By contrast, over 30 mAbs used clinically are not associated with
+          CRS.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/2
+      evidence_path: /environmental/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:20477639
+      reference_title: Monoclonal antibody-induced cytokine-release syndrome.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: Places this agent in the small set of monoclonal antibodies that cause the syndrome,
+        and records that most therapeutic antibodies do not, which is why the exposure is recorded per
+        agent rather than per drug class. The spelling tosituzumab is the source's own.
+    first_seen_at: '2026-12-21T20:23:48.014802+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:48.014802+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:48.014802+00:00'
+    occurrences:
+    - assertion_path: /environmental/2
+      evidence_path: /environmental/2/evidence/1
+      reference: PMID:20477639
+  2d3dba9f42a0535c4b1626a2ff08a7f890e5381a6d068de84e397977237d87d6:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context:
+        - path: /environmental/2
+          value:
+            name: Muromonab-CD3 for allograft rejection
+            description: 'The third documented exposure route, and the oldest. Muromonab-CD3, also reported
+              as OKT3, is a monoclonal antibody against the CD3 component of the T-cell receptor complex,
+              given to prevent or reverse renal allograft rejection. It differs from the two routes above
+              in how it reaches the first node: the antibody binds and activates the recipient''s own
+              T cells directly, rather than bridging an effector cell to a target cell or being an infused
+              effector product. It is also the earliest of the three by two decades, and the dose-and-timing
+              basis for the corticosteroid pre-treatment that the consensus panel later named as a CRS-specific
+              intervention was worked out here.'
+            exposure_term:
+              preferred_term: exposure to muromonab-CD3
+              term:
+                id: ECTO:9001747
+                label: exposure to immunosuppressive agent
+            notes: 'ECTO has no class for exposure to muromonab-CD3, to an anti-CD3 antibody, or to a
+              monoclonal antibody at all. Searched on 2026-11-29 through the OLS ECTO index, as free-text
+              queries against the OLS search endpoint with ontology=ecto: muromonab, anti-CD3, antilymphocyte
+              and immunoglobulin each return no ECTO term at all, and monoclonal antibody returns only
+              CHEBI and RO terms with no exposure class among them. ECTO:9001747 is bound for the same
+              reason it is bound on the anti-thymocyte globulin entry above, that being the indication
+              the agent is given for here. ECTO:9001933 exposure to T-cell proliferation inhibitor was
+              found by the same search and rejected: the therapeutic purpose is immunosuppression, but
+              the claim this exposure makes is T-cell activation, so that class would contradict the mechanism
+              link recorded above.'
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: Effector Cell Engagement of Target Antigen
+        environmental_effect: TRIGGERS
+        causal_link_type: DIRECT
+        description: The antibody crosslinks CD3 on the recipient's own T cells, so the activation this
+          node carries is produced by the drug binding the receptor rather than by an effector cell meeting
+          its target antigen. The node's cell type and its increased T-cell activation hold for this route
+          unchanged, and only the agent of engagement differs.
+      selected_evidence:
+        snippet: The potential for use of nonactivating anti-CD3 antibodies may obviate the symptom complex
+          entirely.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /environmental/2/influences_mechanisms/0
+      evidence_path: /environmental/2/influences_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/2
+    evidence_metadata:
+      reference: PMID:8465415
+      reference_title: 'General aspects of cytokine-release syndrome: timing and incidence of symptoms.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: Supports the activation step by contrast rather than by assertion. The prospect that
+        a non-activating antibody to the same target would abolish the syndrome holds only if the activating
+        property of this one is what triggers it, so the inference carries the claim and the quote is
+        marked indirect.
+    first_seen_at: '2026-12-21T20:23:48.016776+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:48.016776+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:48.016776+00:00'
+    occurrences:
+    - assertion_path: /environmental/2/influences_mechanisms/0
+      evidence_path: /environmental/2/influences_mechanisms/0/evidence/0
+      reference: PMID:8465415
+  2d170aedcb8233d53236b385c841c4c37e42ab06016edbb0d3c3babcfc152534:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Environmental
+      assertion:
+        name: Muromonab-CD3 for allograft rejection
+        description: 'The third documented exposure route, and the oldest. Muromonab-CD3, also reported
+          as OKT3, is a monoclonal antibody against the CD3 component of the T-cell receptor complex,
+          given to prevent or reverse renal allograft rejection. It differs from the two routes above
+          in how it reaches the first node: the antibody binds and activates the recipient''s own T cells
+          directly, rather than bridging an effector cell to a target cell or being an infused effector
+          product. It is also the earliest of the three by two decades, and the dose-and-timing basis
+          for the corticosteroid pre-treatment that the consensus panel later named as a CRS-specific
+          intervention was worked out here.'
+        exposure_term:
+          preferred_term: exposure to muromonab-CD3
+          term:
+            id: ECTO:9001747
+            label: exposure to immunosuppressive agent
+        notes: 'ECTO has no class for exposure to muromonab-CD3, to an anti-CD3 antibody, or to a monoclonal
+          antibody at all. Searched on 2026-11-29 through the OLS ECTO index, as free-text queries against
+          the OLS search endpoint with ontology=ecto: muromonab, anti-CD3, antilymphocyte and immunoglobulin
+          each return no ECTO term at all, and monoclonal antibody returns only CHEBI and RO terms with
+          no exposure class among them. ECTO:9001747 is bound for the same reason it is bound on the anti-thymocyte
+          globulin entry above, that being the indication the agent is given for here. ECTO:9001933 exposure
+          to T-cell proliferation inhibitor was found by the same search and rejected: the therapeutic
+          purpose is immunosuppression, but the claim this exposure makes is T-cell activation, so that
+          class would contradict the mechanism link recorded above.'
+      selected_evidence:
+        snippet: It was first thought to have few side effects associated with its use, but many findings
+          have become recognized as manifestations of cytokine release.
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/2
+      evidence_path: /environmental/2/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:8465415
+      reference_title: 'General aspects of cytokine-release syndrome: timing and incidence of symptoms.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: Records that the clinical picture under this exposure was recognised as cytokine release
+        only after the agent was in routine use, which is the basis for treating this route as the setting
+        the syndrome was first characterised in.
+    first_seen_at: '2026-12-21T20:23:48.015856+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:48.015856+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:48.015856+00:00'
+    occurrences:
+    - assertion_path: /environmental/2
+      evidence_path: /environmental/2/evidence/2
+      reference: PMID:8465415
+  7e28dc3734e3adfad428d88cdb3c270c7720af1ca11216c78ff12e0151f38bfd:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context:
+        - path: /environmental/2
+          value:
+            name: Muromonab-CD3 for allograft rejection
+            description: 'The third documented exposure route, and the oldest. Muromonab-CD3, also reported
+              as OKT3, is a monoclonal antibody against the CD3 component of the T-cell receptor complex,
+              given to prevent or reverse renal allograft rejection. It differs from the two routes above
+              in how it reaches the first node: the antibody binds and activates the recipient''s own
+              T cells directly, rather than bridging an effector cell to a target cell or being an infused
+              effector product. It is also the earliest of the three by two decades, and the dose-and-timing
+              basis for the corticosteroid pre-treatment that the consensus panel later named as a CRS-specific
+              intervention was worked out here.'
+            exposure_term:
+              preferred_term: exposure to muromonab-CD3
+              term:
+                id: ECTO:9001747
+                label: exposure to immunosuppressive agent
+            notes: 'ECTO has no class for exposure to muromonab-CD3, to an anti-CD3 antibody, or to a
+              monoclonal antibody at all. Searched on 2026-11-29 through the OLS ECTO index, as free-text
+              queries against the OLS search endpoint with ontology=ecto: muromonab, anti-CD3, antilymphocyte
+              and immunoglobulin each return no ECTO term at all, and monoclonal antibody returns only
+              CHEBI and RO terms with no exposure class among them. ECTO:9001747 is bound for the same
+              reason it is bound on the anti-thymocyte globulin entry above, that being the indication
+              the agent is given for here. ECTO:9001933 exposure to T-cell proliferation inhibitor was
+              found by the same search and rejected: the therapeutic purpose is immunosuppression, but
+              the claim this exposure makes is T-cell activation, so that class would contradict the mechanism
+              link recorded above.'
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: Effector Cell Engagement of Target Antigen
+        environmental_effect: TRIGGERS
+        causal_link_type: DIRECT
+        description: The antibody crosslinks CD3 on the recipient's own T cells, so the activation this
+          node carries is produced by the drug binding the receptor rather than by an effector cell meeting
+          its target antigen. The node's cell type and its increased T-cell activation hold for this route
+          unchanged, and only the agent of engagement differs.
+      selected_evidence:
+        snippet: when corticosteroids are given in sufficient amount and, importantly, 1 hr before the
+          first OKT3 injection, they significantly decrease the release of both tumor necrosis factor
+          and interferon gamma
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/2/influences_mechanisms/0
+      evidence_path: /environmental/2/influences_mechanisms/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/2
+    evidence_metadata:
+      reference: PMID:1899732
+      reference_title: Corticosteroid inhibition of the OKT3-induced cytokine-related syndrome--dosage
+        and kinetics prerequisites.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Locates the triggering event at the first injection, since blocking before that injection
+        is what reduces the cytokine output. Supports the exposure acting on this node rather than further
+        down the chain.
+    first_seen_at: '2026-12-21T20:23:48.418059+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:48.418059+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:48.418059+00:00'
+    occurrences:
+    - assertion_path: /environmental/2/influences_mechanisms/0
+      evidence_path: /environmental/2/influences_mechanisms/0/evidence/1
+      reference: PMID:1899732
+  f83f98909b223d044e53a79858d58d7a2fc9e350d0cc927ddc6b0f889eb7dc08:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Environmental
+      assertion:
+        name: Alemtuzumab for lymphocyte depletion
+        description: The fourth documented exposure route, and the only one that reaches the syndrome
+          without engaging an antigen receptor at all. Alemtuzumab, reported in the mechanistic work as
+          CAMPATH 1-H, is a humanised antibody to CD52 on lymphocytes and monocytes, and the first dose
+          is followed by a syndrome involving tumour necrosis factor, interferon gamma and interleukin-6.
+          The cytokines come from natural killer cells whose low-affinity Fc-gamma receptor CD16 is ligated
+          by the opsonised target, not from the targeted lymphocyte, so the route is Fc-mediated rather
+          than receptor-redirected. This is the route that makes the consensus definition's clause about
+          other immune effector cells do work in the entry, and it is why the first node binds a natural
+          killer cell beside the T cell.
+        exposure_term:
+          preferred_term: exposure to alemtuzumab
+          term:
+            id: ECTO:9001747
+            label: exposure to immunosuppressive agent
+        notes: 'Bound to the immunosuppressive-agent class for the same reason the anti-thymocyte globulin
+          and muromonab-CD3 entries above are, and with the same absence recorded: ECTO has no class for
+          alemtuzumab, for an anti-CD52 antibody, or for a monoclonal antibody at all. Queried as free
+          text against the OLS search endpoint with ontology=ecto on 2026-11-29: alemtuzumab, CAMPATH
+          and CD52 each return nothing at all, and monoclonal antibody returns only CHEBI and RO terms
+          with no exposure class among them. The immunosuppressive class rather than the antineoplastic
+          ECTO:9001737 is bound because the cited source describes the agent as immunosuppressive; an
+          entry curated from an oncology cohort would need the other class, and the two settings should
+          not be collapsed into one exposure record.'
+      selected_evidence:
+        snippet: The administration of the immunosuppressive humanized monoclonal antibody CAMPATH 1-H,
+          which recognizes CD52 on lymphocytes and monocytes, is associated with a first-dose cytokine-release
+          syndrome involving TNFalpha, IFNgamma, and IL-6 clinically.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /environmental/3
+      evidence_path: /environmental/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:8981930
+      reference_title: 'Mechanism of first-dose cytokine-release syndrome by CAMPATH 1-H: involvement
+        of CD16 (FcgammaRIII) and CD11a/CD18 (LFA-1) on NK cells.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: BACKGROUND
+      explanation: The entry-level claim that this exposure causes this disease, with the target antigen
+        and the cytokines named. Graded as a human clinical observation because that is what the sentence
+        describes, and marked background because the study itself is the in-vitro mechanistic work this
+        statement motivates.
+    first_seen_at: '2026-12-21T20:23:49.620402+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:49.620402+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:49.620402+00:00'
+    occurrences:
+    - assertion_path: /environmental/3
+      evidence_path: /environmental/3/evidence/0
+      reference: PMID:8981930
+  b538deac415bc1abb4256a2532c734610b4cc08abd5dd37aa850c8d035c1ee44:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context:
+        - path: /environmental/3
+          value:
+            name: Alemtuzumab for lymphocyte depletion
+            description: The fourth documented exposure route, and the only one that reaches the syndrome
+              without engaging an antigen receptor at all. Alemtuzumab, reported in the mechanistic work
+              as CAMPATH 1-H, is a humanised antibody to CD52 on lymphocytes and monocytes, and the first
+              dose is followed by a syndrome involving tumour necrosis factor, interferon gamma and interleukin-6.
+              The cytokines come from natural killer cells whose low-affinity Fc-gamma receptor CD16 is
+              ligated by the opsonised target, not from the targeted lymphocyte, so the route is Fc-mediated
+              rather than receptor-redirected. This is the route that makes the consensus definition's
+              clause about other immune effector cells do work in the entry, and it is why the first node
+              binds a natural killer cell beside the T cell.
+            exposure_term:
+              preferred_term: exposure to alemtuzumab
+              term:
+                id: ECTO:9001747
+                label: exposure to immunosuppressive agent
+            notes: 'Bound to the immunosuppressive-agent class for the same reason the anti-thymocyte
+              globulin and muromonab-CD3 entries above are, and with the same absence recorded: ECTO has
+              no class for alemtuzumab, for an anti-CD52 antibody, or for a monoclonal antibody at all.
+              Queried as free text against the OLS search endpoint with ontology=ecto on 2026-11-29: alemtuzumab,
+              CAMPATH and CD52 each return nothing at all, and monoclonal antibody returns only CHEBI
+              and RO terms with no exposure class among them. The immunosuppressive class rather than
+              the antineoplastic ECTO:9001737 is bound because the cited source describes the agent as
+              immunosuppressive; an entry curated from an oncology cohort would need the other class,
+              and the two settings should not be collapsed into one exposure record.'
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: Effector Cell Engagement of Target Antigen
+        environmental_effect: TRIGGERS
+        causal_link_type: DIRECT
+        description: The antibody coats CD52-bearing lymphocytes, and the engagement the first node carries
+          is the natural killer cell's Fc-gamma receptor meeting that coated cell. The ligation is on
+          the effector rather than on the target, which is what keeps this the same node as the antigen-receptor
+          routes instead of a parallel chain.
+      selected_evidence:
+        snippet: cytokine release is isotype dependent, with the rat IgG2b and human IgG1 isotype inducing
+          the highest levels of cytokine release, which was inhibited with antibody to CD16, the low affinity
+          Fc-receptor for IgG (FcgammaR)
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /environmental/3/influences_mechanisms/0
+      evidence_path: /environmental/3/influences_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/3
+    evidence_metadata:
+      reference: PMID:8981930
+      reference_title: 'Mechanism of first-dose cytokine-release syndrome by CAMPATH 1-H: involvement
+        of CD16 (FcgammaRIII) and CD11a/CD18 (LFA-1) on NK cells.'
+      evidence_source: IN_VITRO
+      quote_role: PRIMARY_RESULT
+      explanation: 'Supports the exposure acting through the Fc-gamma receptor at this node: the release
+        tracks the antibody isotype and is abolished by blocking that receptor, so it is the antibody''s
+        Fc end rather than its target specificity that triggers the chain.'
+    first_seen_at: '2026-12-21T20:23:49.622881+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:49.622881+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:49.622881+00:00'
+    occurrences:
+    - assertion_path: /environmental/3/influences_mechanisms/0
+      evidence_path: /environmental/3/influences_mechanisms/0/evidence/0
+      reference: PMID:8981930
+  da842fc4359971b1450256e8f395b8097dc461c6e28c3b7d4448a05ae1168a44:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Environmental
+      assertion:
+        name: Alemtuzumab for lymphocyte depletion
+        description: The fourth documented exposure route, and the only one that reaches the syndrome
+          without engaging an antigen receptor at all. Alemtuzumab, reported in the mechanistic work as
+          CAMPATH 1-H, is a humanised antibody to CD52 on lymphocytes and monocytes, and the first dose
+          is followed by a syndrome involving tumour necrosis factor, interferon gamma and interleukin-6.
+          The cytokines come from natural killer cells whose low-affinity Fc-gamma receptor CD16 is ligated
+          by the opsonised target, not from the targeted lymphocyte, so the route is Fc-mediated rather
+          than receptor-redirected. This is the route that makes the consensus definition's clause about
+          other immune effector cells do work in the entry, and it is why the first node binds a natural
+          killer cell beside the T cell.
+        exposure_term:
+          preferred_term: exposure to alemtuzumab
+          term:
+            id: ECTO:9001747
+            label: exposure to immunosuppressive agent
+        notes: 'Bound to the immunosuppressive-agent class for the same reason the anti-thymocyte globulin
+          and muromonab-CD3 entries above are, and with the same absence recorded: ECTO has no class for
+          alemtuzumab, for an anti-CD52 antibody, or for a monoclonal antibody at all. Queried as free
+          text against the OLS search endpoint with ontology=ecto on 2026-11-29: alemtuzumab, CAMPATH
+          and CD52 each return nothing at all, and monoclonal antibody returns only CHEBI and RO terms
+          with no exposure class among them. The immunosuppressive class rather than the antineoplastic
+          ECTO:9001737 is bound because the cited source describes the agent as immunosuppressive; an
+          entry curated from an oncology cohort would need the other class, and the two settings should
+          not be collapsed into one exposure record.'
+      selected_evidence:
+        snippet: 'These mAbs include: alemtuzumab, muromonab-CD3, rituximab, tosituzumab, CP-870,893,
+          LO-CD2a/BTI-322 and TGN1412. By contrast, over 30 mAbs used clinically are not associated with
+          CRS.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /environmental/3
+      evidence_path: /environmental/3/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:20477639
+      reference_title: Monoclonal antibody-induced cytokine-release syndrome.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: Independent placement of this agent among the monoclonal antibodies that cause the
+        syndrome, and the record that most therapeutic antibodies do not, which is why the exposure is
+        recorded per agent rather than as a property of opsonising antibodies in general. The spelling
+        tosituzumab is the source's own.
+    first_seen_at: '2026-12-21T20:23:49.621572+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:49.621572+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:49.621572+00:00'
+    occurrences:
+    - assertion_path: /environmental/3
+      evidence_path: /environmental/3/evidence/1
+      reference: PMID:20477639
+  2b0fe385373a07acfd467e99d35861d27667d38326c0cf8fcb90fd6217316ec4:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context:
+        - path: /environmental/3
+          value:
+            name: Alemtuzumab for lymphocyte depletion
+            description: The fourth documented exposure route, and the only one that reaches the syndrome
+              without engaging an antigen receptor at all. Alemtuzumab, reported in the mechanistic work
+              as CAMPATH 1-H, is a humanised antibody to CD52 on lymphocytes and monocytes, and the first
+              dose is followed by a syndrome involving tumour necrosis factor, interferon gamma and interleukin-6.
+              The cytokines come from natural killer cells whose low-affinity Fc-gamma receptor CD16 is
+              ligated by the opsonised target, not from the targeted lymphocyte, so the route is Fc-mediated
+              rather than receptor-redirected. This is the route that makes the consensus definition's
+              clause about other immune effector cells do work in the entry, and it is why the first node
+              binds a natural killer cell beside the T cell.
+            exposure_term:
+              preferred_term: exposure to alemtuzumab
+              term:
+                id: ECTO:9001747
+                label: exposure to immunosuppressive agent
+            notes: 'Bound to the immunosuppressive-agent class for the same reason the anti-thymocyte
+              globulin and muromonab-CD3 entries above are, and with the same absence recorded: ECTO has
+              no class for alemtuzumab, for an anti-CD52 antibody, or for a monoclonal antibody at all.
+              Queried as free text against the OLS search endpoint with ontology=ecto on 2026-11-29: alemtuzumab,
+              CAMPATH and CD52 each return nothing at all, and monoclonal antibody returns only CHEBI
+              and RO terms with no exposure class among them. The immunosuppressive class rather than
+              the antineoplastic ECTO:9001737 is bound because the cited source describes the agent as
+              immunosuppressive; an entry curated from an oncology cohort would need the other class,
+              and the two settings should not be collapsed into one exposure record.'
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: Effector Cell Engagement of Target Antigen
+        environmental_effect: TRIGGERS
+        causal_link_type: DIRECT
+        description: The antibody coats CD52-bearing lymphocytes, and the engagement the first node carries
+          is the natural killer cell's Fc-gamma receptor meeting that coated cell. The ligation is on
+          the effector rather than on the target, which is what keeps this the same node as the antigen-receptor
+          routes instead of a parallel chain.
+      selected_evidence:
+        snippet: Since the hierarchy of isotypes inducing cytokine release in these cultures matches that
+          seen clinically, we conclude that ligation of CD16 on NK cells is also responsible for cytokine
+          release after injection of CAMPATH 1-H in vivo.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /environmental/3/influences_mechanisms/0
+      evidence_path: /environmental/3/influences_mechanisms/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/3
+    evidence_metadata:
+      reference: PMID:8981930
+      reference_title: 'Mechanism of first-dose cytokine-release syndrome by CAMPATH 1-H: involvement
+        of CD16 (FcgammaRIII) and CD11a/CD18 (LFA-1) on NK cells.'
+      evidence_source: IN_VITRO
+      quote_role: PRIMARY_RESULT
+      explanation: The authors' own extension of the in-vitro mechanism to the patient, and the reasoning
+        they rest it on. Marked indirect because the step from culture to patient is carried by the isotype
+        hierarchy matching rather than by a measurement in patients.
+    first_seen_at: '2026-12-21T20:23:50.044733+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:50.044733+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:50.044733+00:00'
+    occurrences:
+    - assertion_path: /environmental/3/influences_mechanisms/0
+      evidence_path: /environmental/3/influences_mechanisms/0/evidence/1
+      reference: PMID:8981930
+  c1861dd4ee81e4f680a6cbc4bb29982ab60559c1fe23a3615f8ac78cf89d2e02:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: ici_induced_crs_entry_point_and_case_boundary
+        kind: KNOWLEDGE_GAP
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Effector Cell Engagement of Target Antigen
+        - definitions#ASTCT consensus CRS definition and grading (2019)
+        prompt: Is immune checkpoint inhibitor-induced cytokine release syndrome the same disease as this
+          entry describes, and if it is, where does it enter the chain, given that checkpoint blockade
+          releases a standing restraint on T cells rather than engaging an effector cell with a target?
+        rationale: 'Checkpoint inhibitors are reported as a cause of this syndrome, and the reports are
+          not negligible: a 25-patient retrospective series across two tertiary centres, with three deaths
+          among the six patients given tocilizumab. They are deliberately not recorded here as an exposure
+          route, for three reasons that are separable and have different remedies. First, no exposure
+          route can be written without a mechanism: every route in this entry triggers the first node,
+          which is the engagement of an effector cell with a target, and checkpoint blockade does not
+          do that. It removes an inhibitory signal from T cells that are already there, so the entry point
+          is genuinely unknown rather than merely unstated. Second, the case boundary conflicts with the
+          definition this entry uses. The ASTCT definition excludes HLH and MAS and handles them separately,
+          while the series reports MAS as a complication of this form of the syndrome and grades on the
+          earlier Lee criteria rather than the ASTCT consensus grading, so admitting these cases would
+          import a different case definition alongside a different trigger. Third, there is no denominator:
+          a retrospective series of confirmed cases supports no attack rate, so nothing could be written
+          into prevalence. The authors state the first point themselves, and their own limitation about
+          milder cases being hard to separate from other causes of systemic inflammation is the second
+          point from the inside. Resolving this needs a cohort with a denominator and a stated case definition.
+          Until then, promoting the route would assert an entry point into the pathograph that no source
+          supplies.'
+      selected_evidence:
+        snippet: Unlike other immune-related adverse events, CRS triggered by immune checkpoint inhibitors
+          (ICIs) is not well described.
+        supports: SUPPORT
+        directness: DIRECT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:35154124
+      reference_title: 'Cytokine Release Syndrome in Cancer Patients Receiving Immune Checkpoint Inhibitors:
+        A Case Series of 25 Patients and Review of the Literature.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: The authors' own statement of the gap, and the reason this is recorded as open rather
+        than as a route. It is their framing of the work they then report, not a restatement of somebody
+        else's position.
+    first_seen_at: '2026-12-21T20:23:51.328550+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:51.328550+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:51.328550+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/0
+      reference: PMID:35154124
+  151cffaf5e50b31ad937184d357aec68eb1a09b88555a221baed8f85a6385170:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: ici_induced_crs_entry_point_and_case_boundary
+        kind: KNOWLEDGE_GAP
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Effector Cell Engagement of Target Antigen
+        - definitions#ASTCT consensus CRS definition and grading (2019)
+        prompt: Is immune checkpoint inhibitor-induced cytokine release syndrome the same disease as this
+          entry describes, and if it is, where does it enter the chain, given that checkpoint blockade
+          releases a standing restraint on T cells rather than engaging an effector cell with a target?
+        rationale: 'Checkpoint inhibitors are reported as a cause of this syndrome, and the reports are
+          not negligible: a 25-patient retrospective series across two tertiary centres, with three deaths
+          among the six patients given tocilizumab. They are deliberately not recorded here as an exposure
+          route, for three reasons that are separable and have different remedies. First, no exposure
+          route can be written without a mechanism: every route in this entry triggers the first node,
+          which is the engagement of an effector cell with a target, and checkpoint blockade does not
+          do that. It removes an inhibitory signal from T cells that are already there, so the entry point
+          is genuinely unknown rather than merely unstated. Second, the case boundary conflicts with the
+          definition this entry uses. The ASTCT definition excludes HLH and MAS and handles them separately,
+          while the series reports MAS as a complication of this form of the syndrome and grades on the
+          earlier Lee criteria rather than the ASTCT consensus grading, so admitting these cases would
+          import a different case definition alongside a different trigger. Third, there is no denominator:
+          a retrospective series of confirmed cases supports no attack rate, so nothing could be written
+          into prevalence. The authors state the first point themselves, and their own limitation about
+          milder cases being hard to separate from other causes of systemic inflammation is the second
+          point from the inside. Resolving this needs a cohort with a denominator and a stated case definition.
+          Until then, promoting the route would assert an entry point into the pathograph that no source
+          supplies.'
+      selected_evidence:
+        snippet: CRS and MAS are overlapping conditions, and MAS should be considered as a complication
+          of ICI-induced CRS
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:35154124
+      reference_title: 'Cytokine Release Syndrome in Cancer Patients Receiving Immune Checkpoint Inhibitors:
+        A Case Series of 25 Patients and Review of the Literature.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: REVIEW_SYNTHESIS
+      explanation: The conflict with this entry's own case definition, which excludes HLH and MAS and
+        handles them separately. Admitting these cases as a route would import a second case definition,
+        which is why the definition is named in the attachment above.
+    first_seen_at: '2026-12-21T20:23:51.331091+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:51.331091+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:51.331091+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/2
+      reference: PMID:35154124
+  462a076ae95a7d6021fb1c5a4a66c2da345de205eee6d0c2d14b82066aeaf7b1:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: ici_induced_crs_entry_point_and_case_boundary
+        kind: KNOWLEDGE_GAP
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Effector Cell Engagement of Target Antigen
+        - definitions#ASTCT consensus CRS definition and grading (2019)
+        prompt: Is immune checkpoint inhibitor-induced cytokine release syndrome the same disease as this
+          entry describes, and if it is, where does it enter the chain, given that checkpoint blockade
+          releases a standing restraint on T cells rather than engaging an effector cell with a target?
+        rationale: 'Checkpoint inhibitors are reported as a cause of this syndrome, and the reports are
+          not negligible: a 25-patient retrospective series across two tertiary centres, with three deaths
+          among the six patients given tocilizumab. They are deliberately not recorded here as an exposure
+          route, for three reasons that are separable and have different remedies. First, no exposure
+          route can be written without a mechanism: every route in this entry triggers the first node,
+          which is the engagement of an effector cell with a target, and checkpoint blockade does not
+          do that. It removes an inhibitory signal from T cells that are already there, so the entry point
+          is genuinely unknown rather than merely unstated. Second, the case boundary conflicts with the
+          definition this entry uses. The ASTCT definition excludes HLH and MAS and handles them separately,
+          while the series reports MAS as a complication of this form of the syndrome and grades on the
+          earlier Lee criteria rather than the ASTCT consensus grading, so admitting these cases would
+          import a different case definition alongside a different trigger. Third, there is no denominator:
+          a retrospective series of confirmed cases supports no attack rate, so nothing could be written
+          into prevalence. The authors state the first point themselves, and their own limitation about
+          milder cases being hard to separate from other causes of systemic inflammation is the second
+          point from the inside. Resolving this needs a cohort with a denominator and a stated case definition.
+          Until then, promoting the route would assert an entry point into the pathograph that no source
+          supplies.'
+      selected_evidence:
+        snippet: Lastly, milder grades of CRS are hard to distinguish from other causes of SIRS and we
+          do recognize some patients may have been incorrectly been classified as having CRS.
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:35154124
+      reference_title: 'Cytokine Release Syndrome in Cancer Patients Receiving Immune Checkpoint Inhibitors:
+        A Case Series of 25 Patients and Review of the Literature.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: The authors' own limitation, and the case-boundary half of this gap stated from inside
+        the series. Quoted with its grammatical slip intact, as the source prints it.
+    first_seen_at: '2026-12-21T20:23:51.329742+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:51.329742+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:51.329742+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/1
+      reference: PMID:35154124
+  a3e95b4ab94483ca8b2ccb36e60d65a1183f9c01fb807ced9df97ba175b57e39:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: ici_induced_crs_entry_point_and_case_boundary
+        kind: KNOWLEDGE_GAP
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Effector Cell Engagement of Target Antigen
+        - definitions#ASTCT consensus CRS definition and grading (2019)
+        prompt: Is immune checkpoint inhibitor-induced cytokine release syndrome the same disease as this
+          entry describes, and if it is, where does it enter the chain, given that checkpoint blockade
+          releases a standing restraint on T cells rather than engaging an effector cell with a target?
+        rationale: 'Checkpoint inhibitors are reported as a cause of this syndrome, and the reports are
+          not negligible: a 25-patient retrospective series across two tertiary centres, with three deaths
+          among the six patients given tocilizumab. They are deliberately not recorded here as an exposure
+          route, for three reasons that are separable and have different remedies. First, no exposure
+          route can be written without a mechanism: every route in this entry triggers the first node,
+          which is the engagement of an effector cell with a target, and checkpoint blockade does not
+          do that. It removes an inhibitory signal from T cells that are already there, so the entry point
+          is genuinely unknown rather than merely unstated. Second, the case boundary conflicts with the
+          definition this entry uses. The ASTCT definition excludes HLH and MAS and handles them separately,
+          while the series reports MAS as a complication of this form of the syndrome and grades on the
+          earlier Lee criteria rather than the ASTCT consensus grading, so admitting these cases would
+          import a different case definition alongside a different trigger. Third, there is no denominator:
+          a retrospective series of confirmed cases supports no attack rate, so nothing could be written
+          into prevalence. The authors state the first point themselves, and their own limitation about
+          milder cases being hard to separate from other causes of systemic inflammation is the second
+          point from the inside. Resolving this needs a cohort with a denominator and a stated case definition.
+          Until then, promoting the route would assert an entry point into the pathograph that no source
+          supplies.'
+      selected_evidence:
+        snippet: CRS events were confirmed by 2 independent reviewers and graded using the Lee et al.
+          scale.
+        supports: SUPPORT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/3
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:35154124
+      reference_title: 'Cytokine Release Syndrome in Cancer Patients Receiving Immune Checkpoint Inhibitors:
+        A Case Series of 25 Patients and Review of the Literature.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Records that the grading is the earlier Lee criteria rather than the ASTCT consensus
+        grading this entry uses. Both have the same first author, so the scale is named here by its relation
+        to the consensus rather than by that name alone. A grading difference is not by itself a different
+        disease, but it means severities from this series are not comparable with the grade distributions
+        recorded elsewhere in this entry.
+    first_seen_at: '2026-12-21T20:23:51.770968+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:51.770968+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:51.770968+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/3
+      reference: PMID:35154124
+  1df8c8237dd85ff1c1b8e44789237aa5302732c5012f9e90220760974335edaa:
+    claim:
+      about:
+        disease:
+          name: Cytokine Release Syndrome
+          disease_term:
+            preferred_term: cytokine release syndrome
+            term:
+              id: MONDO:0600008
+              label: cytokine release syndrome
+        context: []
+      assertion_type: Discussion
+      assertion:
+        discussion_id: ici_induced_crs_entry_point_and_case_boundary
+        kind: KNOWLEDGE_GAP
+        status: OPEN
+        attaches_to:
+        - pathophysiology#Effector Cell Engagement of Target Antigen
+        - definitions#ASTCT consensus CRS definition and grading (2019)
+        prompt: Is immune checkpoint inhibitor-induced cytokine release syndrome the same disease as this
+          entry describes, and if it is, where does it enter the chain, given that checkpoint blockade
+          releases a standing restraint on T cells rather than engaging an effector cell with a target?
+        rationale: 'Checkpoint inhibitors are reported as a cause of this syndrome, and the reports are
+          not negligible: a 25-patient retrospective series across two tertiary centres, with three deaths
+          among the six patients given tocilizumab. They are deliberately not recorded here as an exposure
+          route, for three reasons that are separable and have different remedies. First, no exposure
+          route can be written without a mechanism: every route in this entry triggers the first node,
+          which is the engagement of an effector cell with a target, and checkpoint blockade does not
+          do that. It removes an inhibitory signal from T cells that are already there, so the entry point
+          is genuinely unknown rather than merely unstated. Second, the case boundary conflicts with the
+          definition this entry uses. The ASTCT definition excludes HLH and MAS and handles them separately,
+          while the series reports MAS as a complication of this form of the syndrome and grades on the
+          earlier Lee criteria rather than the ASTCT consensus grading, so admitting these cases would
+          import a different case definition alongside a different trigger. Third, there is no denominator:
+          a retrospective series of confirmed cases supports no attack rate, so nothing could be written
+          into prevalence. The authors state the first point themselves, and their own limitation about
+          milder cases being hard to separate from other causes of systemic inflammation is the second
+          point from the inside. Resolving this needs a cohort with a denominator and a stated case definition.
+          Until then, promoting the route would assert an entry point into the pathograph that no source
+          supplies.'
+      selected_evidence:
+        snippet: Despite this, 3 patients (50%) who received tocilizumab had fatal (Grade 5) outcomes
+          from ICI-induced CRS.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/4
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:35154124
+      reference_title: 'Cytokine Release Syndrome in Cancer Patients Receiving Immune Checkpoint Inhibitors:
+        A Case Series of 25 Patients and Review of the Literature.'
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Bears on whether the IL-6 mechanism this entry records extends to these cases, since
+        interleukin-6 receptor blockade is its first-line treatment here. Marked indirect because six
+        treated patients in a retrospective series cannot establish non-response, and the sicker patients
+        are the ones who get the drug.
+    first_seen_at: '2026-12-21T20:23:53.099464+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:23:53.099464+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:23:53.099464+00:00'
+    occurrences:
+    - assertion_path: /discussions/1
+      evidence_path: /discussions/1/evidence/4
+      reference: PMID:35154124
 assessments:
   e9b1511537136fcda3a71383d45d6c8c06deebc06d643062f9dbcb6a7e573c82:
     input_sha256: e0e1809f42919bec6308fbdde52cff37d28fbba3c727c8fe4261dcdb9e2da28e
@@ -10255,3 +12013,1968 @@ assessments:
       request_sha256: fee6ac62f10ce17220361b36dc43145e9ef168d80952b3b0226ea1c280e6e611
       request_sha256s:
       - fee6ac62f10ce17220361b36dc43145e9ef168d80952b3b0226ea1c280e6e611
+  2787a9ba12c28367cb2653687cd5e4a5f3e877d8fd7492e89bdf3464fa2f6ad2:
+    input_sha256: abd3a26ea10b08a054839916d36d246b7265b691b47e31df853d2932d894c2d9
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:43.382191+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.02
+            PARTIAL: 0.25
+          confidence: 0.6
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.02
+            PARTIAL: 0.16
+          confidence: 0.73
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.05
+            PARTIAL: 0.14
+          confidence: 0.72
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.03
+            PARTIAL: 0.14
+          confidence: 0.74
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.02
+            PARTIAL: 0.26
+          confidence: 0.58
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.04
+            PARTIAL: 0.29
+          confidence: 0.5
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6820
+        output_tokens: 268
+      elapsed_seconds: 0.173
+      request_sha256: 3307f0c7964ae5e594fcb073da90636d6088c41619951de8129cd938d1cbbd91
+      request_sha256s:
+      - 3307f0c7964ae5e594fcb073da90636d6088c41619951de8129cd938d1cbbd91
+  8f14e9eb37c2f700b2d476af2c5379125b4a495c836838cedcd633f446d0b1f9:
+    input_sha256: aa8f5c14d6a861d509503efc3764446ef5d9d263fd64cfd06cb6cd7c5b0fc045
+    configuration_sha256: 4b71451f46922eb5416493edd862f2e01bec4184841cfe27c31286d2752bf7f8
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:43.380942+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.08
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.03
+            PARTIAL: 0.2
+          confidence: 0.66
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.12
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.13
+            PARTIAL: 0.12
+          confidence: 0.62
+        /assertion/conforms_to:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.41
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.05
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.78
+            PARTIAL: 0.2
+          confidence: 0.67
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.65
+            PARTIAL: 0.29
+          confidence: 0.48
+        /assertion/cell_types/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/cell_types/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.04
+            PARTIAL: 0.12
+          confidence: 0.76
+        /assertion/biological_processes/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.75
+            PARTIAL: 0.23
+          confidence: 0.62
+        /assertion/biological_processes/0/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.54
+            PARTIAL: 0.39
+          confidence: 0.31
+        /assertion/biological_processes/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.75
+            PARTIAL: 0.23
+          confidence: 0.62
+        /assertion/biological_processes/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.04
+            PARTIAL: 0.16
+          confidence: 0.7
+        /assertion/biological_processes/1/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.03
+            PARTIAL: 0.2
+          confidence: 0.66
+        /assertion/biological_processes/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.03
+            PARTIAL: 0.12
+          confidence: 0.77
+      model: jev-1.13.0
+      usage:
+        input_tokens: 17275
+        output_tokens: 810
+      elapsed_seconds: 0.2627
+      request_sha256: 5b50f2419f8fc91bb66c23d1e82e5d953a56efc01e7ba1ac0bb4844b302a79ef
+      request_sha256s:
+      - 5b50f2419f8fc91bb66c23d1e82e5d953a56efc01e7ba1ac0bb4844b302a79ef
+  a34df7b8cd6dd4bcd260bbc0b34ae715da9e5627c07b85e90a2141b3d9f0cd82:
+    input_sha256: 1d86500934fd4c8f024d16dae951047e2edfee8720a4b313bc41c49621114ce2
+    configuration_sha256: 4b71451f46922eb5416493edd862f2e01bec4184841cfe27c31286d2752bf7f8
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:43.379766+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.3
+            PARTIAL: 0.47
+          confidence: 0.2
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.17
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.81
+            PARTIAL: 0.16
+          confidence: 0.72
+        /assertion/biological_scale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.68
+            PARTIAL: 0.14
+          confidence: 0.52
+        /assertion/conforms_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.75
+            PARTIAL: 0.22
+          confidence: 0.62
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.3
+            PARTIAL: 0.4
+          confidence: 0.1
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.77
+            PARTIAL: 0.2
+          confidence: 0.66
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.71
+            PARTIAL: 0.22
+          confidence: 0.56
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.85
+            PARTIAL: 0.13
+          confidence: 0.77
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.74
+            PARTIAL: 0.2
+          confidence: 0.61
+        /assertion/biological_processes/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.86
+            PARTIAL: 0.13
+          confidence: 0.79
+        /assertion/biological_processes/0/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.87
+            PARTIAL: 0.11
+          confidence: 0.8
+        /assertion/biological_processes/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.84
+            PARTIAL: 0.15
+          confidence: 0.76
+        /assertion/biological_processes/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.91
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/biological_processes/1/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.9
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/biological_processes/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.9
+            PARTIAL: 0.09
+          confidence: 0.85
+      model: jev-1.13.0
+      usage:
+        input_tokens: 17249
+        output_tokens: 833
+      elapsed_seconds: 0.2214
+      request_sha256: 5d872067fc69955da6ef516b365d78be34b6ca755570e7b5c16a34e5e993f747
+      request_sha256s:
+      - 5d872067fc69955da6ef516b365d78be34b6ca755570e7b5c16a34e5e993f747
+  1b728d08e3bedb8b0cb7900a881a1ee8b1274c5c38a46af71b9f624757bf7ab9:
+    input_sha256: 8108e7447c31d921240ec8b991459ce2b89531abfe485ef8c48490297bd70152
+    configuration_sha256: d75e2a3de6cd1255bc8dae9e4fe4920df17ab63d1e90956150148b839ddbcf50
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:43.885476+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.07
+            PARTIAL: 0.64
+          confidence: 0.46
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.08
+            PARTIAL: 0.45
+          confidence: 0.2
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.05
+            PARTIAL: 0.29
+          confidence: 0.49
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.05
+            PARTIAL: 0.11
+          confidence: 0.76
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.06
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/cell_types/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.04
+            PARTIAL: 0.23
+          confidence: 0.6
+        /assertion/cell_types/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.05
+            PARTIAL: 0.28
+          confidence: 0.5
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.72
+            PARTIAL: 0.23
+          confidence: 0.58
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.65
+            PARTIAL: 0.28
+          confidence: 0.48
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.02
+            PARTIAL: 0.18
+          confidence: 0.7
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.02
+            PARTIAL: 0.25
+          confidence: 0.6
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.02
+            PARTIAL: 0.14
+          confidence: 0.76
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13013
+        output_tokens: 592
+      elapsed_seconds: 0.1668
+      request_sha256: 103f5a0464d7da80cf8c082c0c3c15fac896ce56ca94824b0af100dc8b42a64d
+      request_sha256s:
+      - 103f5a0464d7da80cf8c082c0c3c15fac896ce56ca94824b0af100dc8b42a64d
+  8b265e9a0dadfd2d0862483e771b780d594cc331cea0941485d073a654cb0292:
+    input_sha256: 77d4672e32349eb9dd3dc805ccd4344bafbd43bbe9a98bc8eb30c50635e85c8f
+    configuration_sha256: d75e2a3de6cd1255bc8dae9e4fe4920df17ab63d1e90956150148b839ddbcf50
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:44.907350+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.09
+            PARTIAL: 0.57
+          confidence: 0.35
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.16
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.1
+            PARTIAL: 0.31
+          confidence: 0.38
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.03
+            PARTIAL: 0.03
+          confidence: 0.91
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.14
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.35
+            PARTIAL: 0.4
+          confidence: 0.1
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.27
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/cell_types/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+        /assertion/cell_types/1/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.02
+            PARTIAL: 0.09
+          confidence: 0.83
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.03
+            PARTIAL: 0.18
+          confidence: 0.68
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.09
+            PARTIAL: 0.26
+          confidence: 0.48
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.05
+            PARTIAL: 0.18
+          confidence: 0.66
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13063
+        output_tokens: 589
+      elapsed_seconds: 0.2276
+      request_sha256: 191304ea9aa6bf17cb9c0926d7b44b1ed7b29e06a4a380499055b3a5edc4dd23
+      request_sha256s:
+      - 191304ea9aa6bf17cb9c0926d7b44b1ed7b29e06a4a380499055b3a5edc4dd23
+  7b229d0fc9c854e13bd5b3c7894c01e7bef36faa3a020d1a7138a7bae0d8069b:
+    input_sha256: 2a2c1bedaf0738460d91c083c8716e32d93c1dc4e42361810b8ec4e9fa859e25
+    configuration_sha256: d75e2a3de6cd1255bc8dae9e4fe4920df17ab63d1e90956150148b839ddbcf50
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:44.906142+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.12
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.04
+            PARTIAL: 0.31
+          confidence: 0.48
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.13
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.21
+            PARTIAL: 0.3
+          confidence: 0.24
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.09
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.51
+            PARTIAL: 0.45
+          confidence: 0.26
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.49
+            PARTIAL: 0.47
+          confidence: 0.24
+        /assertion/cell_types/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.59
+            PARTIAL: 0.35
+          confidence: 0.38
+        /assertion/cell_types/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.6
+            PARTIAL: 0.34
+          confidence: 0.4
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.08
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.05
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.06
+            PARTIAL: 0.38
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 13016
+        output_tokens: 601
+      elapsed_seconds: 0.2134
+      request_sha256: 99f90a2e99f3003a18f0978dd8b3bdb972dc68baf4c9018a2c29c9a6593060db
+      request_sha256s:
+      - 99f90a2e99f3003a18f0978dd8b3bdb972dc68baf4c9018a2c29c9a6593060db
+  3f124170e2899287c8866d60a378b91871ee26c286ace0942dc84b6383f0cdf1:
+    input_sha256: d9e0218a6280c2cba29b34ef28d19cd78d152582fc9ba770889864615a1cdeb2
+    configuration_sha256: 8d93dca18137cb624375e85f55d7aa5bdf35ab093970845a1b579d45705d4370
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:44.908700+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.03
+            PARTIAL: 0.13
+          confidence: 0.76
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.6
+            MISMATCH: 0.07
+            PARTIAL: 0.33
+          confidence: 0.4
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.06
+            PARTIAL: 0.15
+          confidence: 0.68
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.03
+            PARTIAL: 0.13
+          confidence: 0.76
+        /assertion/hypothesis_groups:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.05
+            PARTIAL: 0.12
+          confidence: 0.74
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.01
+            PARTIAL: 0.06
+          confidence: 0.89
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.18
+            PARTIAL: 0.28
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7782
+        output_tokens: 315
+      elapsed_seconds: 0.1888
+      request_sha256: 76eef17f1a2257a6bf694d5e0e3e05eb1769d4c06b72ecd7a25bd85cbaba6a0c
+      request_sha256s:
+      - 76eef17f1a2257a6bf694d5e0e3e05eb1769d4c06b72ecd7a25bd85cbaba6a0c
+  abcd3598585531d6094a58438360b7c1fd11846863e1f17526deb8b1a753b2a7:
+    input_sha256: e7ffb23d43e7cfe7a1092c619ea2b4e0f355b1ca204a330fd2248db666cde156
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:45.335137+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.1
+            PARTIAL: 0.54
+          confidence: 0.31
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.01
+            PARTIAL: 0.04
+          confidence: 0.92
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.04
+            PARTIAL: 0.22
+          confidence: 0.61
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.53
+            PARTIAL: 0.37
+          confidence: 0.3
+        /assertion/therapeutic_modality:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.62
+            PARTIAL: 0.27
+          confidence: 0.43
+        /assertion/treatment_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.34
+            PARTIAL: 0.39
+          confidence: 0.09
+        /assertion/treatment_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.23
+            PARTIAL: 0.37
+          confidence: 0.1
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.2
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.36
+            PARTIAL: 0.45
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9843
+        output_tokens: 446
+      elapsed_seconds: 0.1786
+      request_sha256: dc1b3cd803cfaacfdd6cd6cc3ca0dd61a86e4f94e6f376ce73fc3579e1b9cf02
+      request_sha256s:
+      - dc1b3cd803cfaacfdd6cd6cc3ca0dd61a86e4f94e6f376ce73fc3579e1b9cf02
+  73877464b794a2f290dee461ad2a0f0defff2a9856d7ee5eab497852f8895b18:
+    input_sha256: 9f353e8de1daa83176f3138d91e1f1939d739c6408b15a22be3db53d0eecc3bd
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:46.439253+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.19
+            PARTIAL: 0.49
+          confidence: 0.24
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.09
+            PARTIAL: 0.22
+          confidence: 0.53
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.07
+            PARTIAL: 0.19
+          confidence: 0.61
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.34
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/therapeutic_modality:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.22
+            PARTIAL: 0.22
+          confidence: 0.34
+        /assertion/treatment_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.26
+            PARTIAL: 0.32
+          confidence: 0.13
+        /assertion/treatment_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.27
+            PARTIAL: 0.32
+          confidence: 0.11
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.11
+            PARTIAL: 0.16
+          confidence: 0.6
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.09
+            PARTIAL: 0.22
+          confidence: 0.53
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9857
+        output_tokens: 438
+      elapsed_seconds: 0.3241
+      request_sha256: c502499d3bf154f3a5053c7c3713cc20648e06f621a0499cc568160d8338ffab
+      request_sha256s:
+      - c502499d3bf154f3a5053c7c3713cc20648e06f621a0499cc568160d8338ffab
+  be79b5d5dbfe77dfea509b87fb5b5aea5cdde27638293dbfb2c38000a436e87f:
+    input_sha256: 2dc2023edf790e2505b0b5db59a34ac79c6922a8913917f6abe3095e08c6834d
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:46.438184+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.06
+            PARTIAL: 0.68
+          confidence: 0.52
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.33
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.07
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/therapeutic_modality:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.67
+            PARTIAL: 0.22
+          confidence: 0.5
+        /assertion/treatment_term/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.48
+            PARTIAL: 0.4
+          confidence: 0.22
+        /assertion/treatment_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.37
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.38
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.41
+            PARTIAL: 0.46
+          confidence: 0.19
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9835
+        output_tokens: 448
+      elapsed_seconds: 0.2286
+      request_sha256: 1ae4d986ed4fd88218ea1cf1f021b908ea8e6c3449853d27e4938d0bfbdba089
+      request_sha256s:
+      - 1ae4d986ed4fd88218ea1cf1f021b908ea8e6c3449853d27e4938d0bfbdba089
+  cae1ba2c09ba25383f64f67236752f70995e91a7c1c89a45d58b72519a210381:
+    input_sha256: f421e28459a4bf3960aa2c8a6c737151d1e789ca820bfc14bdca091b97f04190
+    configuration_sha256: 61cac6a55012e4628e70c85f601334ed90ba3b50b880b45c91527af800d1732b
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:46.437015+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.05
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.08
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.06
+            PARTIAL: 0.32
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.27
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/therapeutic_modality:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.19
+            PARTIAL: 0.29
+          confidence: 0.28
+        /assertion/treatment_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.27
+            PARTIAL: 0.42
+          confidence: 0.13
+        /assertion/treatment_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.22
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/treatment_term/therapeutic_agent/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.02
+            PARTIAL: 0.12
+          confidence: 0.79
+        /assertion/treatment_term/therapeutic_agent/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.03
+            PARTIAL: 0.15
+          confidence: 0.73
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9834
+        output_tokens: 441
+      elapsed_seconds: 0.214
+      request_sha256: f986c71d14e2da86bf08ba9659d60da9984a7683583eda4410a44f90b742403a
+      request_sha256s:
+      - f986c71d14e2da86bf08ba9659d60da9984a7683583eda4410a44f90b742403a
+  b4f41c51954c8a6ccb6ecea4317e2eca12d5a455bc200569554bd775796fc11b:
+    input_sha256: 7981a28f94cb9f81fe333a9b43eb0498f390680ecb1ec2814fdedf6fef1c76e6
+    configuration_sha256: 44a1692444a2df66ba6b828b3f6659092cdc38a16c6c2244566bb21e1f6a2789
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:46.835727+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.05
+            PARTIAL: 0.44
+          confidence: 0.26
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.15
+            PARTIAL: 0.16
+          confidence: 0.53
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.27
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/exposure_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.23
+            PARTIAL: 0.28
+          confidence: 0.24
+        /assertion/exposure_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.38
+            PARTIAL: 0.33
+          confidence: 0.07
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.76
+            PARTIAL: 0.17
+          confidence: 0.64
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7565
+        output_tokens: 324
+      elapsed_seconds: 0.1782
+      request_sha256: ad11e3da269b17926eaa25007383ddb2692f6b57062427c5d61b85864f65c388
+      request_sha256s:
+      - ad11e3da269b17926eaa25007383ddb2692f6b57062427c5d61b85864f65c388
+  671365adc159d8d08e278a1bf55d7b308bd11f8a9c5b0b8cc30666c4900a1136:
+    input_sha256: c8ac83fde3f1c2497a0b5b13721f3182b9b7835e796f7c6affe883ca21f47e03
+    configuration_sha256: 44a1692444a2df66ba6b828b3f6659092cdc38a16c6c2244566bb21e1f6a2789
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:48.014802+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.08
+            PARTIAL: 0.61
+          confidence: 0.42
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.06
+            PARTIAL: 0.12
+          confidence: 0.73
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.15
+            PARTIAL: 0.32
+          confidence: 0.3
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.34
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/exposure_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.15
+            PARTIAL: 0.37
+          confidence: 0.22
+        /assertion/exposure_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.36
+            PARTIAL: 0.39
+          confidence: 0.09
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.65
+            PARTIAL: 0.25
+          confidence: 0.48
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7593
+        output_tokens: 323
+      elapsed_seconds: 0.1941
+      request_sha256: ced6f9bc4419f53c20e483ea4ec1bd28883a83b71cfc8ef48f23c63218b7607d
+      request_sha256s:
+      - ced6f9bc4419f53c20e483ea4ec1bd28883a83b71cfc8ef48f23c63218b7607d
+  91acfafe79de140a690587c6f1d652e1a63d6fa03ba6153ac4a49139d646d765:
+    input_sha256: 2d3dba9f42a0535c4b1626a2ff08a7f890e5381a6d068de84e397977237d87d6
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:48.016776+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.3
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.06
+            PARTIAL: 0.38
+          confidence: 0.34
+        /assertion/target:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.63
+            PARTIAL: 0.31
+          confidence: 0.44
+        /assertion/environmental_effect:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.15
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.28
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.38
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.3
+            PARTIAL: 0.47
+          confidence: 0.2
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7954
+        output_tokens: 324
+      elapsed_seconds: 0.3017
+      request_sha256: e6660d0551abe44f59f944c2cbafccce15ec45dd98512d0984acfd0327f5170b
+      request_sha256s:
+      - e6660d0551abe44f59f944c2cbafccce15ec45dd98512d0984acfd0327f5170b
+  621fcd06419f8052df5b60ddf5a96c1398ad0baab89b151beca9aeeac54f2e80:
+    input_sha256: 2d170aedcb8233d53236b385c841c4c37e42ab06016edbb0d3c3babcfc152534
+    configuration_sha256: 44a1692444a2df66ba6b828b3f6659092cdc38a16c6c2244566bb21e1f6a2789
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:48.015856+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.07
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.01
+            PARTIAL: 0.09
+          confidence: 0.85
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.27
+            PARTIAL: 0.4
+          confidence: 0.1
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.27
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/exposure_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.26
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/exposure_term/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.43
+            PARTIAL: 0.38
+          confidence: 0.14
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.72
+            PARTIAL: 0.2
+          confidence: 0.58
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7548
+        output_tokens: 327
+      elapsed_seconds: 0.1659
+      request_sha256: 8e47c9fad4d6cfa1660d6a17d5e6b17ce582bfa8b46a34a35985063d880cf366
+      request_sha256s:
+      - 8e47c9fad4d6cfa1660d6a17d5e6b17ce582bfa8b46a34a35985063d880cf366
+  dbc4c1941e9f064bf8495c985419c8eb6a8627713f4f34c374d225dda3b96631:
+    input_sha256: 7e28dc3734e3adfad428d88cdb3c270c7720af1ca11216c78ff12e0151f38bfd
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:48.418059+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.47
+            PARTIAL: 0.39
+          confidence: 0.2
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.03
+            PARTIAL: 0.2
+          confidence: 0.66
+        /assertion/target:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.74
+            PARTIAL: 0.23
+          confidence: 0.61
+        /assertion/environmental_effect:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.38
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.54
+            PARTIAL: 0.37
+          confidence: 0.31
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.61
+            PARTIAL: 0.34
+          confidence: 0.42
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.27
+            PARTIAL: 0.41
+          confidence: 0.11
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7963
+        output_tokens: 330
+      elapsed_seconds: 0.1693
+      request_sha256: c95a86e636e4b18bd500b491260149228753a399b6417772c965de41ca0a6fda
+      request_sha256s:
+      - c95a86e636e4b18bd500b491260149228753a399b6417772c965de41ca0a6fda
+  eda87609f6e862970c6c218e657aac4b99c01e64d92e83590c7b1edba1752920:
+    input_sha256: f83f98909b223d044e53a79858d58d7a2fc9e350d0cc927ddc6b0f889eb7dc08
+    configuration_sha256: 44a1692444a2df66ba6b828b3f6659092cdc38a16c6c2244566bb21e1f6a2789
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:49.620402+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.05
+            PARTIAL: 0.48
+          confidence: 0.22
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.29
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/exposure_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.1
+            PARTIAL: 0.19
+          confidence: 0.56
+        /assertion/exposure_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.14
+            PARTIAL: 0.35
+          confidence: 0.26
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.56
+            PARTIAL: 0.31
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7610
+        output_tokens: 322
+      elapsed_seconds: 0.2096
+      request_sha256: a3098cd3ba6251b2870edd6b481b11d2cc09fc6c793c52c223f0e976e04fff01
+      request_sha256s:
+      - a3098cd3ba6251b2870edd6b481b11d2cc09fc6c793c52c223f0e976e04fff01
+  eff7c1b7514d985168d7b37afcb4dd829e36996e7419211723852f458e5bd59a:
+    input_sha256: b538deac415bc1abb4256a2532c734610b4cc08abd5dd37aa850c8d035c1ee44
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:49.622881+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.1
+            PARTIAL: 0.45
+          confidence: 0.18
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.06
+            PARTIAL: 0.38
+          confidence: 0.34
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.11
+            PARTIAL: 0.24
+          confidence: 0.48
+        /assertion/environmental_effect:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.02
+            PARTIAL: 0.16
+          confidence: 0.73
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.03
+            PARTIAL: 0.14
+          confidence: 0.74
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.13
+            PARTIAL: 0.44
+          confidence: 0.16
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.25
+            PARTIAL: 0.41
+          confidence: 0.11
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8007
+        output_tokens: 318
+      elapsed_seconds: 0.1802
+      request_sha256: 63d7d21ccac0a7860ce3644b45efe8bf9945f603eda7dfe58170f20d32e97c3a
+      request_sha256s:
+      - 63d7d21ccac0a7860ce3644b45efe8bf9945f603eda7dfe58170f20d32e97c3a
+  882ccb99d49de5c80207c358c0f6d497bcd4cb5ef88a3bc44090b2ff0054ae3d:
+    input_sha256: da842fc4359971b1450256e8f395b8097dc461c6e28c3b7d4448a05ae1168a44
+    configuration_sha256: 44a1692444a2df66ba6b828b3f6659092cdc38a16c6c2244566bb21e1f6a2789
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:49.621572+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.09
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.07
+            PARTIAL: 0.21
+          confidence: 0.58
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.06
+            PARTIAL: 0.29
+          confidence: 0.48
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.39
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/exposure_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.14
+            PARTIAL: 0.36
+          confidence: 0.25
+        /assertion/exposure_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.2
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.69
+            PARTIAL: 0.26
+          confidence: 0.53
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7608
+        output_tokens: 323
+      elapsed_seconds: 0.1876
+      request_sha256: 6dec6673eee4d26d70faad7e3944644e7443b13c5eddba927900bbdc54a1a47d
+      request_sha256s:
+      - 6dec6673eee4d26d70faad7e3944644e7443b13c5eddba927900bbdc54a1a47d
+  b70b8537d4a37bf9f2df268f14dbdd7fc32ef442f9473d07962114dc371afe3a:
+    input_sha256: 2b0fe385373a07acfd467e99d35861d27667d38326c0cf8fcb90fd6217316ec4
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:50.044733+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.09
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.03
+            PARTIAL: 0.15
+          confidence: 0.73
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.11
+            PARTIAL: 0.27
+          confidence: 0.43
+        /assertion/environmental_effect:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.01
+            PARTIAL: 0.17
+          confidence: 0.73
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.35
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.13
+            PARTIAL: 0.39
+          confidence: 0.22
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.14
+            PARTIAL: 0.41
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8000
+        output_tokens: 318
+      elapsed_seconds: 0.1612
+      request_sha256: fccc6865bb506b6299151c5a909b89cf2c99c83cd85aa5a3572377cc0269f529
+      request_sha256s:
+      - fccc6865bb506b6299151c5a909b89cf2c99c83cd85aa5a3572377cc0269f529
+  d532d7c8d846c2fa048c72e90415a23dc335f2c21838afd132c2191c0058b275:
+    input_sha256: c1861dd4ee81e4f680a6cbc4bb29982ab60559c1fe23a3615f8ac78cf89d2e02
+    configuration_sha256: afb4ab043ba1c87845bea6435ed7919831a6c792649818280f19105d506699aa
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:51.328550+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.04
+            PARTIAL: 0.54
+          confidence: 0.31
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.93
+            MISMATCH: 0.0
+            PARTIAL: 0.07
+          confidence: 0.89
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.7
+            PARTIAL: 0.17
+          confidence: 0.55
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.57
+            PARTIAL: 0.28
+          confidence: 0.35
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.82
+            PARTIAL: 0.15
+          confidence: 0.73
+        /assertion/attaches_to:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.38
+            PARTIAL: 0.39
+          confidence: 0.09
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.05
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.23
+            PARTIAL: 0.56
+          confidence: 0.34
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8630
+        output_tokens: 369
+      elapsed_seconds: 0.1992
+      request_sha256: 36f8a1927f00077a3db353e2a9258d9d114b69e23f85d4dc4b974b94fa395798
+      request_sha256s:
+      - 36f8a1927f00077a3db353e2a9258d9d114b69e23f85d4dc4b974b94fa395798
+  08e0f1a9db2f1cb051e1857d36802cce5695799ba1c6c9cdd45eab8e26cc30b5:
+    input_sha256: 151cffaf5e50b31ad937184d357aec68eb1a09b88555a221baed8f85a6385170
+    configuration_sha256: afb4ab043ba1c87845bea6435ed7919831a6c792649818280f19105d506699aa
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:51.331091+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.1
+            PARTIAL: 0.45
+          confidence: 0.18
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.01
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.77
+            PARTIAL: 0.13
+          confidence: 0.66
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.71
+            PARTIAL: 0.18
+          confidence: 0.56
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.89
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/attaches_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.43
+            PARTIAL: 0.39
+          confidence: 0.14
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.17
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.4
+            PARTIAL: 0.41
+          confidence: 0.11
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8619
+        output_tokens: 371
+      elapsed_seconds: 0.2345
+      request_sha256: b36081f86b82e784e985fa6911c8b59ef650531a8954890d8a28a5cf42a6001d
+      request_sha256s:
+      - b36081f86b82e784e985fa6911c8b59ef650531a8954890d8a28a5cf42a6001d
+  a701db8457fddbba987c46a32d439e8926ce7ab2602d1e70a75813163be56fd4:
+    input_sha256: 462a076ae95a7d6021fb1c5a4a66c2da345de205eee6d0c2d14b82066aeaf7b1
+    configuration_sha256: afb4ab043ba1c87845bea6435ed7919831a6c792649818280f19105d506699aa
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:51.329742+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.15
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.81
+            PARTIAL: 0.12
+          confidence: 0.72
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.63
+            PARTIAL: 0.23
+          confidence: 0.44
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.76
+            PARTIAL: 0.22
+          confidence: 0.64
+        /assertion/attaches_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.54
+            PARTIAL: 0.3
+          confidence: 0.31
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.24
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.21
+            PARTIAL: 0.43
+          confidence: 0.14
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8631
+        output_tokens: 371
+      elapsed_seconds: 0.2256
+      request_sha256: 065e233e418c1fd73e73fa69b763ad1cd66f1e8b73093db6d01fcd90f71fe778
+      request_sha256s:
+      - 065e233e418c1fd73e73fa69b763ad1cd66f1e8b73093db6d01fcd90f71fe778
+  cf50b5af59be10d2cd4695fbca50dda5f32533e9396ecac2c0ea6a9459e1e0de:
+    input_sha256: a3e95b4ab94483ca8b2ccb36e60d65a1183f9c01fb807ced9df97ba175b57e39
+    configuration_sha256: afb4ab043ba1c87845bea6435ed7919831a6c792649818280f19105d506699aa
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:51.770968+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.21
+            PARTIAL: 0.55
+          confidence: 0.33
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.03
+            PARTIAL: 0.2
+          confidence: 0.66
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.84
+            PARTIAL: 0.11
+          confidence: 0.76
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.79
+            PARTIAL: 0.12
+          confidence: 0.68
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.89
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/attaches_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.46
+            PARTIAL: 0.33
+          confidence: 0.19
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.31
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.38
+            PARTIAL: 0.43
+          confidence: 0.14
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8618
+        output_tokens: 371
+      elapsed_seconds: 0.1709
+      request_sha256: f9907293587c3073f63f224141349393dedd6ce12fa44742332dc47d47a5cf5e
+      request_sha256s:
+      - f9907293587c3073f63f224141349393dedd6ce12fa44742332dc47d47a5cf5e
+  a23b3f2ddea2083d32ac9ccf8e72cfb6403be1e456ba0bb06914a667e10f5506:
+    input_sha256: 1df8c8237dd85ff1c1b8e44789237aa5302732c5012f9e90220760974335edaa
+    configuration_sha256: afb4ab043ba1c87845bea6435ed7919831a6c792649818280f19105d506699aa
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:23:53.099464+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.09
+            PARTIAL: 0.56
+          confidence: 0.34
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/discussion_id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.75
+            PARTIAL: 0.14
+          confidence: 0.62
+        /assertion/kind:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.75
+            PARTIAL: 0.17
+          confidence: 0.62
+        /assertion/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.89
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/attaches_to:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.54
+            PARTIAL: 0.3
+          confidence: 0.31
+        /assertion/prompt:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.2
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.27
+            PARTIAL: 0.5
+          confidence: 0.25
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8640
+        output_tokens: 371
+      elapsed_seconds: 0.1355
+      request_sha256: 47918928fd40fbdad3bb79862beca425139c4bc6c46724df1a477a40e90adacc
+      request_sha256s:
+      - 47918928fd40fbdad3bb79862beca425139c4bc6c46724df1a477a40e90adacc

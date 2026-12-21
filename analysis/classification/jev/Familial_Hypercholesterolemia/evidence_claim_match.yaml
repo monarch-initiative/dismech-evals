@@ -11520,6 +11520,658 @@ inputs:
     - assertion_path: /diagnosis/0
       evidence_path: /diagnosis/0/evidence/1
       reference: PMID:42424361
+  0affb2cb9104a292896e1b0c85559516eb8b09ee07518f5d6f212a1d8419b945:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Definition
+      assertion:
+        name: PheKB EHR Phenotyping Algorithm for Familial Hypercholesterolemia (SEARCH)
+        definition_type: PHENOTYPE_ALGORITHM
+        derivation_basis: ESTABLISHED_CRITERIA
+        source_reference: PHEKB:602
+        description: Electronic-health-record ePhenotyping algorithm (Safarova & Kullo, Mayo Clinic) that
+          operationalizes the Dutch Lipid Clinic Network (DLCN) diagnostic criteria from structured EHR
+          fields plus natural language processing of family history and physical-exam FH stigmata (tendon
+          xanthomas, corneal arcus). A structured-data prefilter first selects LDL-C >= 190 mg/dL with
+          triglycerides < 400 mg/dL and no secondary causes of hyperlipidemia, after which DLCN points
+          are scored. Published to the Phenotype KnowledgeBase (PheKB) and deployed in the SEARCH study;
+          portable to eMERGE/OMOP sites.
+        scope: Structured EHR plus clinical-note NLP (developed and deployed at Mayo Clinic; PheKB-published)
+        validation_status:
+          status: VALIDATED_AGAINST_GOLD_STANDARD
+          rationale: In the SEARCH cohort (131,000 primary-care patients) blinded expert chart review
+            yielded positive and negative predictive values of 94% and 97%.
+        criteria_sets:
+        - name: Structured-data prefilter
+          description: Coded-data prescreen applied before DLCN scoring.
+          inclusion_criteria:
+          - preferred_term: LDL-C >= 190 mg/dL
+            description: Low-density lipoprotein cholesterol at or above 190 mg/dL.
+          - preferred_term: Triglycerides < 400 mg/dL
+            description: Excludes marked hypertriglyceridemia.
+          exclusion_criteria:
+          - preferred_term: Secondary causes of hyperlipidemia
+            description: Excludes patients with identified secondary causes of hyperlipidemia.
+        - name: Dutch Lipid Clinic Network criteria ascertainment
+          description: DLCN scoring from structured data supplemented by note NLP.
+          inclusion_criteria:
+          - preferred_term: DLCN structured components
+            description: LDL-C level and coded personal/family history of premature cardiovascular disease
+              and hypercholesterolemia.
+          - preferred_term: NLP-extracted family history and FH stigmata
+            description: Natural language processing of notes for family history and physical-exam stigmata
+              such as tendon xanthomas and corneal arcus.
+        notes: Published to the Phenotype KnowledgeBase (PheKB) as "Electronic Health Record-based Phenotyping
+          Algorithm for Familial Hypercholesterolemia." See also Kullo & Safarova, "Lessening the Burden
+          of Familial Hypercholesterolemia Using Health Information Technology" (Circulation Research
+          2018, PMID:29301842).
+      selected_evidence:
+        snippet: Our EHR-based algorithm ascertained the Dutch Lipid Clinic Network criteria for FH using
+          structured data sets and natural language processing for family history and presence of FH stigmata
+          on physical examination.
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:27678441
+      evidence_source: HUMAN_CLINICAL
+      reference_title: 'Rapid identification of familial hypercholesterolemia from electronic health records:
+        The SEARCH study.'
+      explanation: Describes the algorithm design — DLCN operationalization via structured data plus NLP.
+    first_seen_at: '2026-12-21T20:41:45.220974+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:45.220974+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:45.220974+00:00'
+    occurrences:
+    - assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      reference: PMID:27678441
+  25b678144a7ad34b92afa3fcd55565b7927e72cfb61b2762180d4d6c291dce8b:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context:
+        - path: /definitions/0
+          value:
+            name: PheKB EHR Phenotyping Algorithm for Familial Hypercholesterolemia (SEARCH)
+            definition_type: PHENOTYPE_ALGORITHM
+            derivation_basis: ESTABLISHED_CRITERIA
+            source_reference: PHEKB:602
+            description: Electronic-health-record ePhenotyping algorithm (Safarova & Kullo, Mayo Clinic)
+              that operationalizes the Dutch Lipid Clinic Network (DLCN) diagnostic criteria from structured
+              EHR fields plus natural language processing of family history and physical-exam FH stigmata
+              (tendon xanthomas, corneal arcus). A structured-data prefilter first selects LDL-C >= 190
+              mg/dL with triglycerides < 400 mg/dL and no secondary causes of hyperlipidemia, after which
+              DLCN points are scored. Published to the Phenotype KnowledgeBase (PheKB) and deployed in
+              the SEARCH study; portable to eMERGE/OMOP sites.
+            scope: Structured EHR plus clinical-note NLP (developed and deployed at Mayo Clinic; PheKB-published)
+            notes: Published to the Phenotype KnowledgeBase (PheKB) as "Electronic Health Record-based
+              Phenotyping Algorithm for Familial Hypercholesterolemia." See also Kullo & Safarova, "Lessening
+              the Burden of Familial Hypercholesterolemia Using Health Information Technology" (Circulation
+              Research 2018, PMID:29301842).
+          role: ancestor
+      assertion_type: AlgorithmValidationStatus
+      assertion:
+        status: VALIDATED_AGAINST_GOLD_STANDARD
+        rationale: In the SEARCH cohort (131,000 primary-care patients) blinded expert chart review yielded
+          positive and negative predictive values of 94% and 97%.
+      selected_evidence:
+        snippet: Blinded expert review revealed positive and negative predictive values for the SEARCH
+          algorithm at 94% and 97%, respectively.
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0/validation_status
+      evidence_path: /definitions/0/validation_status/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /definitions/0
+    evidence_metadata:
+      reference: PMID:27678441
+      evidence_source: HUMAN_CLINICAL
+      reference_title: 'Rapid identification of familial hypercholesterolemia from electronic health records:
+        The SEARCH study.'
+      explanation: Reports the blinded-expert-review (gold-standard) validation of the algorithm.
+    first_seen_at: '2026-12-21T20:41:46.917345+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:46.917345+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:46.917345+00:00'
+    occurrences:
+    - assertion_path: /definitions/0/validation_status
+      evidence_path: /definitions/0/validation_status/evidence/0
+      reference: PMID:27678441
+  df6f2e92b7c2c4297476d9593baaf602c566d74c093e840cd329661cb4f8f41f:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context:
+        - path: /definitions/0
+          value:
+            name: PheKB EHR Phenotyping Algorithm for Familial Hypercholesterolemia (SEARCH)
+            definition_type: PHENOTYPE_ALGORITHM
+            derivation_basis: ESTABLISHED_CRITERIA
+            source_reference: PHEKB:602
+            description: Electronic-health-record ePhenotyping algorithm (Safarova & Kullo, Mayo Clinic)
+              that operationalizes the Dutch Lipid Clinic Network (DLCN) diagnostic criteria from structured
+              EHR fields plus natural language processing of family history and physical-exam FH stigmata
+              (tendon xanthomas, corneal arcus). A structured-data prefilter first selects LDL-C >= 190
+              mg/dL with triglycerides < 400 mg/dL and no secondary causes of hyperlipidemia, after which
+              DLCN points are scored. Published to the Phenotype KnowledgeBase (PheKB) and deployed in
+              the SEARCH study; portable to eMERGE/OMOP sites.
+            scope: Structured EHR plus clinical-note NLP (developed and deployed at Mayo Clinic; PheKB-published)
+            notes: Published to the Phenotype KnowledgeBase (PheKB) as "Electronic Health Record-based
+              Phenotyping Algorithm for Familial Hypercholesterolemia." See also Kullo & Safarova, "Lessening
+              the Burden of Familial Hypercholesterolemia Using Health Information Technology" (Circulation
+              Research 2018, PMID:29301842).
+          role: ancestor
+      assertion_type: AlgorithmValidationStatus
+      assertion:
+        status: VALIDATED_AGAINST_GOLD_STANDARD
+        rationale: In the SEARCH cohort (131,000 primary-care patients) blinded expert chart review yielded
+          positive and negative predictive values of 94% and 97%.
+      selected_evidence:
+        snippet: Sensitivity 98.3% Specificity 100% PPV 100% NPV 97.7%
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0/validation_status
+      evidence_path: /definitions/0/validation_status/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /definitions/0
+    evidence_metadata:
+      reference: PHEKB:602
+      evidence_source: OTHER
+      reference_title: Electronic Health Record-based Phenotyping Algorithm for Familial Hypercholesterolemia
+      explanation: Accuracy of version 2.0 on the PheKB testing set of 100 individuals (58 cases, 42 controls)
+        against manual chart review by a cardiologist-lipidologist, with cases defined as a DLCN score
+        of 6 or more in a primary hypercholesterolemia case.
+    first_seen_at: '2026-12-21T20:41:46.919655+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:46.919655+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:46.919655+00:00'
+    occurrences:
+    - assertion_path: /definitions/0/validation_status
+      evidence_path: /definitions/0/validation_status/evidence/1
+      reference: PHEKB:602
+  990d89f1839c4ecd1095be13809a8e97302e690fe8b41af6300a426f5b0cf484:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context:
+        - path: /definitions/0
+          value:
+            name: PheKB EHR Phenotyping Algorithm for Familial Hypercholesterolemia (SEARCH)
+            definition_type: PHENOTYPE_ALGORITHM
+            derivation_basis: ESTABLISHED_CRITERIA
+            source_reference: PHEKB:602
+            description: Electronic-health-record ePhenotyping algorithm (Safarova & Kullo, Mayo Clinic)
+              that operationalizes the Dutch Lipid Clinic Network (DLCN) diagnostic criteria from structured
+              EHR fields plus natural language processing of family history and physical-exam FH stigmata
+              (tendon xanthomas, corneal arcus). A structured-data prefilter first selects LDL-C >= 190
+              mg/dL with triglycerides < 400 mg/dL and no secondary causes of hyperlipidemia, after which
+              DLCN points are scored. Published to the Phenotype KnowledgeBase (PheKB) and deployed in
+              the SEARCH study; portable to eMERGE/OMOP sites.
+            scope: Structured EHR plus clinical-note NLP (developed and deployed at Mayo Clinic; PheKB-published)
+            notes: Published to the Phenotype KnowledgeBase (PheKB) as "Electronic Health Record-based
+              Phenotyping Algorithm for Familial Hypercholesterolemia." See also Kullo & Safarova, "Lessening
+              the Burden of Familial Hypercholesterolemia Using Health Information Technology" (Circulation
+              Research 2018, PMID:29301842).
+          role: ancestor
+      assertion_type: CriteriaSet
+      assertion:
+        name: Dutch Lipid Clinic Network criteria ascertainment
+        description: DLCN scoring from structured data supplemented by note NLP.
+        inclusion_criteria:
+        - preferred_term: DLCN structured components
+          description: LDL-C level and coded personal/family history of premature cardiovascular disease
+            and hypercholesterolemia.
+        - preferred_term: NLP-extracted family history and FH stigmata
+          description: Natural language processing of notes for family history and physical-exam stigmata
+            such as tendon xanthomas and corneal arcus.
+      selected_evidence:
+        snippet: A case status for familial hypercholesterolemia was assigned if the total score was >
+          =6 points in individuals identified as a case for primary hypercholesterolemia
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0/criteria_sets/1
+      evidence_path: /definitions/0/criteria_sets/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /definitions/0
+    evidence_metadata:
+      reference: PHEKB:602
+      evidence_source: OTHER
+      reference_title: Electronic Health Record-based Phenotyping Algorithm for Familial Hypercholesterolemia
+      explanation: The DLCN score threshold for an FH case in the PheKB pseudocode.
+    first_seen_at: '2026-12-21T20:41:46.919808+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:46.919808+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:46.919808+00:00'
+    occurrences:
+    - assertion_path: /definitions/0/criteria_sets/1
+      evidence_path: /definitions/0/criteria_sets/1/evidence/0
+      reference: PHEKB:602
+  b66a736a02470e01b99e0706cc2aa8f62131a77ea2b24d49ad07e137d24f3a86:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context:
+        - path: /pathophysiology/14
+          value:
+            name: Premature Atherosclerotic Cardiovascular Disease
+            description: 'The arterial branch culminates in premature coronary artery disease, angina,
+              myocardial infarction, stroke, and peripheral arterial disease, with earlier and more severe
+              presentations in biallelic disease.
+
+              '
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Heart Failure
+        description: Coronary disease and myocardial infarction lead to heart failure.
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+      selected_evidence:
+        snippet: Among FH patients with an incident event of HF, nearly 90% had a previous diagnosis of
+          CAD, and nearly 40% had suffered from a myocardial infarction.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/14/downstream/0
+      evidence_path: /pathophysiology/14/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/14
+    evidence_metadata:
+      reference: PMID:28992466
+      reference_title: Increased risk of heart failure and atrial fibrillation in heterozygous familial
+        hypercholesterolemia.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Nearly all heart failure cases in the registry had prior coronary artery disease.
+    first_seen_at: '2026-12-21T20:41:47.477545+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:47.477545+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:47.477545+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/14/downstream/0
+      evidence_path: /pathophysiology/14/downstream/0/evidence/0
+      reference: PMID:28992466
+  03e80dbe33a989718ca87b349363d5d999f49ffe0995543c793275381edaf230:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Coronary Artery Calcification
+        description: Most adults with heterozygous FH and no known coronary disease have coronary artery
+          calcium on CT.
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Coronary artery calcification
+          term:
+            id: HP:0001717
+            label: Coronary artery calcification
+      selected_evidence:
+        snippet: Overall, 423 (42%) had CAC=0, 329 (33%) had CAC 1-100, 160 (16%) had CAC 101-400, and
+          99 (10%) had CAC >400.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/18
+      evidence_path: /phenotypes/18/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:38125206
+      reference_title: 'Age- and sex-based heterogeneity in coronary artery plaque presence and burden
+        in familial hypercholesterolemia: A multi-national study.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: In 1,011 heterozygous FH patients without coronary disease pooled from six cohorts,
+        58% had a coronary calcium score above zero.
+    first_seen_at: '2026-12-21T20:41:49.025820+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:49.025820+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:49.025820+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/18
+      evidence_path: /phenotypes/18/evidence/0
+      reference: PMID:38125206
+  5547e3ecfd3339dca8511d59258991e00c80bc4aafa787629a4fbc41f8e66965:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Aortic Valve Calcification
+        description: Aortic valve calcification on CT is about twice as common as in controls and far
+          more common than stenosis.
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Aortic valve calcification
+          term:
+            id: HP:0004380
+            label: Aortic valve calcification
+      selected_evidence:
+        snippet: 'The prevalence (%) and AoVC-score (median, IQR) were higher in he-FH patients than in
+          controls: 41%, 51 (9-117); and 21%, 21 (3-49) (p < 0.001 and p = 0.007).'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/19
+      evidence_path: /phenotypes/19/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:26700830
+      reference_title: 'Increased Aortic Valve Calcification in Familial Hypercholesterolemia: Prevalence,
+        Extent, and Associated Risk Factors.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: In 145 asymptomatic heterozygous FH patients, 41% had aortic valve calcification against
+        21% of controls.
+    first_seen_at: '2026-12-21T20:41:49.025437+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:49.025437+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:49.025437+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/19
+      evidence_path: /phenotypes/19/evidence/0
+      reference: PMID:26700830
+  6481ff13fc9bbd231e42c5e60c80398d5a30d1ebdd2455b417134cd5310fb6a0:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Aortic Valve Calcification
+        description: Aortic valve calcification on CT is about twice as common as in controls and far
+          more common than stenosis.
+        frequency: FREQUENT
+        phenotype_term:
+          preferred_term: Aortic valve calcification
+          term:
+            id: HP:0004380
+            label: Aortic valve calcification
+      selected_evidence:
+        snippet: Aortic valve calcification was present in 38.2% of patients, including three with extensive
+          AVC (>400 Agatston units).
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/19
+      evidence_path: /phenotypes/19/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:25487646
+      reference_title: Lipoprotein(a) levels are associated with aortic valve calcification in asymptomatic
+        patients with familial hypercholesterolaemia.
+      evidence_source: HUMAN_CLINICAL
+      explanation: In 129 asymptomatic statin-treated heterozygous FH patients, 38.2% had aortic valve
+        calcification.
+    first_seen_at: '2026-12-21T20:41:49.026542+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:49.026542+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:49.026542+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/19
+      evidence_path: /phenotypes/19/evidence/1
+      reference: PMID:25487646
+  3a264cfbc338d5d179f828361633a756c0cbf67b3a4cda1b85fcf60ddce4bc70:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Heart Failure
+        description: Heart failure hospitalisation is about twice as common as expected, mostly after
+          coronary disease. The registry gives counts over a short follow-up, not a prevalence, so no
+          frequency band is given.
+        phenotype_term:
+          preferred_term: Congestive heart failure
+          term:
+            id: HP:0001635
+            label: Congestive heart failure
+      selected_evidence:
+        snippet: Overall, the expected number of FH patients with HF was 27.7 and the observed number
+          of cases was 54 (SIR (95% CI) 2.0 (1.5-2.6)).
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/20
+      evidence_path: /phenotypes/20/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:28992466
+      reference_title: Increased risk of heart failure and atrial fibrillation in heterozygous familial
+        hypercholesterolemia.
+      evidence_source: HUMAN_CLINICAL
+      explanation: In 4,273 genotyped FH patients in the Norwegian registry, heart failure was twice as
+        common as expected.
+    first_seen_at: '2026-12-21T20:41:49.540200+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:49.540200+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:49.540200+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/20
+      evidence_path: /phenotypes/20/evidence/0
+      reference: PMID:28992466
+  bf84bec7d9a6ed451bb7b1dd17c959e64f0afc3830550b251ca7826c1b0de168:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Heart Failure
+        description: Heart failure hospitalisation is about twice as common as expected, mostly after
+          coronary disease. The registry gives counts over a short follow-up, not a prevalence, so no
+          frequency band is given.
+        phenotype_term:
+          preferred_term: Congestive heart failure
+          term:
+            id: HP:0001635
+            label: Congestive heart failure
+      selected_evidence:
+        snippet: Among FH patients with an incident event of HF, nearly 90% had a previous diagnosis of
+          CAD, and nearly 40% had suffered from a myocardial infarction.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/20
+      evidence_path: /phenotypes/20/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:28992466
+      reference_title: Increased risk of heart failure and atrial fibrillation in heterozygous familial
+        hypercholesterolemia.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Most heart failure in FH follows coronary artery disease.
+    first_seen_at: '2026-12-21T20:41:51.082080+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:51.082080+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:51.082080+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/20
+      evidence_path: /phenotypes/20/evidence/1
+      reference: PMID:28992466
+  7eb9d3130ee48cf35e3e398791630fe72b6ec7892a9837030903be1eeb3b1058:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Atrial Fibrillation
+        description: Atrial fibrillation hospitalisation is about twice as common as expected. The registry
+          gives counts over a short follow-up, not a prevalence, so no frequency band is given.
+        phenotype_term:
+          preferred_term: Atrial fibrillation
+          term:
+            id: HP:0005110
+            label: Atrial fibrillation
+      selected_evidence:
+        snippet: The total expected number of FH patients with AF was 39.4 while the observed number of
+          cases was 77 (SIR 2.0 (1.6-2.4)).
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/21
+      evidence_path: /phenotypes/21/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:28992466
+      reference_title: Increased risk of heart failure and atrial fibrillation in heterozygous familial
+        hypercholesterolemia.
+      evidence_source: HUMAN_CLINICAL
+      explanation: In 4,273 genotyped FH patients in the Norwegian registry, atrial fibrillation was twice
+        as common as expected.
+    first_seen_at: '2026-12-21T20:41:51.082861+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:51.082861+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:51.082861+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/21
+      evidence_path: /phenotypes/21/evidence/0
+      reference: PMID:28992466
+  b570534cb71448d9fa7b0de0818ae6579ff8477d86ad13f76ce97e99e37cbb7d:
+    claim:
+      about:
+        disease:
+          name: Familial Hypercholesterolemia
+          disease_term:
+            preferred_term: Familial Hypercholesterolemia
+            term:
+              id: MONDO:0005439
+              label: familial hypercholesterolemia
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Carotid Artery Stenosis
+        description: Carotid stenosis is reported, but studies range from under 1% to about a quarter
+          of patients and certainty is very low, so no frequency band is given.
+        phenotype_term:
+          preferred_term: Carotid artery stenosis
+          term:
+            id: HP:0100546
+            label: Carotid artery stenosis
+      selected_evidence:
+        snippet: 'For the analysis of carotid stenosis prevalence, four studies comprising 704 participants
+          were included; however, the available data were less consistent, yielding a pooled prevalence
+          of 9% (95% CI: 0-40%).'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/22
+      evidence_path: /phenotypes/22/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:41464579
+      reference_title: 'Prevalence of Carotid Atherosclerotic Plaques and Stenosis in Adults with Familial
+        Hypercholesterolemia Needs Reappraisal: Systematic Review and Meta-Analysis.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: A meta-analysis of four studies (704 participants) gives a pooled carotid stenosis
+        prevalence of 9% with wide uncertainty.
+    first_seen_at: '2026-12-21T20:41:51.083491+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:41:51.083491+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:41:51.083491+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/22
+      evidence_path: /phenotypes/22/evidence/0
+      reference: PMID:41464579
 assessments:
   acd9bb8692795dcc49961afb9d3d5ef40de62ca07cb7381006b8e97de6091da7:
     input_sha256: 4d878b57b75298b8e8f2b3675f860f454010988b639bdf48169c330f5039074f
@@ -26912,3 +27564,872 @@ assessments:
       request_sha256s:
       - dd198d9464c015323aa9ed522fb35c7dd6b495f77bb5adb9eb6dc463ef8cec90
       - 6cf124ff86fb7be30751a893bed8154713dfb8dfbaa439a21bd2c4ad3a0bc8b7
+  3ae8d61b8bd9838bb05188b97bf16bdc39ff03eabd9dddb8202a8683ebd1e599:
+    input_sha256: 0affb2cb9104a292896e1b0c85559516eb8b09ee07518f5d6f212a1d8419b945
+    configuration_sha256: 4191b4e0306e9a5bc277f29c74bf81a104400c11464ed8ae7e272245835187b8
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:45.220974+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.02
+            PARTIAL: 0.48
+          confidence: 0.25
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.36
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/definition_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.06
+            PARTIAL: 0.12
+          confidence: 0.73
+        /assertion/derivation_basis:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.02
+            PARTIAL: 0.15
+          confidence: 0.74
+        /assertion/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.67
+            PARTIAL: 0.3
+          confidence: 0.5
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.02
+            PARTIAL: 0.47
+          confidence: 0.26
+        /assertion/scope:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.17
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/validation_status/status:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.54
+            PARTIAL: 0.43
+          confidence: 0.31
+        /assertion/validation_status/rationale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.74
+            PARTIAL: 0.24
+          confidence: 0.61
+        /assertion/criteria_sets/0/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.34
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/criteria_sets/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.28
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/criteria_sets/0/inclusion_criteria/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.32
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/criteria_sets/0/inclusion_criteria/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.3
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/criteria_sets/0/inclusion_criteria/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.64
+            PARTIAL: 0.29
+          confidence: 0.46
+        /assertion/criteria_sets/0/inclusion_criteria/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.55
+            PARTIAL: 0.34
+          confidence: 0.33
+        /assertion/criteria_sets/0/exclusion_criteria/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.64
+            PARTIAL: 0.32
+          confidence: 0.46
+        /assertion/criteria_sets/0/exclusion_criteria/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.76
+            PARTIAL: 0.22
+          confidence: 0.64
+        /assertion/criteria_sets/1/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.01
+            PARTIAL: 0.03
+          confidence: 0.94
+        /assertion/criteria_sets/1/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/criteria_sets/1/inclusion_criteria/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.07
+            PARTIAL: 0.45
+          confidence: 0.22
+        /assertion/criteria_sets/1/inclusion_criteria/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.13
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/criteria_sets/1/inclusion_criteria/1/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.09
+            PARTIAL: 0.44
+          confidence: 0.2
+        /assertion/criteria_sets/1/inclusion_criteria/1/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.17
+            PARTIAL: 0.4
+          confidence: 0.14
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.51
+            PARTIAL: 0.37
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 25331
+        output_tokens: 1325
+      elapsed_seconds: 0.2956
+      request_sha256: 663f5c04aeab5ff1484672bc3b112a309db24201b85262d5b310891f5fa2c215
+      request_sha256s:
+      - 663f5c04aeab5ff1484672bc3b112a309db24201b85262d5b310891f5fa2c215
+  8419b3f2d38e7876c829b7856af9b4d5f88a6009dfae951faa262fa39e43944b:
+    input_sha256: 25b678144a7ad34b92afa3fcd55565b7927e72cfb61b2762180d4d6c291dce8b
+    configuration_sha256: 3208f2d76312af3ebeb0abb62e8b98a152dfd75bd3d89efb226033347c68b557
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:46.917345+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.02
+            PARTIAL: 0.08
+          confidence: 0.85
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.04
+            PARTIAL: 0.2
+          confidence: 0.64
+        /assertion/status:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.01
+            PARTIAL: 0.05
+          confidence: 0.91
+        /assertion/rationale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.06
+            PARTIAL: 0.19
+          confidence: 0.62
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.13
+            PARTIAL: 0.2
+          confidence: 0.5
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5656
+        output_tokens: 219
+      elapsed_seconds: 0.1888
+      request_sha256: ab7d46bb72aeebd5cd5fc02b52d72dd57545806ff21dfc15f4565b4f7fa1dbb5
+      request_sha256s:
+      - ab7d46bb72aeebd5cd5fc02b52d72dd57545806ff21dfc15f4565b4f7fa1dbb5
+  3f05e644cce4c7c63c260ced06bf5efe840ea7854b0a8071c710ee8279f22260:
+    input_sha256: df6f2e92b7c2c4297476d9593baaf602c566d74c093e840cd329661cb4f8f41f
+    configuration_sha256: 3208f2d76312af3ebeb0abb62e8b98a152dfd75bd3d89efb226033347c68b557
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:46.919655+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.13
+            PARTIAL: 0.43
+          confidence: 0.16
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.09
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/status:
+          label: MATCH
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.15
+            PARTIAL: 0.39
+          confidence: 0.19
+        /assertion/rationale:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.27
+            PARTIAL: 0.52
+          confidence: 0.28
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.18
+            PARTIAL: 0.35
+          confidence: 0.2
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5662
+        output_tokens: 221
+      elapsed_seconds: 0.2226
+      request_sha256: 264930b3c1f7a86893aa945f2c329d50bdab7ef2d392204032da8e21a2d980f8
+      request_sha256s:
+      - 264930b3c1f7a86893aa945f2c329d50bdab7ef2d392204032da8e21a2d980f8
+  fe3489536dbc495598e74810930723d1d53c406bc3fa3e8043646db11efc3b4b:
+    input_sha256: 990d89f1839c4ecd1095be13809a8e97302e690fe8b41af6300a426f5b0cf484
+    configuration_sha256: 3109916a89fe0bf38796f6337ba4035996815505c81fc0569f3d1b4557de90a4
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:46.919808+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.06
+            PARTIAL: 0.52
+          confidence: 0.28
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.05
+            PARTIAL: 0.33
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.14
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/inclusion_criteria/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.17
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/inclusion_criteria/0/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.33
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/inclusion_criteria/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.54
+            PARTIAL: 0.38
+          confidence: 0.31
+        /assertion/inclusion_criteria/1/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.66
+            PARTIAL: 0.31
+          confidence: 0.49
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.1
+            PARTIAL: 0.46
+          confidence: 0.19
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9607
+        output_tokens: 444
+      elapsed_seconds: 0.2378
+      request_sha256: 2b4a042505016e28ba0aae19e0845fb03f0c84ad64ba9caecf008fb2a46021ad
+      request_sha256s:
+      - 2b4a042505016e28ba0aae19e0845fb03f0c84ad64ba9caecf008fb2a46021ad
+  fd814f8014e22cf2bdf6f35ea02b8ff7c8ca15538ad47f3728692919ea1ce713:
+    input_sha256: b66a736a02470e01b99e0706cc2aa8f62131a77ea2b24d49ad07e137d24f3a86
+    configuration_sha256: 2ea8b4e53ab22f45281fe984f84b65b6a73b42c1243cb0d092b35352cc05b436
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:47.477545+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.04
+            PARTIAL: 0.31
+          confidence: 0.48
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.98
+            MISMATCH: 0.01
+            PARTIAL: 0.01
+          confidence: 0.97
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.04
+            PARTIAL: 0.13
+          confidence: 0.74
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.02
+            PARTIAL: 0.29
+          confidence: 0.53
+        /assertion/causal_link_type:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.03
+            PARTIAL: 0.2
+          confidence: 0.66
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.25
+            PARTIAL: 0.3
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6385
+        output_tokens: 268
+      elapsed_seconds: 0.1719
+      request_sha256: 4b67a291dae1eb2467f3f57f7b898cd29da9f582b80369e87fa30c2fdc810890
+      request_sha256s:
+      - 4b67a291dae1eb2467f3f57f7b898cd29da9f582b80369e87fa30c2fdc810890
+  b81c1144d1956eecf5715b16d8a5bdc69145e2b744ed4ee491bfdfbb92a2087d:
+    input_sha256: 03e80dbe33a989718ca87b349363d5d999f49ffe0995543c793275381edaf230
+    configuration_sha256: 10c70640f1d1de6c7344d0d5fa02b54d7b6aef339741b0dcfcc51627e317abb5
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:49.025820+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.17
+            PARTIAL: 0.56
+          confidence: 0.34
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.13
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.06
+            PARTIAL: 0.28
+          confidence: 0.49
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.3
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/frequency:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.05
+            PARTIAL: 0.15
+          confidence: 0.7
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.05
+            PARTIAL: 0.27
+          confidence: 0.52
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.65
+            MISMATCH: 0.06
+            PARTIAL: 0.29
+          confidence: 0.48
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7326
+        output_tokens: 321
+      elapsed_seconds: 0.1801
+      request_sha256: 2e6cadf296b2d5c26c56818bcbe48d2c574d259bf1ef84d8d84762fd3c7b861d
+      request_sha256s:
+      - 2e6cadf296b2d5c26c56818bcbe48d2c574d259bf1ef84d8d84762fd3c7b861d
+  4324c985ba54e7f76232ea793c1ea25bd83eea55bf3d7c543139a3d141a8f6d2:
+    input_sha256: 5547e3ecfd3339dca8511d59258991e00c80bc4aafa787629a4fbc41f8e66965
+    configuration_sha256: 10c70640f1d1de6c7344d0d5fa02b54d7b6aef339741b0dcfcc51627e317abb5
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:49.025437+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.03
+            PARTIAL: 0.8
+          confidence: 0.7
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.0
+            PARTIAL: 0.06
+          confidence: 0.91
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.04
+            PARTIAL: 0.17
+          confidence: 0.68
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.1
+            PARTIAL: 0.8
+          confidence: 0.7
+        /assertion/frequency:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.02
+            PARTIAL: 0.19
+          confidence: 0.68
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.04
+            PARTIAL: 0.28
+          confidence: 0.52
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7335
+        output_tokens: 320
+      elapsed_seconds: 0.2023
+      request_sha256: cb051f0cd1e878bd479d6d1daad946042bb2faf667db95f3b51d687f03a270d2
+      request_sha256s:
+      - cb051f0cd1e878bd479d6d1daad946042bb2faf667db95f3b51d687f03a270d2
+  bf8a268ee49173854259df0e4f944926a8138ce1a6e4324377e28514e713587c:
+    input_sha256: 6481ff13fc9bbd231e42c5e60c80398d5a30d1ebdd2455b417134cd5310fb6a0
+    configuration_sha256: 10c70640f1d1de6c7344d0d5fa02b54d7b6aef339741b0dcfcc51627e317abb5
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:49.026542+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.07
+            PARTIAL: 0.89
+          confidence: 0.83
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.06
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.03
+            PARTIAL: 0.23
+          confidence: 0.61
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.29
+            PARTIAL: 0.7
+          confidence: 0.55
+        /assertion/frequency:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.02
+            PARTIAL: 0.24
+          confidence: 0.61
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.03
+            PARTIAL: 0.34
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7298
+        output_tokens: 321
+      elapsed_seconds: 0.201
+      request_sha256: a5ae41ca0e07adc28c839bd94c3bd3c423d16441f31c199b2d13d03d44954d96
+      request_sha256s:
+      - a5ae41ca0e07adc28c839bd94c3bd3c423d16441f31c199b2d13d03d44954d96
+  e5adede4c30fe065b32d049f64f1095de0e979accfcd4c6de1da71547f80be42:
+    input_sha256: 3a264cfbc338d5d179f828361633a756c0cbf67b3a4cda1b85fcf60ddce4bc70
+    configuration_sha256: 12096020dd289973e231cd474ee99938bc664f76c0040bd860db188368d31715
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:49.540200+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.04
+            PARTIAL: 0.35
+          confidence: 0.42
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.04
+            PARTIAL: 0.12
+          confidence: 0.76
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.13
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.04
+            PARTIAL: 0.18
+          confidence: 0.67
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.03
+            PARTIAL: 0.11
+          confidence: 0.79
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6290
+        output_tokens: 274
+      elapsed_seconds: 0.1759
+      request_sha256: 23edd7d0d9ec5e7535e97d4e41f1ca584d4be650fdb27e093d1127645cf7d091
+      request_sha256s:
+      - 23edd7d0d9ec5e7535e97d4e41f1ca584d4be650fdb27e093d1127645cf7d091
+  ff3fd439e8e3a284ec70efd9d483940449d9bfd0f58932b295123e17b4badb5a:
+    input_sha256: bf84bec7d9a6ed451bb7b1dd17c959e64f0afc3830550b251ca7826c1b0de168
+    configuration_sha256: 12096020dd289973e231cd474ee99938bc664f76c0040bd860db188368d31715
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:51.082080+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.13
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.05
+            PARTIAL: 0.27
+          confidence: 0.52
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.5
+            PARTIAL: 0.47
+          confidence: 0.25
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.06
+            PARTIAL: 0.31
+          confidence: 0.44
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.07
+            PARTIAL: 0.4
+          confidence: 0.3
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6282
+        output_tokens: 277
+      elapsed_seconds: 0.1754
+      request_sha256: da7e8c86edf85d69ea08d830a3ea4dcf5266b38e6cfa2a517385577004951f3d
+      request_sha256s:
+      - da7e8c86edf85d69ea08d830a3ea4dcf5266b38e6cfa2a517385577004951f3d
+  4aab0c94e80b1c3e8380731e4bcbfe2ae68ee9f462ee567ed82471a08e74b3cf:
+    input_sha256: 7eb9d3130ee48cf35e3e398791630fe72b6ec7892a9837030903be1eeb3b1058
+    configuration_sha256: 12096020dd289973e231cd474ee99938bc664f76c0040bd860db188368d31715
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:51.082861+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.03
+            PARTIAL: 0.2
+          confidence: 0.66
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.92
+            MISMATCH: 0.03
+            PARTIAL: 0.05
+          confidence: 0.88
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.17
+            PARTIAL: 0.39
+          confidence: 0.16
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.03
+            PARTIAL: 0.07
+          confidence: 0.85
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.04
+            PARTIAL: 0.08
+          confidence: 0.82
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6285
+        output_tokens: 273
+      elapsed_seconds: 0.2218
+      request_sha256: 9e14d63694d00e71d49b95c59be31752125a9f869d31053f0af25963c51094c9
+      request_sha256s:
+      - 9e14d63694d00e71d49b95c59be31752125a9f869d31053f0af25963c51094c9
+  5030f092ae35a1c0d7965029a4d0b460fcc4d51b5d4bd9a2db44f6602ea213e7:
+    input_sha256: b570534cb71448d9fa7b0de0818ae6579ff8477d86ad13f76ce97e99e37cbb7d
+    configuration_sha256: 12096020dd289973e231cd474ee99938bc664f76c0040bd860db188368d31715
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:41:51.083491+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.03
+            PARTIAL: 0.57
+          confidence: 0.35
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.09
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.03
+            PARTIAL: 0.27
+          confidence: 0.55
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.04
+            PARTIAL: 0.43
+          confidence: 0.3
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.02
+            PARTIAL: 0.32
+          confidence: 0.49
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.02
+            PARTIAL: 0.37
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6296
+        output_tokens: 275
+      elapsed_seconds: 0.2314
+      request_sha256: 20f2139ae073c2324d3b8afd4174ab9b461e0a24d4e47818c29ac26e78eac7c0
+      request_sha256s:
+      - 20f2139ae073c2324d3b8afd4174ab9b461e0a24d4e47818c29ac26e78eac7c0

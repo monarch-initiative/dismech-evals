@@ -6407,6 +6407,49 @@ inputs:
     - assertion_path: /discussions/2
       evidence_path: /discussions/2/evidence/2
       reference: PMID:37016333
+  c240eb57b0f9c34ac35a9bd9e1f2f2b3a82e170c7087b3a3b50003990fab8588:
+    claim:
+      about:
+        disease:
+          name: White-Sutton Syndrome
+          disease_term:
+            preferred_term: White-Sutton syndrome
+            term:
+              id: MONDO:0014606
+              label: intellectual disability-microcephaly-strabismus-behavioral abnormalities syndrome
+        context: []
+      assertion_type: Diagnosis
+      assertion:
+        name: DNA Methylation Episignature Testing
+        description: A peripheral-blood DNA methylation episignature distinguishes POGZ-related White-Sutton
+          syndrome from controls and from other neurodevelopmental episignature disorders in one published
+          cohort. The authors used it as a classifier to flag variants of uncertain significance. The
+          signature was derived from 13 confirmed cases and validated in 4 more, so its sensitivity and
+          specificity in routine diagnostic use are not yet established.
+      selected_evidence:
+        snippet: We identified a novel and robust episignature in WHSUS caused by POGZ haploinsufficiency.
+        supports: SUPPORT
+    origin:
+      assertion_path: /diagnosis/1
+      evidence_path: /diagnosis/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:43032515
+      reference_title: DNA methylation episignature for White-Sutton syndrome due to POGZ variants.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Reports the episignature as the study's principal finding in a clinical cohort of patients
+        with POGZ haploinsufficiency, supporting its existence as a diagnostic biomarker.
+    first_seen_at: '2026-12-21T21:01:48.193584+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T21:01:48.193584+00:00'
+    active: true
+    active_as_of: '2026-12-21T21:01:48.193584+00:00'
+    occurrences:
+    - assertion_path: /diagnosis/1
+      evidence_path: /diagnosis/1/evidence/0
+      reference: PMID:43032515
 assessments:
   7011fb69031c9fd21ef772f90c603cc8828617bf94d6d57130b089fab6e13074:
     input_sha256: 271ba4945c327abf3009194b26249c428cbc245ae689e06c22c3b0a700a2e7df
@@ -15850,3 +15893,48 @@ assessments:
       request_sha256: 06e4f98cce0b3b10efb8d671635a1ff119077ad4a8579f08d234c772a0de5828
       request_sha256s:
       - 06e4f98cce0b3b10efb8d671635a1ff119077ad4a8579f08d234c772a0de5828
+  e741e3dc061dcc2f2f1e638f034c5d2dfac94e00caf14ccb7516e82e5a1b9ab0:
+    input_sha256: c240eb57b0f9c34ac35a9bd9e1f2f2b3a82e170c7087b3a3b50003990fab8588
+    configuration_sha256: 48ab5aed60d0443f75d87e86f662448c781c96f389bcd4638ca76c8403a67016
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T21:01:48.193584+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.03
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.21
+            PARTIAL: 0.28
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.07
+            PARTIAL: 0.81
+          confidence: 0.72
+      model: jev-1.13.0
+      usage:
+        input_tokens: 4338
+        output_tokens: 177
+      elapsed_seconds: 0.109
+      request_sha256: a2b0c0ed54683d3aaad11cd9b83bb6837e0d0969ee0340135753226da89ef02d
+      request_sha256s:
+      - a2b0c0ed54683d3aaad11cd9b83bb6837e0d0969ee0340135753226da89ef02d

@@ -2669,6 +2669,251 @@ inputs:
     - assertion_path: /progression/2
       evidence_path: /progression/2/evidence/0
       reference: PMID:31672862
+  51e53a7c55c215e89ae491520cec5088883d48cdac2f7b143609dbe55f90fde9:
+    claim:
+      about:
+        disease:
+          name: Measles
+          disease_term:
+            preferred_term: measles
+            term:
+              id: MONDO:0004619
+              label: measles
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: Nectin-4-mediated epithelial spread and transmission
+            description: 'Infected immune cells transfer virus to the basolateral nectin-4 (PVRL4) receptor
+              on respiratory epithelial cells. Progeny virus is released apically into the airway lumen,
+              enabling the intense respiratory shedding and airborne transmission that make measles extraordinarily
+              contagious.
+
+              '
+            cell_types:
+            - preferred_term: Respiratory tract epithelial cell
+              term:
+                id: CL:0002368
+                label: respiratory tract epithelial cell
+            locations:
+            - preferred_term: Respiratory airway
+              term:
+                id: UBERON:0001005
+                label: respiratory airway
+            biological_processes:
+            - preferred_term: Fusion of virus membrane with host plasma membrane
+              modifier: INCREASED
+              term:
+                id: GO:0019064
+                label: fusion of virus membrane with host plasma membrane
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Cough
+        description: Measles-associated damage to the respiratory tract epithelium is proposed to cause
+          coughing.
+      selected_evidence:
+        snippet: Coughing, potentially caused by measles-associated damage to the respiratory tract epithelium
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:30470742
+      reference_title: Studies into the mechanism of measles-associated immune suppression during a measles
+        outbreak in the Netherlands.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The authors attribute cough to epithelial damage, stated as a possibility rather than
+        an established mechanism.
+    first_seen_at: '2026-12-21T21:20:28.437796+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T21:20:28.437796+00:00'
+    active: true
+    active_as_of: '2026-12-21T21:20:28.437796+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      reference: PMID:30470742
+  f00b7f0e8e77a63878e493255ce402837504f6b1716a6c91aef88fc4397e4e92:
+    claim:
+      about:
+        disease:
+          name: Measles
+          disease_term:
+            preferred_term: measles
+            term:
+              id: MONDO:0004619
+              label: measles
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        name: Subacute sclerosing panencephalitis
+        description: 'A rare, uniformly fatal late complication in which measles virus persists in the
+          central nervous system and, after a latency of years, causes a progressive neurodegenerative
+          panencephalitis.
+
+          '
+        phenotype_term:
+          preferred_term: subacute sclerosing panencephalitis (SSPE)
+          term:
+            id: HP:0033993
+            label: Viral encephalitis
+        notes: No HP term exists for subacute sclerosing panencephalitis specifically; HP:0033993 Viral
+          encephalitis is used as the closest broader concept (persistent measles virus CNS infection),
+          with `preferred_term` capturing the specific syndrome name. A deep-research artifact asserted
+          HP:0002535 as a dedicated SSPE term; confirmed via `runoak -i sqlite:obo:hp info HP:0002535`
+          that no such term exists in HPO, so that claim was a hallucination and was not used. The complication
+          itself is curated as its own entry, Subacute_Sclerosing_Panencephalitis.yaml; this phenotype
+          records that measles can lead to it.
+      selected_evidence:
+        snippet: Measles virus (MeV) may persist in the brain, causing fatal neurodegenerative diseases,
+          subacute sclerosing panencephalitis, and measles inclusion-body encephalitis.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/8
+      evidence_path: /phenotypes/8/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:30220445
+      reference_title: New Insights into Measles Virus Brain Infections.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes CNS persistence of measles virus as the basis of the rare, fatal late complication
+        SSPE.
+    first_seen_at: '2026-12-21T21:20:28.948439+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T21:20:28.948439+00:00'
+    active: true
+    active_as_of: '2026-12-21T21:20:28.948439+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/8
+      evidence_path: /phenotypes/8/evidence/0
+      reference: PMID:30220445
+  156dfc79afd5cc267b0bbc095f57703c1b178a4999abf5d93221147cfbb6c74d:
+    claim:
+      about:
+        disease:
+          name: Measles
+          disease_term:
+            preferred_term: measles
+            term:
+              id: MONDO:0004619
+              label: measles
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Subacute sclerosing panencephalitis (SSPE)
+        description: 'In a small fraction of cases, measles virus persists in the central nervous system
+          and, after a latency of years, produces a progressive, uniformly fatal neurodegenerative panencephalitis.
+          Persistence is driven by mutations in the viral fusion (F) protein ectodomain that render it
+          hyperfusogenic, enabling cell-to-cell spread in neurons that lack the canonical measles receptors.
+
+          '
+        cell_types:
+        - preferred_term: Neuron
+          term:
+            id: CL:0000540
+            label: neuron
+        locations:
+        - preferred_term: Brain
+          term:
+            id: UBERON:0000955
+            label: brain
+        notes: 'This node is the measles-side handoff: it records that the virus persists in the central
+          nervous system of a small fraction of patients. The disease that persistence produces is a separate
+          clinical entity, with its own latency, diagnosis, staging and management, and is curated in
+          full in Subacute_Sclerosing_Panencephalitis.yaml, where the matrix and fusion protein changes
+          behind receptor-independent spread are modelled as their own pathophysiology nodes.'
+      selected_evidence:
+        snippet: These changes destabilize the prefusion form of the F protein and render it hyperfusogenic,
+          which in turn allows the virus to propagate in neurons.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/5
+      evidence_path: /pathophysiology/5/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:30220445
+      reference_title: New Insights into Measles Virus Brain Infections.
+      evidence_source: IN_VITRO
+      explanation: Structural/mechanistic evidence that hyperfusogenic F-protein mutations enable neuronal
+        spread underlying SSPE.
+    first_seen_at: '2026-12-21T21:20:28.942446+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T21:20:28.942446+00:00'
+    active: true
+    active_as_of: '2026-12-21T21:20:28.942446+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/5
+      evidence_path: /pathophysiology/5/evidence/1
+      reference: PMID:30220445
+  ae07403d038676b4f515bb375058dd7a590ef9d9844fcb310bb77a02693b10e1:
+    claim:
+      about:
+        disease:
+          name: Measles
+          disease_term:
+            preferred_term: measles
+            term:
+              id: MONDO:0004619
+              label: measles
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Subacute sclerosing panencephalitis (SSPE)
+        description: 'In a small fraction of cases, measles virus persists in the central nervous system
+          and, after a latency of years, produces a progressive, uniformly fatal neurodegenerative panencephalitis.
+          Persistence is driven by mutations in the viral fusion (F) protein ectodomain that render it
+          hyperfusogenic, enabling cell-to-cell spread in neurons that lack the canonical measles receptors.
+
+          '
+        cell_types:
+        - preferred_term: Neuron
+          term:
+            id: CL:0000540
+            label: neuron
+        locations:
+        - preferred_term: Brain
+          term:
+            id: UBERON:0000955
+            label: brain
+        notes: 'This node is the measles-side handoff: it records that the virus persists in the central
+          nervous system of a small fraction of patients. The disease that persistence produces is a separate
+          clinical entity, with its own latency, diagnosis, staging and management, and is curated in
+          full in Subacute_Sclerosing_Panencephalitis.yaml, where the matrix and fusion protein changes
+          behind receptor-independent spread are modelled as their own pathophysiology nodes.'
+      selected_evidence:
+        snippet: Measles virus (MeV) may persist in the brain, causing fatal neurodegenerative diseases,
+          subacute sclerosing panencephalitis, and measles inclusion-body encephalitis.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/5
+      evidence_path: /pathophysiology/5/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:30220445
+      reference_title: New Insights into Measles Virus Brain Infections.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes CNS persistence of measles virus as the basis of SSPE and measles inclusion-body
+        encephalitis.
+    first_seen_at: '2026-12-21T21:20:28.942078+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T21:20:28.942078+00:00'
+    active: true
+    active_as_of: '2026-12-21T21:20:28.942078+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/5
+      evidence_path: /pathophysiology/5/evidence/0
+      reference: PMID:30220445
 assessments:
   2004be1d478fdbcb45feedddc8b38861725cbefff62bdbacd18a32f36a6c712f:
     input_sha256: 1e7d226b6b9038a1f51315897d5c664047bf29a141e9f5df94ed13b1b2b43d6a
@@ -6103,3 +6348,281 @@ assessments:
       request_sha256: f0f3c90ede0e94a50c10256cd0cde1c2be45ee688bd96a6bb4ae979d249063b5
       request_sha256s:
       - f0f3c90ede0e94a50c10256cd0cde1c2be45ee688bd96a6bb4ae979d249063b5
+  145d66af8abd293483ffdf0abc9abf304fbea44fb7ad58ba532c45b7a2c1d531:
+    input_sha256: 51e53a7c55c215e89ae491520cec5088883d48cdac2f7b143609dbe55f90fde9
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T21:20:28.437796+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.03
+            PARTIAL: 0.31
+          confidence: 0.49
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.04
+            PARTIAL: 0.18
+          confidence: 0.67
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.02
+            PARTIAL: 0.27
+          confidence: 0.56
+        /about/context/0/value:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.42
+            PARTIAL: 0.27
+          confidence: 0.13
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5534
+        output_tokens: 224
+      elapsed_seconds: 0.1892
+      request_sha256: c9ce78f7b4fae456fe0ae8cea4f422c36a794ead42902f9ba732879bd28658a5
+      request_sha256s:
+      - c9ce78f7b4fae456fe0ae8cea4f422c36a794ead42902f9ba732879bd28658a5
+  e245673489dc615872903e4689fd3d34b552c6e702ecc361b7f29bb7cb3d9c2b:
+    input_sha256: f00b7f0e8e77a63878e493255ce402837504f6b1716a6c91aef88fc4397e4e92
+    configuration_sha256: cc311af86adb894013801416fc6f8f32ae21e97b4937cecf0fb3d98c21e6acdb
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T21:20:28.948439+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.03
+            PARTIAL: 0.17
+          confidence: 0.7
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 1.0
+            MISMATCH: 0.0
+            PARTIAL: 0.0
+          confidence: 1.0
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.97
+            MISMATCH: 0.01
+            PARTIAL: 0.02
+          confidence: 0.96
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.02
+            PARTIAL: 0.24
+          confidence: 0.61
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.9
+            MISMATCH: 0.04
+            PARTIAL: 0.06
+          confidence: 0.85
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.24
+            PARTIAL: 0.35
+          confidence: 0.11
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.35
+            PARTIAL: 0.32
+          confidence: 0.02
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7383
+        output_tokens: 320
+      elapsed_seconds: 0.2035
+      request_sha256: d41eae97e0eb64c583cd515ae63e1c98466f4f5b87e0bb62d75a2880d7e0d15a
+      request_sha256s:
+      - d41eae97e0eb64c583cd515ae63e1c98466f4f5b87e0bb62d75a2880d7e0d15a
+  e64abdc807613091f137fbaefb618ea7863ec977611bb0f4d2c1b1619a3501af:
+    input_sha256: 156dfc79afd5cc267b0bbc095f57703c1b178a4999abf5d93221147cfbb6c74d
+    configuration_sha256: 95cea0d5d466342c8c04eef734e51c83ea899cebe84e1e063aae08ccabb67248
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T21:20:28.942446+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.16
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.12
+            PARTIAL: 0.13
+          confidence: 0.62
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.56
+            PARTIAL: 0.3
+          confidence: 0.34
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.05
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/cell_types/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.02
+            PARTIAL: 0.09
+          confidence: 0.83
+        /assertion/cell_types/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.02
+            PARTIAL: 0.1
+          confidence: 0.82
+        /assertion/locations/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.37
+            MISMATCH: 0.2
+            PARTIAL: 0.43
+          confidence: 0.14
+        /assertion/locations/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.26
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.74
+            PARTIAL: 0.21
+          confidence: 0.61
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9325
+        output_tokens: 429
+      elapsed_seconds: 0.2091
+      request_sha256: 2f1f4bca2a913786457ef0a33a171f625a8288aa08d2c2786d2a2571f09ee5dd
+      request_sha256s:
+      - 2f1f4bca2a913786457ef0a33a171f625a8288aa08d2c2786d2a2571f09ee5dd
+  7bf7bbb1fd5dfbee6b96fce22d9424d56b325f175037ccbb1d3231005535ce0c:
+    input_sha256: ae07403d038676b4f515bb375058dd7a590ef9d9844fcb310bb77a02693b10e1
+    configuration_sha256: 95cea0d5d466342c8c04eef734e51c83ea899cebe84e1e063aae08ccabb67248
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T21:20:28.942078+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.08
+            PARTIAL: 0.8
+          confidence: 0.7
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.03
+            PARTIAL: 0.02
+          confidence: 0.92
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.08
+            PARTIAL: 0.1
+          confidence: 0.73
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.08
+            PARTIAL: 0.82
+          confidence: 0.73
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.13
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.33
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/locations/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.02
+            PARTIAL: 0.18
+          confidence: 0.7
+        /assertion/locations/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.02
+            PARTIAL: 0.18
+          confidence: 0.7
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.14
+            PARTIAL: 0.35
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9334
+        output_tokens: 423
+      elapsed_seconds: 0.2078
+      request_sha256: f7bfd0d6596d0764e3c17ed908a14023fe0c648a3097878e58c3a60ee05b75f4
+      request_sha256s:
+      - f7bfd0d6596d0764e3c17ed908a14023fe0c648a3097878e58c3a60ee05b75f4

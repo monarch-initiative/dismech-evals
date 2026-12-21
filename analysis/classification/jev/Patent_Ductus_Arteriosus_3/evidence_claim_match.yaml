@@ -4887,6 +4887,49 @@ inputs:
     - assertion_path: /discussions/0
       evidence_path: /discussions/0/evidence/1
       reference: PMID:36749647
+  c6dd87b9ade67cdd9793b9cda36e953299e1686d1bcb2e6a38c1377ba9934882:
+    claim:
+      about:
+        disease:
+          name: Patent Ductus Arteriosus 3
+          disease_term:
+            preferred_term: patent ductus arteriosus 3
+            term:
+              id: MONDO:0024266
+              label: patent ductus arteriosus 3
+        context: []
+      assertion_type: DifferentialDiagnosis
+      assertion:
+        name: Patent ductus arteriosus 2
+        description: The TFAP2B-related nonsyndromic form, also dominant and also isolated; the causal
+          gene distinguishes them.
+        distinguishing_features:
+        - TFAP2B rather than PRDM6 variant
+        - No coarctation of the aorta reported
+      selected_evidence:
+        snippet: The TFAP2B mutations may be associated with isolated nonsyndromic, hereditary PDA in
+          Chinese families.
+        supports: SUPPORT
+    origin:
+      assertion_path: /differential_diagnoses/1
+      evidence_path: /differential_diagnoses/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:21643846
+      reference_title: Familial nonsyndromic patent ductus arteriosus caused by mutations in TFAP2B.
+      evidence_source: HUMAN_CLINICAL
+      explanation: A second gene for isolated nonsyndromic PDA.
+    first_seen_at: '2026-12-21T20:15:46.304191+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:15:46.304191+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:15:46.304191+00:00'
+    occurrences:
+    - assertion_path: /differential_diagnoses/1
+      evidence_path: /differential_diagnoses/1/evidence/0
+      reference: PMID:21643846
 assessments:
   d3ceeb9ec7db5a77c6324330c80770cf6117018906a2e106f999b0fc7214cb38:
     input_sha256: f862ca3cdf81a5b237487b1be1a2752cc6b16b03f4e5c98692ddd7e34404cf6b
@@ -12300,3 +12343,55 @@ assessments:
       request_sha256: 3a37e4e5e46b7035a2efafe586fada520c2778154c03a92d0da84b74a4811b81
       request_sha256s:
       - 3a37e4e5e46b7035a2efafe586fada520c2778154c03a92d0da84b74a4811b81
+  d6d319c10c9951874fcaa246c1f7207cbb8e4be9ccacd9af0191de14a36c85bc:
+    input_sha256: c6dd87b9ade67cdd9793b9cda36e953299e1686d1bcb2e6a38c1377ba9934882
+    configuration_sha256: 01e9af62b71cde6c0944f2071d2d886f0670da9f49850aca9b583b7b6367f9b5
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:15:46.304191+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.6
+            PARTIAL: 0.33
+          confidence: 0.4
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.64
+            PARTIAL: 0.24
+          confidence: 0.46
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.51
+            PARTIAL: 0.21
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.2
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/distinguishing_features:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.38
+            PARTIAL: 0.54
+          confidence: 0.31
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5278
+        output_tokens: 234
+      elapsed_seconds: 0.1561
+      request_sha256: 5ba9f7db5319031deb085cbd0264662eea791edd952e3c217b9c09ab36d3caaa
+      request_sha256s:
+      - 5ba9f7db5319031deb085cbd0264662eea791edd952e3c217b9c09ab36d3caaa

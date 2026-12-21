@@ -23502,6 +23502,63 @@ inputs:
     - assertion_path: /discussions/1
       evidence_path: /discussions/1/evidence/1
       reference: DOI:10.1126/sciadv.adf4766
+  62390f06dd62e6c96c2af69bbf2540ac0e7981fb548eb74ebe021804cdd035de:
+    claim:
+      about:
+        disease:
+          name: Noonan Syndrome
+          disease_term:
+            preferred_term: Noonan syndrome
+            description: A RASopathy characterized by distinctive facial features, short stature, congenital
+              heart defects, and variable developmental delays.
+            term:
+              id: MONDO:0018997
+              label: Noonan syndrome
+        context: []
+      assertion_type: Subtype
+      assertion:
+        name: Noonan Syndrome with Multiple Lentigines
+        curated_in: Noonan_Syndrome_with_Multiple_Lentigines
+        subtype_term:
+          preferred_term: Noonan syndrome with multiple lentigines
+          term:
+            id: MONDO:0007893
+            label: Noonan syndrome with multiple lentigines
+        genes:
+        - preferred_term: PTPN11
+          term:
+            id: hgnc:9644
+            label: PTPN11
+        description: 'Formerly known as LEOPARD syndrome, characterized by lentigines and hypertrophic
+          cardiomyopathy. Curated as its own entry, which covers its three OMIM forms (PTPN11, RAF1, BRAF);
+          this row is a pointer to it. Only PTPN11 is bound here: the cohort cited below found PTPN11
+          variants in both of its lentigines cases, and RAF1 and BRAF, which MONDO also records against
+          MONDO:0007893, are not attested for this subtype by a source this entry cites.'
+      selected_evidence:
+        snippet: two with Noonan syndrome with multiple lentigines (both with variants in PTPN11)
+        supports: SUPPORT
+    origin:
+      assertion_path: /has_subtypes/14
+      evidence_path: /has_subtypes/14/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:41675685
+      reference_title: Genotype-Phenotype Analysis and New Clinical Findings in a Series of 24 Patients
+        Presenting with Noonan Syndrome and Related Disorders.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Confirms Noonan syndrome with multiple lentigines as a related and clinically relevant
+        subtype in modern RASopathy cohorts.
+    first_seen_at: '2026-12-21T20:15:16.879360+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:15:16.879360+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:15:16.879360+00:00'
+    occurrences:
+    - assertion_path: /has_subtypes/14
+      evidence_path: /has_subtypes/14/evidence/0
+      reference: PMID:41675685
 assessments:
   09854ec166a5e53a8a954b6c00c1b7e06bdb6072b5f8ee1934fc17432a51a53b:
     input_sha256: 7e6d6658ffa587c1f9f42326b915ef8ade3164912ab17c5dd75f0368eb055bf7
@@ -53280,3 +53337,83 @@ assessments:
       request_sha256: be8c5b13967b377974e53182b2235ea067ae5975afc4daaf531a65cc14f01980
       request_sha256s:
       - be8c5b13967b377974e53182b2235ea067ae5975afc4daaf531a65cc14f01980
+  e1fd8781c94d0ee38c184cb9496a75903db191f469e6c9353b56e9fd62badf15:
+    input_sha256: 62390f06dd62e6c96c2af69bbf2540ac0e7981fb548eb74ebe021804cdd035de
+    configuration_sha256: 19bacb9bd4a313606ae9a451fd5d5ac4d2bac4412e63b5f34dc67944ad616b25
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:15:16.879360+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.14
+            PARTIAL: 0.39
+          confidence: 0.2
+        /about/disease:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.45
+            PARTIAL: 0.24
+          confidence: 0.18
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.1
+            PARTIAL: 0.13
+          confidence: 0.66
+        /assertion/curated_in:
+          label: MATCH
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.29
+            PARTIAL: 0.29
+          confidence: 0.13
+        /assertion/subtype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.09
+            PARTIAL: 0.13
+          confidence: 0.67
+        /assertion/subtype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.13
+            PARTIAL: 0.13
+          confidence: 0.61
+        /assertion/genes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.03
+            PARTIAL: 0.08
+          confidence: 0.83
+        /assertion/genes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.05
+            PARTIAL: 0.13
+          confidence: 0.73
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.31
+            PARTIAL: 0.47
+          confidence: 0.2
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9314
+        output_tokens: 421
+      elapsed_seconds: 0.2354
+      request_sha256: 80660869beadb4a61231cac3770d0ba09550fcb428bd9db4f8d5f2f97d3ebb9a
+      request_sha256s:
+      - 80660869beadb4a61231cac3770d0ba09550fcb428bd9db4f8d5f2f97d3ebb9a

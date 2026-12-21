@@ -10012,6 +10012,64 @@ inputs:
     - assertion_path: /phenotypes/7
       evidence_path: /phenotypes/7/evidence/0
       reference: PMID:20378277
+  77ceb8eac79fb08894d625aa8c373ede0f59e927d5547f733744331e561e9608:
+    claim:
+      about:
+        disease:
+          name: Hepatitis B
+          disease_term:
+            preferred_term: hepatitis B virus infection
+            term:
+              id: MONDO:0005344
+              label: hepatitis B virus infection
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: HBV DNA Integration
+            conforms_to: viral_oncogenesis#Viral Genome Integration into Host DNA
+            description: Integration of viral dslDNA into host genome occurs at sites of DNA damage, driving
+              insertional mutagenesis, structural rearrangements, and activation of proto-oncogenes.
+            biological_processes:
+            - preferred_term: DNA integration
+              term:
+                id: GO:0015074
+                label: DNA integration
+            notes: Present in 85-90% of HBV-related hepatocellular carcinomas.
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hepatocellular Carcinoma
+        description: DNA integration drives oncogenesis through activation of TERT and other proto-oncogenes,
+          genomic instability, and structural rearrangements.
+      selected_evidence:
+        snippet: First, integration of viral enhancer nearby a cancer-driver gene may lead to a strong
+          overexpression of oncogenes. Second, we identified frequent chromosome rearrangements at HBV
+          integration sites leading to cancer-driver genes (TERT, TP53, MYC) alterations at distance.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:33563643
+      reference_title: Hepatitis B virus integrations promote local and distant oncogenic driver alterations
+        in hepatocellular carcinoma.
+      evidence_source: HUMAN_CLINICAL
+      quote_role: PRIMARY_RESULT
+      explanation: Viral capture sequencing of 177 HBV-related hepatocellular carcinomas reports both
+        routes this edge asserts, naming TERT among the driver genes altered at integration sites.
+    first_seen_at: '2026-12-21T20:34:24.383824+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:34:24.383824+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:34:24.383824+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      reference: PMID:33563643
 assessments:
   888cd2c6c90219a9cc8a8febf7639c6f94902c47bb16962ecd3ae70f9fda5afc:
     input_sha256: ca2d4dae06a157c76ad1ad2611c9237e56c48f79f594e3eeee00490e7321e021
@@ -24840,3 +24898,55 @@ assessments:
       request_sha256: 6c303af3e17b644e01d91540fdf42359f6b8f17ef8cf2401a8a4d0af144ce7ab
       request_sha256s:
       - 6c303af3e17b644e01d91540fdf42359f6b8f17ef8cf2401a8a4d0af144ce7ab
+  45cbecbf81fb5f1b9688263e5de9b64a300bae33efe6cb3d92b997a0e7e9fbed:
+    input_sha256: 77ceb8eac79fb08894d625aa8c373ede0f59e927d5547f733744331e561e9608
+    configuration_sha256: 2537bb7760bc8f384c71ad0e684478feb959dae3fb31b31fc0f7d8361ff89702
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:34:24.383824+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.03
+            PARTIAL: 0.28
+          confidence: 0.53
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.04
+            PARTIAL: 0.05
+          confidence: 0.86
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.08
+            PARTIAL: 0.14
+          confidence: 0.67
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.01
+            PARTIAL: 0.26
+          confidence: 0.6
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.04
+            PARTIAL: 0.09
+          confidence: 0.8
+      model: jev-1.13.0
+      usage:
+        input_tokens: 5456
+        output_tokens: 221
+      elapsed_seconds: 0.168
+      request_sha256: 9816edd6d60e1571e38c57db2e82ecfac175316176055f01fddaf98f4c7efd7a
+      request_sha256s:
+      - 9816edd6d60e1571e38c57db2e82ecfac175316176055f01fddaf98f4c7efd7a

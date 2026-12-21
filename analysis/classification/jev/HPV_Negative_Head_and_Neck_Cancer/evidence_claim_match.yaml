@@ -213,6 +213,2078 @@ inputs:
     - assertion_path: /pathophysiology/0
       evidence_path: /pathophysiology/0/evidence/0
       reference: PMID:25631445
+  2827f504cb3eda7f7a25e491bb3eba206c96ba14900e29be9a34bacacabbd722:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /environmental/0
+          value:
+            name: Tobacco Smoking
+            description: Cigarette smoking is the dominant risk factor for HPV-negative HNSCC, with a
+              dose-response relationship. Tobacco smoke contains numerous carcinogens including polycyclic
+              aromatic hydrocarbons and nitrosamines that cause DNA adducts and mutations, particularly
+              in TP53.
+            exposure_term:
+              preferred_term: exposure to tobacco smoking
+              term:
+                id: ECTO:6000029
+                label: exposure to tobacco smoking
+          role: ancestor
+      assertion_type: EnvironmentalMechanismTarget
+      assertion:
+        target: TP53 Mutation and Inactivation
+        environmental_effect: TRIGGERS
+        causal_link_type: DIRECT
+        description: Tobacco carcinogens form DNA adducts in the squamous epithelium, and the resulting
+          misrepair produces the missense TP53 mutations that are near-universal in smoking-related HNSCC.
+          This is the initiating step of the entry's lesion chain.
+      selected_evidence:
+        snippet: Smoking-related HNSCCs demonstrate near universal loss-of-function TP53 mutations and
+          CDKN2A inactivation
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /environmental/0/influences_mechanisms/0
+      evidence_path: /environmental/0/influences_mechanisms/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /environmental/0
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The TCGA cohort separates smoking-related HNSCC as the group showing near-universal
+        loss-of-function TP53 mutation, which is the exposure-to-lesion link this edge asserts. Directness
+        is INDIRECT because the sentence co-locates the two and does not show that the carcinogen caused
+        the mutation.
+    first_seen_at: '2026-12-21T19:33:16.414811+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:16.414811+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:16.414811+00:00'
+    occurrences:
+    - assertion_path: /environmental/0/influences_mechanisms/0
+      evidence_path: /environmental/0/influences_mechanisms/0/evidence/0
+      reference: PMID:25631445
+  1e2e98434cf20fa4c4cfb93a401fc87d8b4ceb98617d3ee989f1afcae209c7b2:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: TP53 Mutation and Inactivation
+            genetic_context:
+              variant_origin: SOMATIC
+            description: TP53 mutations occur in greater than 80% of HPV-negative HNSCC, representing
+              the most common genetic alteration. Mutations are typically missense mutations in the DNA-binding
+              domain caused by tobacco carcinogen-induced DNA adducts. Loss of p53 function eliminates
+              cell cycle checkpoints and DNA damage repair.
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+            biological_processes:
+            - preferred_term: cell cycle checkpoint signaling
+              modifier: DECREASED
+              term:
+                id: GO:0000075
+                label: cell cycle checkpoint signaling
+            - preferred_term: apoptotic process
+              modifier: DECREASED
+              term:
+                id: GO:0006915
+                label: apoptotic process
+            genes:
+            - preferred_term: TP53
+              term:
+                id: hgnc:11998
+                label: TP53
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Cell Cycle Dysregulation
+        causal_link_type: DIRECT
+        description: The entry's own account of this lesion is that loss of p53 function eliminates cell-cycle
+          checkpoints. p53 is the stress-responsive arm of the restraint that CDKN2A loss disables constitutively,
+          so both lesions converge on the same node.
+      selected_evidence:
+        snippet: Further downstream, nearly every tumour has alteration of genes governing the cell cycle.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Alteration of cell-cycle genes is close to universal in the TCGA head and neck cohort,
+        in which TP53 loss is itself near-universal in smoking-related tumours. Directness is INDIRECT
+        because the two findings are reported separately.
+    first_seen_at: '2026-12-21T19:33:16.417940+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:16.417940+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:16.417940+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/0
+      evidence_path: /pathophysiology/0/downstream/0/evidence/0
+      reference: PMID:25631445
+  2da179220d9e4ce1a9fced2128923c526898f7262bffc81300d625a5b09a56d9:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/0
+          value:
+            name: TP53 Mutation and Inactivation
+            genetic_context:
+              variant_origin: SOMATIC
+            description: TP53 mutations occur in greater than 80% of HPV-negative HNSCC, representing
+              the most common genetic alteration. Mutations are typically missense mutations in the DNA-binding
+              domain caused by tobacco carcinogen-induced DNA adducts. Loss of p53 function eliminates
+              cell cycle checkpoints and DNA damage repair.
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+            biological_processes:
+            - preferred_term: cell cycle checkpoint signaling
+              modifier: DECREASED
+              term:
+                id: GO:0000075
+                label: cell cycle checkpoint signaling
+            - preferred_term: apoptotic process
+              modifier: DECREASED
+              term:
+                id: GO:0006915
+                label: apoptotic process
+            genes:
+            - preferred_term: TP53
+              term:
+                id: hgnc:11998
+                label: TP53
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Genomic Instability
+        causal_link_type: DIRECT
+        description: Loss of p53 removes the damage checkpoint and the apoptotic response that would otherwise
+          eliminate a cell carrying unrepaired lesions, so mutations and structural rearrangements accumulate
+          heritably.
+      selected_evidence:
+        snippet: Smoking-related HNSCCs demonstrate near universal loss-of-function TP53 mutations and
+          CDKN2A inactivation
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/0
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The TCGA cohort reports near-universal loss-of-function TP53 mutation in smoking-related
+        HNSCC, establishing the lesion at the upstream end of this edge. Directness is INDIRECT because
+        the sentence reports the mutation frequency and not the instability that follows from it.
+    first_seen_at: '2026-12-21T19:33:17.134682+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.134682+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.134682+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/0/downstream/1
+      evidence_path: /pathophysiology/0/downstream/1/evidence/0
+      reference: PMID:25631445
+  8ce450d1a9cf81da64f77370d71ce4dc234cdeeaaede53e86a66a683be97e540:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/1
+          value:
+            name: CDKN2A/p16 Inactivation
+            description: CDKN2A is inactivated by deletion, mutation, or promoter hypermethylation in
+              approximately 60-70% of HPV-negative HNSCC. Loss of p16INK4a removes inhibition of CDK4/6,
+              promoting cell cycle progression through the restriction point.
+            genes:
+            - preferred_term: CDKN2A
+              term:
+                id: hgnc:1787
+                label: CDKN2A
+            biological_processes:
+            - preferred_term: negative regulation of G1/S transition
+              modifier: DECREASED
+              term:
+                id: GO:2000134
+                label: negative regulation of G1/S transition of mitotic cell cycle
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Cell Cycle Dysregulation
+        causal_link_type: DIRECT
+        description: Loss of p16INK4a releases CDK4/6, which phosphorylates pRB without restraint and
+          allows G1/S transit independently of antigrowth input.
+      selected_evidence:
+        snippet: Further downstream, nearly every tumour has alteration of genes governing the cell cycle.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/1
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Places alteration of cell-cycle genes in nearly every head and neck tumour, which is
+        the downstream state of this edge. Directness is INDIRECT because the sentence treats cell-cycle
+        genes as a class rather than attributing the dysregulation to CDKN2A loss.
+    first_seen_at: '2026-12-21T19:33:17.136206+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.136206+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.136206+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/1/downstream/0
+      evidence_path: /pathophysiology/1/downstream/0/evidence/0
+      reference: PMID:25631445
+  b9fc443a52e142da8c053d151eae8af84db80a74a8282c7bf51343fd2239e60c:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: EGFR Overexpression and Signaling
+            description: EGFR is overexpressed in 80-90% of HNSCC and amplified in a subset. EGFR signaling
+              activates RAS-MAPK and PI3K-AKT pathways, promoting proliferation, survival, and invasion.
+              EGFR is a validated therapeutic target in HNSCC.
+            biological_processes:
+            - preferred_term: epidermal growth factor receptor signaling pathway
+              modifier: INCREASED
+              term:
+                id: GO:0007173
+                label: epidermal growth factor receptor signaling pathway
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: PI3K-AKT Activation
+        causal_link_type: DIRECT
+        description: Activated EGFR recruits PI3K to the membrane, generating PIP3 and activating AKT.
+      selected_evidence:
+        snippet: where tobacco exposure is a common carcinogen and of PI3K overexpression and/or hyperactivation
+          of its downstream target PDK1 promote a more aggressive biological behavior
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: DOI:10.1038/s41388-023-02783-7
+      reference_title: Genetically engineered mouse models of head and neck cancers
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: OTHER
+      explanation: Records PI3K overexpression and hyperactivation of its downstream target PDK1 in the
+        tobacco-driven setting, which is the activated axis at the downstream end of this edge. Graded
+        as a review synthesis, and INDIRECT because the sentence does not attribute the activation to
+        EGFR.
+    first_seen_at: '2026-12-21T19:33:17.197413+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.197413+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.197413+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/1
+      evidence_path: /pathophysiology/2/downstream/1/evidence/0
+      reference: DOI:10.1038/s41388-023-02783-7
+  0924e279ab3673381065c7cd03c743818f43299b4a92df75e9f06934a295be98:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/2
+          value:
+            name: EGFR Overexpression and Signaling
+            description: EGFR is overexpressed in 80-90% of HNSCC and amplified in a subset. EGFR signaling
+              activates RAS-MAPK and PI3K-AKT pathways, promoting proliferation, survival, and invasion.
+              EGFR is a validated therapeutic target in HNSCC.
+            biological_processes:
+            - preferred_term: epidermal growth factor receptor signaling pathway
+              modifier: INCREASED
+              term:
+                id: GO:0007173
+                label: epidermal growth factor receptor signaling pathway
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: RAS-MAPK Activation
+        causal_link_type: DIRECT
+        description: Ligand-bound EGFR recruits GRB2-SOS and loads RAS, which propagates through RAF and
+          MEK to ERK.
+      selected_evidence:
+        snippet: Recurrent focal amplifications in receptor tyrosine kinases (for example, EGFR, ERBB2
+          and FGFR1) also predominated in HPV(-) tumours.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/2
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes recurrent EGFR amplification in HPV-negative tumours as the receptor input
+        to this cascade. Directness is INDIRECT because the sentence reports the amplification and not
+        the cascade activity it drives.
+    first_seen_at: '2026-12-21T19:33:17.196920+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.196920+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.196920+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/2/downstream/0
+      evidence_path: /pathophysiology/2/downstream/0/evidence/0
+      reference: PMID:25631445
+  b54ef3d17ba82536be14c7b23b68b24c5b5e7aed150c61a0d1a2dc28523f09a6:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Genomic Instability
+        biological_scale: CELLULAR
+        conforms_to: genome_instability_mutation#Mutator Phenotype and Chromosomal Instability
+        description: Loss of the p53-dependent damage response leaves DNA lesions unrepaired and unsurveyed,
+          so the tumour genome accumulates point mutations and, more conspicuously in this disease, structural
+          change. HPV-negative tumours carry recurrent focal amplifications and co-amplifications that
+          HPV-positive tumours largely lack, which is the chromosomal-instability form of the mutator
+          phenotype rather than the hypermutated form.
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: DNA repair
+          modifier: DECREASED
+          term:
+            id: GO:0006281
+            label: DNA repair
+        - preferred_term: DNA damage response
+          modifier: DECREASED
+          term:
+            id: GO:0006974
+            label: DNA damage response
+      selected_evidence:
+        snippet: HPV(-) tumours featured novel co-amplifications of 11q13 (CCND1, FADD and CTTN) and 11q22
+          (BIRC2 and YAP1), which also contain genes implicated in cell death/NF-kappaB and Hippo pathways.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/4
+      evidence_path: /pathophysiology/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The TCGA cohort reports co-amplifications specific to HPV-negative tumours, which is
+        the structural-rearrangement reading of this node. Directness is INDIRECT because the sentence
+        documents the amplifications themselves and does not attribute them to a repair defect.
+    first_seen_at: '2026-12-21T19:33:17.303209+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.303209+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.303209+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/4
+      evidence_path: /pathophysiology/4/evidence/0
+      reference: PMID:25631445
+  d45dd7780c5aa0c783c0b8f3d6161d797cc0ea9db495095c6cdae4a2304be8e4:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/5
+          value:
+            name: Cell Cycle Dysregulation
+            biological_scale: CELLULAR
+            conforms_to: evading_growth_suppressors#Loss of Cell-Cycle Checkpoint Control
+            description: 'With p53 mutated and p16INK4a lost, both arms of the antiproliferative restraint
+              are disabled: the stress-induced arrest is abolished and CDK4/6 phosphorylates pRB without
+              opposition, so G1/S is traversed irrespective of damage or antigrowth signals. Alteration
+              of cell-cycle genes is close to universal in this disease.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+            biological_processes:
+            - preferred_term: negative regulation of cell cycle
+              modifier: DECREASED
+              term:
+                id: GO:0045786
+                label: negative regulation of cell cycle
+            - preferred_term: G1/S transition of mitotic cell cycle
+              modifier: INCREASED
+              term:
+                id: GO:0000082
+                label: G1/S transition of mitotic cell cycle
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Invasive Head and Neck Squamous Cell Carcinoma
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        description: Division that no longer stops at the restriction point expands the transformed clone
+          into a clinically apparent tumour, through the proliferative and invasive steps that this entry
+          does not model separately.
+      selected_evidence:
+        snippet: Further downstream, nearly every tumour has alteration of genes governing the cell cycle.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/5/downstream/0
+      evidence_path: /pathophysiology/5/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/5
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Places the dysregulated cell cycle inside the tumours themselves. Directness is INDIRECT
+        because the sentence does not describe the steps between checkpoint loss and an invasive mass.
+    first_seen_at: '2026-12-21T19:33:17.430613+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.430613+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.430613+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/5/downstream/0
+      evidence_path: /pathophysiology/5/downstream/0/evidence/0
+      reference: PMID:25631445
+  fce91cc26e5a6ad72fd34c7aaa1a2f0df41d97cbccdb327becc63e919365a89e:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/4
+          value:
+            name: Genomic Instability
+            biological_scale: CELLULAR
+            conforms_to: genome_instability_mutation#Mutator Phenotype and Chromosomal Instability
+            description: Loss of the p53-dependent damage response leaves DNA lesions unrepaired and unsurveyed,
+              so the tumour genome accumulates point mutations and, more conspicuously in this disease,
+              structural change. HPV-negative tumours carry recurrent focal amplifications and co-amplifications
+              that HPV-positive tumours largely lack, which is the chromosomal-instability form of the
+              mutator phenotype rather than the hypermutated form.
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+            biological_processes:
+            - preferred_term: DNA repair
+              modifier: DECREASED
+              term:
+                id: GO:0006281
+                label: DNA repair
+            - preferred_term: DNA damage response
+              modifier: DECREASED
+              term:
+                id: GO:0006974
+                label: DNA damage response
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Invasive Head and Neck Squamous Cell Carcinoma
+        causal_link_type: INDIRECT_UNKNOWN_INTERMEDIATES
+        description: The genetic diversity generated by ongoing instability supplies the substrate for
+          the clonal selection that produces an invasive carcinoma. The intervening selective steps are
+          not described by any source cited here.
+      selected_evidence:
+        snippet: HPV(-) tumours featured novel co-amplifications of 11q13 (CCND1, FADD and CTTN) and 11q22
+          (BIRC2 and YAP1), which also contain genes implicated in cell death/NF-kappaB and Hippo pathways.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/4/downstream/0
+      evidence_path: /pathophysiology/4/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/4
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Places the amplified oncogenes that instability generates inside the HPV-negative tumours
+        themselves. Directness is INDIRECT because the sentence reports the amplifications and not their
+        consequence for invasion.
+    first_seen_at: '2026-12-21T19:33:17.428976+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.428976+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.428976+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/4/downstream/0
+      evidence_path: /pathophysiology/4/downstream/0/evidence/0
+      reference: PMID:25631445
+  c8325c39585b30699573512b9bb55128365afec9c36f594bae345b8de74e8891:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: Cell Cycle Dysregulation
+        biological_scale: CELLULAR
+        conforms_to: evading_growth_suppressors#Loss of Cell-Cycle Checkpoint Control
+        description: 'With p53 mutated and p16INK4a lost, both arms of the antiproliferative restraint
+          are disabled: the stress-induced arrest is abolished and CDK4/6 phosphorylates pRB without opposition,
+          so G1/S is traversed irrespective of damage or antigrowth signals. Alteration of cell-cycle
+          genes is close to universal in this disease.'
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: negative regulation of cell cycle
+          modifier: DECREASED
+          term:
+            id: GO:0045786
+            label: negative regulation of cell cycle
+        - preferred_term: G1/S transition of mitotic cell cycle
+          modifier: INCREASED
+          term:
+            id: GO:0000082
+            label: G1/S transition of mitotic cell cycle
+      selected_evidence:
+        snippet: Further downstream, nearly every tumour has alteration of genes governing the cell cycle.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/5
+      evidence_path: /pathophysiology/5/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The TCGA cohort finds cell-cycle gene alteration in nearly every head and neck tumour,
+        which is the claim this node makes. Directness is INDIRECT because the sentence names the altered
+        genes as a class and not the checkpoint state itself.
+    first_seen_at: '2026-12-21T19:33:17.429980+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.429980+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.429980+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/5
+      evidence_path: /pathophysiology/5/evidence/0
+      reference: PMID:25631445
+  10b5f982107fa037e8a0c346fc8ac7b35c2f4b06a22633444762adc30a88d823:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: RAS-MAPK Activation
+        biological_scale: CELLULAR
+        description: 'Amplified and overexpressed receptor tyrosine kinases drive the RAS-RAF-MEK-ERK
+          cascade in HNSCC cells. This node is receptor-driven cascade activity and deliberately not a
+          RAS-lesion node, because activating RAS mutation is infrequent in this disease: the cascade
+          runs from upstream receptor input rather than from a mutant GTPase.'
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: MAPK cascade
+          modifier: INCREASED
+          term:
+            id: GO:0000165
+            label: MAPK cascade
+      selected_evidence:
+        snippet: Recurrent focal amplifications in receptor tyrosine kinases (for example, EGFR, ERBB2
+          and FGFR1) also predominated in HPV(-) tumours.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/6
+      evidence_path: /pathophysiology/6/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes the receptor tyrosine kinase amplification that supplies the input to this
+        cascade, and that it predominates in HPV-negative tumours. Directness is INDIRECT because the
+        sentence reports the amplification and not downstream MAPK activity.
+    first_seen_at: '2026-12-21T19:33:17.522309+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.522309+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.522309+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6
+      evidence_path: /pathophysiology/6/evidence/0
+      reference: PMID:25631445
+  d483b071b4b3a325a06193a770d2c8d2d9f7c7a4a8f994700b4f311583b6df35:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: RAS-MAPK Activation
+        biological_scale: CELLULAR
+        description: 'Amplified and overexpressed receptor tyrosine kinases drive the RAS-RAF-MEK-ERK
+          cascade in HNSCC cells. This node is receptor-driven cascade activity and deliberately not a
+          RAS-lesion node, because activating RAS mutation is infrequent in this disease: the cascade
+          runs from upstream receptor input rather than from a mutant GTPase.'
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: MAPK cascade
+          modifier: INCREASED
+          term:
+            id: GO:0000165
+            label: MAPK cascade
+      selected_evidence:
+        snippet: As The Cancer Genome Atlas (TCGA) and others have reported, RAS is infrequently involved
+          in HNSCC
+        supports: NO_EVIDENCE
+    origin:
+      assertion_path: /pathophysiology/6
+      evidence_path: /pathophysiology/6/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: DOI:10.1038/s41388-023-02783-7
+      reference_title: Genetically engineered mouse models of head and neck cancers
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: OTHER
+      explanation: Cited to bound this node rather than to support it. The review records that RAS itself
+        is infrequently altered in HNSCC, which is why the node is written as receptor-driven cascade
+        activity; the sentence says nothing about whether the cascade is active, so it is graded NO_EVIDENCE
+        for this claim.
+    first_seen_at: '2026-12-21T19:33:17.584238+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.584238+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.584238+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6
+      evidence_path: /pathophysiology/6/evidence/1
+      reference: DOI:10.1038/s41388-023-02783-7
+  2bf1799337db339606c52703ff8f7b5cfa2dca824d05416859708adec7b04e42:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/6
+          value:
+            name: RAS-MAPK Activation
+            biological_scale: CELLULAR
+            description: 'Amplified and overexpressed receptor tyrosine kinases drive the RAS-RAF-MEK-ERK
+              cascade in HNSCC cells. This node is receptor-driven cascade activity and deliberately not
+              a RAS-lesion node, because activating RAS mutation is infrequent in this disease: the cascade
+              runs from upstream receptor input rather than from a mutant GTPase.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+            biological_processes:
+            - preferred_term: MAPK cascade
+              modifier: INCREASED
+              term:
+                id: GO:0000165
+                label: MAPK cascade
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Invasive Head and Neck Squamous Cell Carcinoma
+        causal_link_type: INDIRECT_UNKNOWN_INTERMEDIATES
+        description: Sustained cascade output contributes to the proliferative and survival programme
+          of the tumour. No source cited here traces the route from ERK activity to an invasive carcinoma
+          in this disease, so the intermediates are recorded as unknown.
+      selected_evidence:
+        snippet: Recurrent focal amplifications in receptor tyrosine kinases (for example, EGFR, ERBB2
+          and FGFR1) also predominated in HPV(-) tumours.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/6/downstream/0
+      evidence_path: /pathophysiology/6/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/6
+    evidence_metadata:
+      reference: PMID:25631445
+      reference_title: Comprehensive genomic characterization of head and neck squamous cell carcinomas.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The amplified receptors that feed this cascade are a feature of the HPV-negative tumours
+        themselves. Directness is INDIRECT because the sentence describes the genomic alteration and not
+        its consequence for tumour growth.
+    first_seen_at: '2026-12-21T19:33:17.716926+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.716926+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.716926+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/6/downstream/0
+      evidence_path: /pathophysiology/6/downstream/0/evidence/0
+      reference: PMID:25631445
+  8756c064993a4f84f8fa3baf5a9dcd3c7e3ed8795e65560ab6d4a33ac12bfb58:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: PI3K-AKT Activation
+        biological_scale: CELLULAR
+        description: Receptor tyrosine kinase signalling and PIK3CA alteration converge on the PI3K-AKT
+          axis, whose output supports proliferation and survival in HNSCC cells. Overexpression or hyperactivation
+          of this pathway is associated with more aggressive behaviour in tobacco-driven disease.
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+          modifier: INCREASED
+          term:
+            id: GO:0043491
+            label: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+      selected_evidence:
+        snippet: where tobacco exposure is a common carcinogen and of PI3K overexpression and/or hyperactivation
+          of its downstream target PDK1 promote a more aggressive biological behavior
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/7
+      evidence_path: /pathophysiology/7/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: DOI:10.1038/s41388-023-02783-7
+      reference_title: Genetically engineered mouse models of head and neck cancers
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: OTHER
+      explanation: States that PI3K overexpression or hyperactivation of its downstream target PDK1 promotes
+        more aggressive behaviour in the tobacco-exposed setting, which is the activated state this node
+        records. Graded as a review synthesis because the sentence is the authors' framing of the literature
+        rather than a result of the work reported.
+    first_seen_at: '2026-12-21T19:33:17.718061+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.718061+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.718061+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7
+      evidence_path: /pathophysiology/7/evidence/0
+      reference: DOI:10.1038/s41388-023-02783-7
+  e368f666690283df977791392165649bd1882f6c92c1587a7a1cc9e1a17c39f9:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: PI3K-AKT Activation
+        biological_scale: CELLULAR
+        description: Receptor tyrosine kinase signalling and PIK3CA alteration converge on the PI3K-AKT
+          axis, whose output supports proliferation and survival in HNSCC cells. Overexpression or hyperactivation
+          of this pathway is associated with more aggressive behaviour in tobacco-driven disease.
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+          modifier: INCREASED
+          term:
+            id: GO:0043491
+            label: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+      selected_evidence:
+        snippet: In particular, PIK3CA, which encodes the PI3Kα catalytic subunit, is the most commonly
+          mutated oncogene in HNSCC (~20%).
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/7
+      evidence_path: /pathophysiology/7/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:34255745
+      reference_title: Inhibition of mTOR signaling and clinical activity of metformin in oral premalignant
+        lesions.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Identifies the lesion that puts this pathway into its activated state in head and neck
+        squamous cell carcinoma, and makes it the commonest activating oncogene event in the disease.
+    first_seen_at: '2026-12-21T19:33:17.880254+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.880254+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.880254+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7
+      evidence_path: /pathophysiology/7/evidence/1
+      reference: PMID:34255745
+  8fda088f049d37cf29e9d9e84ea3832a0c13090f7f022db8bc7c0ffa96fb060e:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Pathophysiology
+      assertion:
+        name: PI3K-AKT Activation
+        biological_scale: CELLULAR
+        description: Receptor tyrosine kinase signalling and PIK3CA alteration converge on the PI3K-AKT
+          axis, whose output supports proliferation and survival in HNSCC cells. Overexpression or hyperactivation
+          of this pathway is associated with more aggressive behaviour in tobacco-driven disease.
+        cell_types:
+        - preferred_term: squamous epithelial cell
+          term:
+            id: CL:0000076
+            label: squamous epithelial cell
+        biological_processes:
+        - preferred_term: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+          modifier: INCREASED
+          term:
+            id: GO:0043491
+            label: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+      selected_evidence:
+        snippet: only a single FA SCC harbored a PIK3CA-missense mutation (1.8% of FA SCCs), as compared
+          to 17.5% of the HPV-negative sporadic HNSCCs (TCGA)
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7
+      evidence_path: /pathophysiology/7/evidence/2
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:36450981
+      reference_title: Genomic signature of Fanconi anaemia DNA repair pathway deficiency in cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: 'Gives the figure for the HPV-negative tumours this entry covers specifically, rather
+        than for head and neck carcinoma as a whole: 17.5% of HPV-negative sporadic HNSCCs in TCGA carry
+        a PIK3CA missense mutation. Directness is INDIRECT because the sentence reports that prevalence
+        as the comparator in a Fanconi anaemia analysis and does not itself describe the pathway''s output.'
+    first_seen_at: '2026-12-21T19:33:17.881995+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:17.881995+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:17.881995+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7
+      evidence_path: /pathophysiology/7/evidence/2
+      reference: PMID:36450981
+  e84a7ec07a2c7536dfa828e7fe73c906a881be71649cb5be1f6287fc4c8e3949:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/7
+          value:
+            name: PI3K-AKT Activation
+            biological_scale: CELLULAR
+            description: Receptor tyrosine kinase signalling and PIK3CA alteration converge on the PI3K-AKT
+              axis, whose output supports proliferation and survival in HNSCC cells. Overexpression or
+              hyperactivation of this pathway is associated with more aggressive behaviour in tobacco-driven
+              disease.
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+            biological_processes:
+            - preferred_term: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+              modifier: INCREASED
+              term:
+                id: GO:0043491
+                label: phosphatidylinositol 3-kinase/protein kinase B signal transduction
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Invasive Head and Neck Squamous Cell Carcinoma
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        description: AKT output sustains the proliferation and survival of the transformed squamous cells
+          that make up the tumour, through the intervening proliferative steps this entry does not model
+          separately.
+      selected_evidence:
+        snippet: The PI3K/Akt pathway is involved in cell proliferation, survival and morphology
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/7/downstream/0
+      evidence_path: /pathophysiology/7/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/7
+    evidence_metadata:
+      reference: DOI:10.1186/s12929-023-00953-z
+      reference_title: 'Circulating tumour DNA alterations: emerging biomarker in head and neck squamous
+        cell carcinoma'
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: OTHER
+      explanation: Names proliferation and survival as the processes this pathway drives, which is the
+        mechanism behind this edge. Graded as a review synthesis because the statement is the review's
+        summary of cited work, and INDIRECT because it is not specific to tumour formation in HNSCC.
+    first_seen_at: '2026-12-21T19:33:18.079895+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.079895+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.079895+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/7/downstream/0
+      evidence_path: /pathophysiology/7/downstream/0/evidence/0
+      reference: DOI:10.1186/s12929-023-00953-z
+  f46f65c7bb7d9fb323175c8d3177fe3f317cbe9a8b2d7e83f49ab654683913fc:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Oral Lesion
+        causal_link_type: DIRECT
+        description: A carcinoma of the oral mucosa presents as a visible lesion at the primary site,
+          most often a non-healing ulcer, and may be preceded by a leukoplakic or erythroplakic patch
+          at the same site.
+      selected_evidence:
+        snippet: The most common cause of reference was a non-healing ulcer (n=35; 28.9%) followed by
+          oral pain
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/0
+      evidence_path: /pathophysiology/8/downstream/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:24121907
+      reference_title: A clinical-pathological and survival study of oral squamous cell carcinomas from
+        a population of the North of Portugal.
+      evidence_source: HUMAN_CLINICAL
+      explanation: An oral squamous cell carcinoma series reports a non-healing ulcer as the commonest
+        reason for referral, which is the lesion this phenotype names. Directness is INDIRECT because
+        the cohort is oral cavity SCC in general rather than HPV-negative disease specifically, although
+        60.6% of it were tobacco consumers and oral cavity SCC is overwhelmingly HPV-negative.
+    first_seen_at: '2026-12-21T19:33:18.081399+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.081399+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.081399+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/0
+      evidence_path: /pathophysiology/8/downstream/0/evidence/0
+      reference: PMID:24121907
+  9498da6e27a1f07c534698141144b1771092e95333ad028ec450b5204cc7b18d:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Oral Lesion
+        causal_link_type: DIRECT
+        description: A carcinoma of the oral mucosa presents as a visible lesion at the primary site,
+          most often a non-healing ulcer, and may be preceded by a leukoplakic or erythroplakic patch
+          at the same site.
+      selected_evidence:
+        snippet: Oral leukoplakia is a common precursor lesion of oral squamous cell carcinoma
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/0
+      evidence_path: /pathophysiology/8/downstream/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:37752089
+      reference_title: 'Biomarkers of malignant transformation in oral leukoplakia: from bench to bedside.'
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes oral leukoplakia as a precursor lesion of oral squamous cell carcinoma,
+        supporting the leukoplakic and erythroplakic patches this phenotype also covers. Graded as a review
+        synthesis, and INDIRECT because the sentence concerns the precursor rather than the lesion of
+        established carcinoma.
+    first_seen_at: '2026-12-21T19:33:18.272245+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.272245+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.272245+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/0
+      evidence_path: /pathophysiology/8/downstream/0/evidence/1
+      reference: PMID:37752089
+  c17148f3671a7879c6b64f6acc5f2d0e920f61ca5773ec1a025f844a09d14c07:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Neck Mass
+        causal_link_type: DIRECT
+        description: Metastatic deposits in the cervical lymph nodes present as a palpable neck mass,
+          frequently the first complaint in hypopharyngeal and oropharyngeal primaries.
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/1
+      evidence_path: /pathophysiology/8/downstream/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The series lists a neck lump among the significant presenting features of head and
+        neck cancer in a patient who smokes or drinks, which is the population this entry covers.
+    first_seen_at: '2026-12-21T19:33:18.273120+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.273120+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.273120+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/1
+      evidence_path: /pathophysiology/8/downstream/1/evidence/0
+      reference: PMID:6954395
+  8f2a6eb31806ff79cf1c484c2541f3e49b8a150b6097dde278a7e66a422434b9:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Dysphagia
+        causal_link_type: DIRECT
+        description: A tumour of the tongue, oropharynx or hypopharynx obstructs and immobilises the swallowing
+          apparatus, producing difficulty swallowing.
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/2
+      evidence_path: /pathophysiology/8/downstream/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Independently lists dysphagia among the significant presenting features in a smoking
+        or drinking patient.
+    first_seen_at: '2026-12-21T19:33:18.481061+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.481061+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.481061+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/2
+      evidence_path: /pathophysiology/8/downstream/2/evidence/1
+      reference: PMID:6954395
+  d683300c2ebaca43c577199aaff0558334780ac6bed1d4fb5340d7ed11307a0b:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Dysphagia
+        causal_link_type: DIRECT
+        description: A tumour of the tongue, oropharynx or hypopharynx obstructs and immobilises the swallowing
+          apparatus, producing difficulty swallowing.
+      selected_evidence:
+        snippet: whereas HPV-negative patients more commonly had symptoms related to the primary tumor
+          site, including sore throat, dysphagia, and/or odynophagia.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/2
+      evidence_path: /pathophysiology/8/downstream/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:24652023
+      reference_title: Initial symptoms in patients with HPV-positive and HPV-negative oropharyngeal cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: In the same oropharyngeal cohort, HPV-negative patients presented with primary-site
+        symptoms including dysphagia, which is the attribution this edge makes.
+    first_seen_at: '2026-12-21T19:33:18.480202+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.480202+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.480202+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/2
+      evidence_path: /pathophysiology/8/downstream/2/evidence/0
+      reference: PMID:24652023
+  76834edaa9819788ba4a97d386ddaff90485a315e999dd26ed53221c47a5f611:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Odynophagia
+        causal_link_type: DIRECT
+        description: Ulceration and deep invasion of the pharyngeal mucosa make swallowing painful.
+      selected_evidence:
+        snippet: whereas HPV-negative patients more commonly had symptoms related to the primary tumor
+          site, including sore throat, dysphagia, and/or odynophagia.
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/3
+      evidence_path: /pathophysiology/8/downstream/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:24652023
+      reference_title: Initial symptoms in patients with HPV-positive and HPV-negative oropharyngeal cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The cohort reports odynophagia among the primary-site symptoms that HPV-negative patients
+        present with.
+    first_seen_at: '2026-12-21T19:33:18.700216+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.700216+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.700216+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/3
+      evidence_path: /pathophysiology/8/downstream/3/evidence/0
+      reference: PMID:24652023
+  9b3f0d23c9da3b210d7adf9fc6024402329f44ddf86005e8999a0eee6a49a0a1:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Hoarseness
+        causal_link_type: DIRECT
+        description: A glottic tumour involving the true vocal cords alters phonation directly, which
+          is why hoarseness appears early in laryngeal primaries.
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/4
+      evidence_path: /pathophysiology/8/downstream/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The series lists hoarseness among the significant presenting features of head and neck
+        cancer in this population.
+    first_seen_at: '2026-12-21T19:33:18.701082+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.701082+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.701082+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/4
+      evidence_path: /pathophysiology/8/downstream/4/evidence/0
+      reference: PMID:6954395
+  b8656455b02cfe83700db164e8fbee1824530ab9d8e90ee8e4350dd3c9e13506:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /pathophysiology/8
+          value:
+            name: Invasive Head and Neck Squamous Cell Carcinoma
+            biological_scale: TISSUE
+            description: 'The transformed squamous epithelium forms an invasive carcinoma of the oral
+              cavity, larynx or hypopharynx, which spreads locally into adjacent mucosa and soft tissue
+              and to the cervical lymph nodes. This is the node the clinical presentation hangs from:
+              the symptoms below are produced by the mass and by its local and nodal extension rather
+              than by any single upstream lesion.'
+            cell_types:
+            - preferred_term: squamous epithelial cell
+              term:
+                id: CL:0000076
+                label: squamous epithelial cell
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Otalgia
+        causal_link_type: INDIRECT_KNOWN_INTERMEDIATES
+        description: Pharyngeal and laryngeal tumours irritate the sensory fields of cranial nerves IX
+          and X, which share central pathways with the ear, so the pain is referred and the ear itself
+          is normal.
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /pathophysiology/8/downstream/5
+      evidence_path: /pathophysiology/8/downstream/5/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /pathophysiology/8
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The series lists pain referred to the ear among the significant presenting features,
+        which is the referred otalgia this phenotype records.
+    first_seen_at: '2026-12-21T19:33:18.938644+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.938644+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.938644+00:00'
+    occurrences:
+    - assertion_path: /pathophysiology/8/downstream/5
+      evidence_path: /pathophysiology/8/downstream/5/evidence/0
+      reference: PMID:6954395
+  2e771123d449d8564ae7764bec1e244e7306df7a0cd000891c656b896b46b99e:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Oral Lesion
+        frequency: VERY_FREQUENT
+        diagnostic: true
+        description: Non-healing ulcers, white or red patches (leukoplakia, erythroplakia), or masses
+          in the oral cavity may represent primary tumors or precursor lesions.
+        phenotype_term:
+          preferred_term: Oral ulcer
+          term:
+            id: HP:0000155
+            label: Oral ulcer
+      selected_evidence:
+        snippet: The most common cause of reference was a non-healing ulcer (n=35; 28.9%) followed by
+          oral pain
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:24121907
+      reference_title: A clinical-pathological and survival study of oral squamous cell carcinomas from
+        a population of the North of Portugal.
+      evidence_source: HUMAN_CLINICAL
+      explanation: An oral squamous cell carcinoma series reports a non-healing ulcer as the commonest
+        reason for referral, which is the lesion this phenotype names. Directness is INDIRECT because
+        the cohort is oral cavity SCC in general rather than HPV-negative disease specifically, although
+        60.6% of it were tobacco consumers and oral cavity SCC is overwhelmingly HPV-negative.
+    first_seen_at: '2026-12-21T19:33:18.940784+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:18.940784+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:18.940784+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/0
+      reference: PMID:24121907
+  1705fac59c601b60d600ebfb34a8f0caeca5a3cb2ae9c340b450333edb6a97cc:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Neck Mass
+        frequency: VERY_FREQUENT
+        description: Cervical lymphadenopathy from nodal metastases is common at presentation. May be
+          the presenting symptom, particularly for hypopharyngeal tumors.
+        phenotype_term:
+          preferred_term: Lymphadenopathy
+          term:
+            id: HP:0002716
+            label: Lymphadenopathy
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The series lists a neck lump among the significant presenting features of head and
+        neck cancer in a patient who smokes or drinks, the population this entry covers.
+    first_seen_at: '2026-12-21T19:33:19.195517+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:19.195517+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:19.195517+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/1
+      evidence_path: /phenotypes/1/evidence/0
+      reference: PMID:6954395
+  78b2d7fb84222a8eaad61f4f7f74e3e83afba9a39a201f5a9ab34ee7a4059813:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Oral Lesion
+        frequency: VERY_FREQUENT
+        diagnostic: true
+        description: Non-healing ulcers, white or red patches (leukoplakia, erythroplakia), or masses
+          in the oral cavity may represent primary tumors or precursor lesions.
+        phenotype_term:
+          preferred_term: Oral ulcer
+          term:
+            id: HP:0000155
+            label: Oral ulcer
+      selected_evidence:
+        snippet: Oral leukoplakia is a common precursor lesion of oral squamous cell carcinoma
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:37752089
+      reference_title: 'Biomarkers of malignant transformation in oral leukoplakia: from bench to bedside.'
+      quote_role: REVIEW_SYNTHESIS
+      evidence_source: HUMAN_CLINICAL
+      explanation: Establishes oral leukoplakia as a precursor lesion of oral squamous cell carcinoma,
+        supporting the leukoplakic and erythroplakic patches this phenotype also covers. Graded as a review
+        synthesis, and INDIRECT because the sentence concerns the precursor rather than the lesion of
+        established carcinoma.
+    first_seen_at: '2026-12-21T19:33:19.193967+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:19.193967+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:19.193967+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/0
+      evidence_path: /phenotypes/0/evidence/1
+      reference: PMID:37752089
+  aae61729bef2d445df810d304dbfa3c44680f20b098ea30a1345970f31a231b6:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Dysphagia
+        frequency: FREQUENT
+        description: Difficulty swallowing occurs with tumors of the tongue, oropharynx, hypopharynx,
+          or any location causing obstruction.
+        phenotype_term:
+          preferred_term: Dysphagia
+          term:
+            id: HP:0002015
+            label: Dysphagia
+      selected_evidence:
+        snippet: whereas HPV-negative patients more commonly had symptoms related to the primary tumor
+          site, including sore throat, dysphagia, and/or odynophagia.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:24652023
+      reference_title: Initial symptoms in patients with HPV-positive and HPV-negative oropharyngeal cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The oropharyngeal cohort reports that HPV-negative patients more commonly presented
+        with primary-site symptoms including dysphagia.
+    first_seen_at: '2026-12-21T19:33:19.464103+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:19.464103+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:19.464103+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/0
+      reference: PMID:24652023
+  c9dfa154395ce08313761439b2d09b5183ebd7b4872112880461b85df63f32a6:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Dysphagia
+        frequency: FREQUENT
+        description: Difficulty swallowing occurs with tumors of the tongue, oropharynx, hypopharynx,
+          or any location causing obstruction.
+        phenotype_term:
+          preferred_term: Dysphagia
+          term:
+            id: HP:0002015
+            label: Dysphagia
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/1
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: Independently lists dysphagia among the significant presenting features of head and
+        neck cancer in this population.
+    first_seen_at: '2026-12-21T19:33:19.465119+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:19.465119+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:19.465119+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2
+      evidence_path: /phenotypes/2/evidence/1
+      reference: PMID:6954395
+  852c1440bcd73d47d849b64b4a74b08dd410fa0c168556abfaf81aa869586f9d:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Hoarseness
+        frequency: FREQUENT
+        description: Voice changes are characteristic of laryngeal carcinoma and an early symptom when
+          the tumor involves the true vocal cords.
+        phenotype_term:
+          preferred_term: Hoarse voice
+          term:
+            id: HP:0001609
+            label: Hoarse voice
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The series lists hoarseness among the significant presenting features of head and neck
+        cancer in this population.
+    first_seen_at: '2026-12-21T19:33:19.752404+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:19.752404+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:19.752404+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/3
+      evidence_path: /phenotypes/3/evidence/0
+      reference: PMID:6954395
+  d42348fed8c6b752c14f28c2fb23217f5b8d251a16f99bd1121cc79af154e9bf:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context:
+        - path: /phenotypes/2
+          value:
+            category: Head and Neck
+            name: Dysphagia
+            frequency: FREQUENT
+            description: Difficulty swallowing occurs with tumors of the tongue, oropharynx, hypopharynx,
+              or any location causing obstruction.
+            phenotype_term:
+              preferred_term: Dysphagia
+              term:
+                id: HP:0002015
+                label: Dysphagia
+          role: ancestor
+      assertion_type: CausalEdge
+      assertion:
+        target: Weight Loss
+        causal_link_type: DIRECT
+        description: Difficulty swallowing reduces intake, which is the proximate cause of the weight
+          loss recorded below. Critical weight loss is concentrated in exactly the primary sites that
+          obstruct swallowing.
+      selected_evidence:
+        snippet: Critical weight loss was present in 19% of the patients. Patients with cancer in the
+          hypopharynx, oropharynx/oral cavity and supraglottic larynx had the highest risk for critical
+          weight loss.
+        supports: SUPPORT
+        directness: INDIRECT
+    origin:
+      assertion_path: /phenotypes/2/sequelae/0
+      evidence_path: /phenotypes/2/sequelae/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+      - /phenotypes/2
+    evidence_metadata:
+      reference: PMID:17277925
+      reference_title: 'Critical weight loss in head and neck cancer--prevalence and risk factors at diagnosis:
+        an explorative study.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Critical weight loss was most frequent in hypopharyngeal, oral-cavity, oropharyngeal
+        and supraglottic primaries, the sites whose tumours impair swallowing. Directness is INDIRECT
+        because the study reports the site association and does not measure intake.
+    first_seen_at: '2026-12-21T19:33:19.751656+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:19.751656+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:19.751656+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/2/sequelae/0
+      evidence_path: /phenotypes/2/sequelae/0/evidence/0
+      reference: PMID:17277925
+  71632da76704300929faed274943ac85b02780ac244d59166db19daea872b553:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Head and Neck
+        name: Odynophagia
+        frequency: FREQUENT
+        description: Painful swallowing occurs with ulcerative lesions or deep invasion of the pharyngeal
+          mucosa.
+        phenotype_term:
+          preferred_term: Odynophagia
+          term:
+            id: HP:0032043
+            label: Odynophagia
+      selected_evidence:
+        snippet: whereas HPV-negative patients more commonly had symptoms related to the primary tumor
+          site, including sore throat, dysphagia, and/or odynophagia.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/4
+      evidence_path: /phenotypes/4/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:24652023
+      reference_title: Initial symptoms in patients with HPV-positive and HPV-negative oropharyngeal cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The cohort reports odynophagia among the primary-site symptoms with which HPV-negative
+        patients present.
+    first_seen_at: '2026-12-21T19:33:20.049991+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:20.049991+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:20.049991+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/4
+      evidence_path: /phenotypes/4/evidence/0
+      reference: PMID:24652023
+  3126624bdfb577ed30daf907a72b2b228c6eaac0f973784a7aafc3c81e6930a9:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Constitutional
+        name: Weight Loss
+        frequency: FREQUENT
+        description: Unintentional weight loss is common due to dysphagia, pain, and catabolic effects
+          of cancer. May indicate advanced disease.
+        phenotype_term:
+          preferred_term: Weight loss
+          term:
+            id: HP:0001824
+            label: Weight loss
+      selected_evidence:
+        snippet: Critical weight loss was present in 19% of the patients. Patients with cancer in the
+          hypopharynx, oropharynx/oral cavity and supraglottic larynx had the highest risk for critical
+          weight loss.
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/5
+      evidence_path: /phenotypes/5/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:17277925
+      reference_title: 'Critical weight loss in head and neck cancer--prevalence and risk factors at diagnosis:
+        an explorative study.'
+      evidence_source: HUMAN_CLINICAL
+      explanation: Quantifies critical weight loss at diagnosis in 19% of head and neck cancer patients,
+        with the highest risk in hypopharyngeal, oral-cavity, oropharyngeal and supraglottic primaries.
+    first_seen_at: '2026-12-21T19:33:20.051253+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:20.051253+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:20.051253+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/5
+      evidence_path: /phenotypes/5/evidence/0
+      reference: PMID:17277925
+  7f45177a22da6cf99f24e2740c5c3bb84385ef8d372ab5bf373c53c1308d2912:
+    claim:
+      about:
+        disease:
+          name: HPV-Negative Head and Neck Cancer
+          disease_term:
+            preferred_term: head and neck squamous cell carcinoma
+            term:
+              id: MONDO:0010150
+              label: head and neck squamous cell carcinoma
+        context: []
+      assertion_type: Phenotype
+      assertion:
+        category: Ear
+        name: Otalgia
+        frequency: OCCASIONAL
+        description: Referred ear pain (via cranial nerves IX and X) may occur with pharyngeal and laryngeal
+          tumors despite a normal ear examination.
+        phenotype_term:
+          preferred_term: Otalgia
+          term:
+            id: HP:0030766
+            label: Ear pain
+      selected_evidence:
+        snippet: 'The presenting features of 522 cases are summarised. They emphasize that the following
+          clinical features are significant, especially in a patient who smokes or drinks: local pain,
+          pain referred to the ear, hoarseness, dysphagia, dyspnoea and stridor, persistent sore throat,
+          nasal obstruction, bleeding, problems fitting dentures and a neck lump.'
+        supports: SUPPORT
+    origin:
+      assertion_path: /phenotypes/6
+      evidence_path: /phenotypes/6/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: PMID:6954395
+      reference_title: The presenting symptoms of head and neck cancer.
+      evidence_source: HUMAN_CLINICAL
+      explanation: The series lists pain referred to the ear among the significant presenting features,
+        which is the referred otalgia this phenotype records.
+    first_seen_at: '2026-12-21T19:33:20.399960+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:20.399960+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:20.399960+00:00'
+    occurrences:
+    - assertion_path: /phenotypes/6
+      evidence_path: /phenotypes/6/evidence/0
+      reference: PMID:6954395
 assessments:
   b6076fd221cd8273471c9d5c94a218736dcda33d5468c363dd3cfceef9fb1df1:
     input_sha256: 4d7bc2ea24222ea23467d9a7d6bafcbc2e2429cc96ee207aa3873829663d3ac1
@@ -527,3 +2599,2467 @@ assessments:
       request_sha256: 39c557e452df84a285fffd36a76a5dd6eb7535d3609b09a985632c91fc78527a
       request_sha256s:
       - 39c557e452df84a285fffd36a76a5dd6eb7535d3609b09a985632c91fc78527a
+  5dc42faa469e044350aacde2b122b5188ff946800aeee2e0c834633788f2c33c:
+    input_sha256: 2827f504cb3eda7f7a25e491bb3eba206c96ba14900e29be9a34bacacabbd722
+    configuration_sha256: 5556d06d121a1beeb1362f24c9ffdd547e64e016fe1d2f440777bde1dab2f651
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:16.414811+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.04
+            PARTIAL: 0.7
+          confidence: 0.55
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.02
+            PARTIAL: 0.23
+          confidence: 0.62
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.82
+            MISMATCH: 0.01
+            PARTIAL: 0.17
+          confidence: 0.73
+        /assertion/environmental_effect:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.04
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.36
+            PARTIAL: 0.45
+          confidence: 0.18
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.07
+            PARTIAL: 0.8
+          confidence: 0.7
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.07
+            PARTIAL: 0.23
+          confidence: 0.55
+      model: jev-1.13.0
+      usage:
+        input_tokens: 7626
+        output_tokens: 320
+      elapsed_seconds: 0.2046
+      request_sha256: ab267b25b225ee25f26aba09af1ea2b3fe1b1d170394dcf1be626b25766f62c0
+      request_sha256s:
+      - ab267b25b225ee25f26aba09af1ea2b3fe1b1d170394dcf1be626b25766f62c0
+  d697eb88ac454a6fa57eb4689a203d2997eb47f6b4da636d9d870279e20a4cdb:
+    input_sha256: 1e2e98434cf20fa4c4cfb93a401fc87d8b4ceb98617d3ee989f1afcae209c7b2
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:16.417940+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.29
+            PARTIAL: 0.61
+          confidence: 0.42
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.12
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.06
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.42
+            PARTIAL: 0.35
+          confidence: 0.13
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.45
+            PARTIAL: 0.5
+          confidence: 0.25
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.21
+            PARTIAL: 0.43
+          confidence: 0.14
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6678
+        output_tokens: 276
+      elapsed_seconds: 0.2284
+      request_sha256: bdc72d44169696d2d8e8adf255372b7d0dadb77418d963cb2cdb07b3b59ffcc4
+      request_sha256s:
+      - bdc72d44169696d2d8e8adf255372b7d0dadb77418d963cb2cdb07b3b59ffcc4
+  4456ba5c51ba392c2b3d3fbc71a23eda9caa9387e145bc80c15f587eb000f159:
+    input_sha256: 2da179220d9e4ce1a9fced2128923c526898f7262bffc81300d625a5b09a56d9
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.134682+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.23
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.83
+            MISMATCH: 0.01
+            PARTIAL: 0.16
+          confidence: 0.74
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.32
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.38
+            PARTIAL: 0.38
+          confidence: 0.07
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.18
+            PARTIAL: 0.77
+          confidence: 0.66
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.05
+            PARTIAL: 0.34
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6674
+        output_tokens: 274
+      elapsed_seconds: 0.1303
+      request_sha256: e59aae31ac600f0c20e646d2ad22687175c78e18303ed4c8305568a3235359c2
+      request_sha256s:
+      - e59aae31ac600f0c20e646d2ad22687175c78e18303ed4c8305568a3235359c2
+  80efb9552429b772b8d1757eed4e228b3beb87481cca2837691bf3a63804d12d:
+    input_sha256: 8ce450d1a9cf81da64f77370d71ce4dc234cdeeaaede53e86a66a683be97e540
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.136206+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.37
+            PARTIAL: 0.58
+          confidence: 0.37
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.17
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.07
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.43
+            PARTIAL: 0.38
+          confidence: 0.14
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.49
+            PARTIAL: 0.49
+          confidence: 0.24
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.15
+            PARTIAL: 0.42
+          confidence: 0.14
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6537
+        output_tokens: 275
+      elapsed_seconds: 0.1632
+      request_sha256: db5cd9492c6f951063f3d9ebcc3b42b38327c9ba283b6778e75b1d059f4f4af4
+      request_sha256s:
+      - db5cd9492c6f951063f3d9ebcc3b42b38327c9ba283b6778e75b1d059f4f4af4
+  9d0b78e721b8a82e93f31ca801dc3b0cb4ac18806dea986b9c7007f9c51a3a2a:
+    input_sha256: b9fc443a52e142da8c053d151eae8af84db80a74a8282c7bf51343fd2239e60c
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.197413+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.54
+            PARTIAL: 0.4
+          confidence: 0.31
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.12
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.17
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.56
+            PARTIAL: 0.32
+          confidence: 0.34
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.71
+            PARTIAL: 0.28
+          confidence: 0.56
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.39
+            PARTIAL: 0.4
+          confidence: 0.1
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6483
+        output_tokens: 280
+      elapsed_seconds: 0.1022
+      request_sha256: 5861ab0a6e0e614eba69c28fdad5dd9802f7f698c744e2898edf938c8afdf85a
+      request_sha256s:
+      - 5861ab0a6e0e614eba69c28fdad5dd9802f7f698c744e2898edf938c8afdf85a
+  261d39ab855ba86b91df5583c081b076ee836770496d86716730c689bc35ab7d:
+    input_sha256: 0924e279ab3673381065c7cd03c743818f43299b4a92df75e9f06934a295be98
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.196920+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.42
+            PARTIAL: 0.51
+          confidence: 0.26
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.02
+            PARTIAL: 0.12
+          confidence: 0.79
+        /assertion/target:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.51
+            PARTIAL: 0.45
+          confidence: 0.26
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.64
+            PARTIAL: 0.23
+          confidence: 0.46
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.76
+            PARTIAL: 0.23
+          confidence: 0.64
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.44
+            MISMATCH: 0.11
+            PARTIAL: 0.45
+          confidence: 0.18
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6492
+        output_tokens: 279
+      elapsed_seconds: 0.1039
+      request_sha256: da3c0ca397d418ae141035c898a395fef975fe3b6d1786363c422e3d1495f63a
+      request_sha256s:
+      - da3c0ca397d418ae141035c898a395fef975fe3b6d1786363c422e3d1495f63a
+  5baf9a5e123093ce7a52a641958d972a8762106bf76705327c19711942b03767:
+    input_sha256: b54ef3d17ba82536be14c7b23b68b24c5b5e7aed150c61a0d1a2dc28523f09a6
+    configuration_sha256: 08c1c08818d9839191aa5c4e9df03e0e7077a9de1b0a1f36ef4a34b270feb639
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.303209+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.04
+            PARTIAL: 0.77
+          confidence: 0.66
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.07
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.7
+            MISMATCH: 0.12
+            PARTIAL: 0.18
+          confidence: 0.55
+        /assertion/conforms_to:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.28
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.16
+            MISMATCH: 0.05
+            PARTIAL: 0.79
+          confidence: 0.68
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.23
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.28
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/biological_processes/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.64
+            PARTIAL: 0.34
+          confidence: 0.46
+        /assertion/biological_processes/0/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.63
+            PARTIAL: 0.35
+          confidence: 0.44
+        /assertion/biological_processes/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.64
+            PARTIAL: 0.35
+          confidence: 0.46
+        /assertion/biological_processes/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.62
+            PARTIAL: 0.35
+          confidence: 0.43
+        /assertion/biological_processes/1/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.68
+            PARTIAL: 0.3
+          confidence: 0.52
+        /assertion/biological_processes/1/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.57
+            PARTIAL: 0.39
+          confidence: 0.35
+      model: jev-1.13.0
+      usage:
+        input_tokens: 15202
+        output_tokens: 715
+      elapsed_seconds: 0.1652
+      request_sha256: 950ecd1c7c8bd77853e6e2ddbcdd20d34f3ece3785607385ffc5f0587b161ae5
+      request_sha256s:
+      - 950ecd1c7c8bd77853e6e2ddbcdd20d34f3ece3785607385ffc5f0587b161ae5
+  5e665f37b888e75ced549b3593d8e9da629c495171223923c5f14e0b87f7dce2:
+    input_sha256: d45dd7780c5aa0c783c0b8f3d6161d797cc0ea9db495095c6cdae4a2304be8e4
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.430613+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.1
+            PARTIAL: 0.65
+          confidence: 0.48
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.06
+            PARTIAL: 0.44
+          confidence: 0.25
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.4
+            MISMATCH: 0.16
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.14
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.13
+            PARTIAL: 0.73
+          confidence: 0.6
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.06
+            PARTIAL: 0.31
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6673
+        output_tokens: 272
+      elapsed_seconds: 0.0889
+      request_sha256: 22688287eafb82e1859b7f1c877f85c08bfadfa1fd85f535d60b89ccf4fd2d7a
+      request_sha256s:
+      - 22688287eafb82e1859b7f1c877f85c08bfadfa1fd85f535d60b89ccf4fd2d7a
+  d069643a3a614f79366dac1940008073a47e3eed10a0f43b5143474014daf49a:
+    input_sha256: fce91cc26e5a6ad72fd34c7aaa1a2f0df41d97cbccdb327becc63e919365a89e
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.428976+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.17
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.1
+            PARTIAL: 0.29
+          confidence: 0.42
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.17
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.33
+            PARTIAL: 0.64
+          confidence: 0.46
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.62
+            MISMATCH: 0.1
+            PARTIAL: 0.28
+          confidence: 0.43
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6718
+        output_tokens: 271
+      elapsed_seconds: 0.1385
+      request_sha256: 26634c3a4b3a1074c1e7a74f835f4e2ef0bc117ff9c3601ceb8e67593eb78b80
+      request_sha256s:
+      - 26634c3a4b3a1074c1e7a74f835f4e2ef0bc117ff9c3601ceb8e67593eb78b80
+  97721db55468794a89b49306445cef098acfc4cea6921b6a75da2692d9849177:
+    input_sha256: c8325c39585b30699573512b9bb55128365afec9c36f594bae345b8de74e8891
+    configuration_sha256: 08c1c08818d9839191aa5c4e9df03e0e7077a9de1b0a1f36ef4a34b270feb639
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.429980+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.04
+            PARTIAL: 0.74
+          confidence: 0.61
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.04
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.03
+            PARTIAL: 0.29
+          confidence: 0.52
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.63
+            MISMATCH: 0.12
+            PARTIAL: 0.25
+          confidence: 0.44
+        /assertion/conforms_to:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.27
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.07
+            PARTIAL: 0.82
+          confidence: 0.73
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.17
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.28
+            PARTIAL: 0.53
+          confidence: 0.3
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.08
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.14
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.08
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/biological_processes/1/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.07
+            PARTIAL: 0.64
+          confidence: 0.46
+        /assertion/biological_processes/1/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.11
+            PARTIAL: 0.77
+          confidence: 0.66
+        /assertion/biological_processes/1/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.08
+            PARTIAL: 0.65
+          confidence: 0.48
+      model: jev-1.13.0
+      usage:
+        input_tokens: 15155
+        output_tokens: 703
+      elapsed_seconds: 0.1429
+      request_sha256: e77c18bdefdc4f7b7d306620f36fc570cae545c01d809d8b62c891142d66fff9
+      request_sha256s:
+      - e77c18bdefdc4f7b7d306620f36fc570cae545c01d809d8b62c891142d66fff9
+  ce087ff4e981a71a8f9d483f454604ea9e1575350336dd461ed6c0826a100c30:
+    input_sha256: 10b5f982107fa037e8a0c346fc8ac7b35c2f4b06a22633444762adc30a88d823
+    configuration_sha256: 2c331dbf8e4431df42dcf4dab73418b9209d6e50fad5f18bd3a727995552a4cf
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.522309+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.03
+            PARTIAL: 0.82
+          confidence: 0.73
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.06
+            PARTIAL: 0.65
+          confidence: 0.48
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.29
+            PARTIAL: 0.2
+          confidence: 0.26
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.04
+            PARTIAL: 0.84
+          confidence: 0.76
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.19
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.23
+            PARTIAL: 0.52
+          confidence: 0.28
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.05
+            PARTIAL: 0.78
+          confidence: 0.67
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.04
+            PARTIAL: 0.79
+          confidence: 0.68
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.11
+            PARTIAL: 0.76
+          confidence: 0.64
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10876
+        output_tokens: 492
+      elapsed_seconds: 0.1675
+      request_sha256: cf98c20a725dce994ab77777cbe05d41cc35963c18d1d02d390b1c140a88921d
+      request_sha256s:
+      - cf98c20a725dce994ab77777cbe05d41cc35963c18d1d02d390b1c140a88921d
+  db25236e494c6c654d98235e6c973c22f9e0c3b6941b67ce0146f3f527775a0c:
+    input_sha256: d483b071b4b3a325a06193a770d2c8d2d9f7c7a4a8f994700b4f311583b6df35
+    configuration_sha256: 2c331dbf8e4431df42dcf4dab73418b9209d6e50fad5f18bd3a727995552a4cf
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.584238+00:00'
+    result:
+      answers:
+        /:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.47
+            PARTIAL: 0.43
+          confidence: 0.2
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.04
+            PARTIAL: 0.27
+          confidence: 0.53
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.6
+            PARTIAL: 0.27
+          confidence: 0.4
+        /assertion/biological_scale:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.65
+            PARTIAL: 0.11
+          confidence: 0.48
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.35
+            PARTIAL: 0.44
+          confidence: 0.16
+        /assertion/cell_types/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.79
+            PARTIAL: 0.17
+          confidence: 0.68
+        /assertion/cell_types/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.61
+            PARTIAL: 0.22
+          confidence: 0.42
+        /assertion/biological_processes/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.84
+            PARTIAL: 0.14
+          confidence: 0.76
+        /assertion/biological_processes/0/modifier:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.92
+            PARTIAL: 0.07
+          confidence: 0.88
+        /assertion/biological_processes/0/term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.82
+            PARTIAL: 0.16
+          confidence: 0.73
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10852
+        output_tokens: 509
+      elapsed_seconds: 0.1305
+      request_sha256: 493d25a283371f1e03284e7afe061e8fff96b3c8e477c0d839e08f044d90f81c
+      request_sha256s:
+      - 493d25a283371f1e03284e7afe061e8fff96b3c8e477c0d839e08f044d90f81c
+  d0afac7c6ccc7886ae1b4fe42de376f97b57ecc16aba64a82a55434e549d73e8:
+    input_sha256: 2bf1799337db339606c52703ff8f7b5cfa2dca824d05416859708adec7b04e42
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.716926+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.18
+            PARTIAL: 0.72
+          confidence: 0.58
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.15
+            PARTIAL: 0.24
+          confidence: 0.42
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.22
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.51
+            PARTIAL: 0.45
+          confidence: 0.26
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.67
+            MISMATCH: 0.05
+            PARTIAL: 0.28
+          confidence: 0.5
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6601
+        output_tokens: 273
+      elapsed_seconds: 0.1609
+      request_sha256: 010e884a53897cd30d14c7a8e81432e398f2a7ba02ad51a843bf0d4cb6a33c4b
+      request_sha256s:
+      - 010e884a53897cd30d14c7a8e81432e398f2a7ba02ad51a843bf0d4cb6a33c4b
+  55748ebd8f30def46955ef47081191320b5858b5e7b728f66c676500ae8ad7ef:
+    input_sha256: 8756c064993a4f84f8fa3baf5a9dcd3c7e3ed8795e65560ab6d4a33ac12bfb58
+    configuration_sha256: 2c331dbf8e4431df42dcf4dab73418b9209d6e50fad5f18bd3a727995552a4cf
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.718061+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.5
+            MISMATCH: 0.03
+            PARTIAL: 0.47
+          confidence: 0.25
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.05
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.03
+            PARTIAL: 0.24
+          confidence: 0.6
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.09
+            PARTIAL: 0.15
+          confidence: 0.64
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.03
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.17
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.24
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/biological_processes/0/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.77
+            MISMATCH: 0.02
+            PARTIAL: 0.21
+          confidence: 0.66
+        /assertion/biological_processes/0/modifier:
+          label: MATCH
+          probabilities:
+            MATCH: 0.95
+            MISMATCH: 0.0
+            PARTIAL: 0.05
+          confidence: 0.92
+        /assertion/biological_processes/0/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.03
+            PARTIAL: 0.31
+          confidence: 0.49
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10880
+        output_tokens: 488
+      elapsed_seconds: 0.1595
+      request_sha256: 316b7e05450c67f0ea922a9d7853bf4d3eeb0a0b4beafc4372afaa755c6465ff
+      request_sha256s:
+      - 316b7e05450c67f0ea922a9d7853bf4d3eeb0a0b4beafc4372afaa755c6465ff
+  5ea802c7fc3377d42ba932b2b07a069d3489a62a68ed677b2698cd5b1e39c172:
+    input_sha256: e368f666690283df977791392165649bd1882f6c92c1587a7a1cc9e1a17c39f9
+    configuration_sha256: 2c331dbf8e4431df42dcf4dab73418b9209d6e50fad5f18bd3a727995552a4cf
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.880254+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.03
+            PARTIAL: 0.86
+          confidence: 0.79
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.55
+            MISMATCH: 0.03
+            PARTIAL: 0.42
+          confidence: 0.33
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.04
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.23
+            PARTIAL: 0.25
+          confidence: 0.28
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.02
+            PARTIAL: 0.89
+          confidence: 0.83
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.16
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.14
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.04
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.02
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.04
+            PARTIAL: 0.73
+          confidence: 0.6
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10878
+        output_tokens: 492
+      elapsed_seconds: 0.1966
+      request_sha256: 4b17fcf555ca3a8c712b85251dec67d1112d7d8e7cbdb9fa65dea66c5a84d841
+      request_sha256s:
+      - 4b17fcf555ca3a8c712b85251dec67d1112d7d8e7cbdb9fa65dea66c5a84d841
+  6e0384bbfcce515bde444e60efa15f76d7746a17bc6d2e74a0b9e11fb90ed9d3:
+    input_sha256: 8fda088f049d37cf29e9d9e84ea3832a0c13090f7f022db8bc7c0ffa96fb060e
+    configuration_sha256: 2c331dbf8e4431df42dcf4dab73418b9209d6e50fad5f18bd3a727995552a4cf
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:17.881995+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.11
+            PARTIAL: 0.82
+          confidence: 0.73
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.02
+            PARTIAL: 0.12
+          confidence: 0.79
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.08
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/biological_scale:
+          label: MATCH
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.27
+            PARTIAL: 0.25
+          confidence: 0.22
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.12
+            PARTIAL: 0.84
+          confidence: 0.76
+        /assertion/cell_types/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.25
+            PARTIAL: 0.46
+          confidence: 0.19
+        /assertion/cell_types/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.23
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/biological_processes/0/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.16
+            PARTIAL: 0.77
+          confidence: 0.66
+        /assertion/biological_processes/0/modifier:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.12
+            PARTIAL: 0.79
+          confidence: 0.68
+        /assertion/biological_processes/0/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.11
+            PARTIAL: 0.78
+          confidence: 0.67
+      model: jev-1.13.0
+      usage:
+        input_tokens: 10904
+        output_tokens: 492
+      elapsed_seconds: 0.1842
+      request_sha256: 62cc81a6f8d172f398f466999a581b7680fba8cf876135f310ede47ea2a4b68a
+      request_sha256s:
+      - 62cc81a6f8d172f398f466999a581b7680fba8cf876135f310ede47ea2a4b68a
+  40fe2fc9ce0f777366d9d73e9d46c2c5f9d8e6132ab1dbd4be3caec41ddc618a:
+    input_sha256: e84a7ec07a2c7536dfa828e7fe73c906a881be71649cb5be1f6287fc4c8e3949
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.079895+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.05
+            PARTIAL: 0.67
+          confidence: 0.5
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.25
+            PARTIAL: 0.58
+          confidence: 0.37
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.17
+            PARTIAL: 0.47
+          confidence: 0.2
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.11
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.02
+            PARTIAL: 0.57
+          confidence: 0.35
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.43
+            MISMATCH: 0.08
+            PARTIAL: 0.49
+          confidence: 0.24
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6588
+        output_tokens: 274
+      elapsed_seconds: 0.1609
+      request_sha256: 6872d849083ec413ddfda62cc4e137c98776a6c82e8b04ebd0b73f8f695eda52
+      request_sha256s:
+      - 6872d849083ec413ddfda62cc4e137c98776a6c82e8b04ebd0b73f8f695eda52
+  f5c07899ebfb8ddd2da56aeaae38f868e22bd9b0a4ae3200d7091bbbf5760d4e:
+    input_sha256: f46f65c7bb7d9fb323175c8d3177fe3f317cbe9a8b2d7e83f49ab654683913fc
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.081399+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.23
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.12
+            PARTIAL: 0.62
+          confidence: 0.43
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.11
+            PARTIAL: 0.35
+          confidence: 0.31
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.35
+            PARTIAL: 0.37
+          confidence: 0.06
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.13
+            PARTIAL: 0.74
+          confidence: 0.61
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.32
+            PARTIAL: 0.39
+          confidence: 0.09
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6517
+        output_tokens: 273
+      elapsed_seconds: 0.1858
+      request_sha256: ec6dfe864a87eed8b1e027f32609129f65115e5b864e41194cd38791818ef004
+      request_sha256s:
+      - ec6dfe864a87eed8b1e027f32609129f65115e5b864e41194cd38791818ef004
+  0e4d494f69115f027ff500530f1f187f5fab4684e197cbf58f4d076e67fa51ec:
+    input_sha256: 9498da6e27a1f07c534698141144b1771092e95333ad028ec450b5204cc7b18d
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.272245+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.33
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.05
+            PARTIAL: 0.56
+          confidence: 0.34
+        /assertion/target:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.25
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.23
+            MISMATCH: 0.5
+            PARTIAL: 0.27
+          confidence: 0.25
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.05
+            MISMATCH: 0.35
+            PARTIAL: 0.6
+          confidence: 0.4
+        /about/context/0/value:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.28
+            PARTIAL: 0.4
+          confidence: 0.1
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6508
+        output_tokens: 276
+      elapsed_seconds: 0.1555
+      request_sha256: 22b2a47f6c182ef8dc546c7f9c123ec88cf1965d81b1cecef61d1b57d914c715
+      request_sha256s:
+      - 22b2a47f6c182ef8dc546c7f9c123ec88cf1965d81b1cecef61d1b57d914c715
+  c598c70f52704d569a5a9bf716aeeb97fbf422614be2883bda1174bc9cf2b212:
+    input_sha256: c17148f3671a7879c6b64f6acc5f2d0e920f61ca5773ec1a025f844a09d14c07
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.273120+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.14
+            PARTIAL: 0.68
+          confidence: 0.52
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.04
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.03
+            PARTIAL: 0.23
+          confidence: 0.61
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.11
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.13
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.11
+            PARTIAL: 0.37
+          confidence: 0.28
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6540
+        output_tokens: 272
+      elapsed_seconds: 0.1042
+      request_sha256: caab2c148f993c2bbc37a35e751fcabb3b23b00872d2cea7a8087fc36c902f04
+      request_sha256s:
+      - caab2c148f993c2bbc37a35e751fcabb3b23b00872d2cea7a8087fc36c902f04
+  6379398a9b220a3a89e7e3a67da94763ebf9fa1f6e133c215f3e7119dfb5052a:
+    input_sha256: 8f2a6eb31806ff79cf1c484c2541f3e49b8a150b6097dde278a7e66a422434b9
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.481061+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.12
+            PARTIAL: 0.62
+          confidence: 0.43
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.03
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.02
+            PARTIAL: 0.17
+          confidence: 0.72
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.11
+            PARTIAL: 0.54
+          confidence: 0.31
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.19
+            PARTIAL: 0.71
+          confidence: 0.56
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.09
+            PARTIAL: 0.3
+          confidence: 0.42
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6537
+        output_tokens: 272
+      elapsed_seconds: 0.1801
+      request_sha256: 8d3d94a048f778ae13190d3e00f2c3b796176fa48e832c24db031b8a17df67a1
+      request_sha256s:
+      - 8d3d94a048f778ae13190d3e00f2c3b796176fa48e832c24db031b8a17df67a1
+  ebde7e7fd01cc185e31196a82b85713b2670034cb8330d3c8c010315654b68f3:
+    input_sha256: d683300c2ebaca43c577199aaff0558334780ac6bed1d4fb5340d7ed11307a0b
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.480202+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.09
+            PARTIAL: 0.59
+          confidence: 0.38
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.02
+            PARTIAL: 0.13
+          confidence: 0.77
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.02
+            PARTIAL: 0.14
+          confidence: 0.76
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.18
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.22
+            PARTIAL: 0.63
+          confidence: 0.44
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.21
+            PARTIAL: 0.26
+          confidence: 0.3
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6492
+        output_tokens: 271
+      elapsed_seconds: 0.1864
+      request_sha256: 0d90a5f730922b767fc4e9f85ca8057989d5fa9978f0cfa9b077df5bd56ca39f
+      request_sha256s:
+      - 0d90a5f730922b767fc4e9f85ca8057989d5fa9978f0cfa9b077df5bd56ca39f
+  b57a84598dbbfea56300c16801a7d23c9cd2bb48352d6bf643b31511c7439a1a:
+    input_sha256: 76834edaa9819788ba4a97d386ddaff90485a315e999dd26ed53221c47a5f611
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.700216+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.11
+            PARTIAL: 0.64
+          confidence: 0.46
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.84
+            MISMATCH: 0.02
+            PARTIAL: 0.14
+          confidence: 0.76
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.21
+            PARTIAL: 0.71
+          confidence: 0.56
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.42
+            PARTIAL: 0.55
+          confidence: 0.33
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.51
+            MISMATCH: 0.19
+            PARTIAL: 0.3
+          confidence: 0.26
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6478
+        output_tokens: 271
+      elapsed_seconds: 0.2359
+      request_sha256: 075e9f348d8fe4c471f0a8718d38b473e2fa0b32973ed5fa89de5ac645748afe
+      request_sha256s:
+      - 075e9f348d8fe4c471f0a8718d38b473e2fa0b32973ed5fa89de5ac645748afe
+  f94acc86ad7aa3fed974dc0d2883c17549a9a250d73a2eb3df3f6eacc9bf1ff1:
+    input_sha256: 9b3f0d23c9da3b210d7adf9fc6024402329f44ddf86005e8999a0eee6a49a0a1
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.701082+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.25
+            PARTIAL: 0.71
+          confidence: 0.56
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.05
+            PARTIAL: 0.57
+          confidence: 0.35
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.09
+            PARTIAL: 0.39
+          confidence: 0.28
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.27
+            PARTIAL: 0.67
+          confidence: 0.5
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.01
+            MISMATCH: 0.44
+            PARTIAL: 0.55
+          confidence: 0.33
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.11
+            PARTIAL: 0.32
+          confidence: 0.35
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6537
+        output_tokens: 272
+      elapsed_seconds: 0.1682
+      request_sha256: ea00fbc3ce6072e6c746fe13584e8adba13202f235376f14adda9bd25576af79
+      request_sha256s:
+      - ea00fbc3ce6072e6c746fe13584e8adba13202f235376f14adda9bd25576af79
+  15daa83f269ce68087df42af64d1065d00331ca4a5a020f75a086b491a283828:
+    input_sha256: b8656455b02cfe83700db164e8fbee1824530ab9d8e90ee8e4350dd3c9e13506
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.938644+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.06
+            PARTIAL: 0.69
+          confidence: 0.53
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.02
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.04
+            PARTIAL: 0.18
+          confidence: 0.67
+        /assertion/causal_link_type:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.14
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.2
+            PARTIAL: 0.76
+          confidence: 0.64
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.09
+            PARTIAL: 0.27
+          confidence: 0.46
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6560
+        output_tokens: 272
+      elapsed_seconds: 0.1875
+      request_sha256: 2cd419ead44ff81503c0dcbff8a0f8965329de6a173f07d24a083a1f4f7ff42e
+      request_sha256s:
+      - 2cd419ead44ff81503c0dcbff8a0f8965329de6a173f07d24a083a1f4f7ff42e
+  c0ed0a20510346f764ecb92e1428b25f8752d92cff87ea0733f8a0a9db87bc5a:
+    input_sha256: 2e771123d449d8564ae7764bec1e244e7306df7a0cd000891c656b896b46b99e
+    configuration_sha256: b25667e0c8fe11c2c6e44ee4c031827c5341ce40e7b408c6f1fad31bef6663c7
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:18.940784+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.13
+            PARTIAL: 0.79
+          confidence: 0.68
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.12
+            PARTIAL: 0.78
+          confidence: 0.67
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.09
+            PARTIAL: 0.38
+          confidence: 0.3
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.58
+            MISMATCH: 0.06
+            PARTIAL: 0.36
+          confidence: 0.37
+        /assertion/frequency:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.62
+            PARTIAL: 0.36
+          confidence: 0.43
+        /assertion/diagnostic:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.22
+            MISMATCH: 0.1
+            PARTIAL: 0.68
+          confidence: 0.52
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.25
+            MISMATCH: 0.09
+            PARTIAL: 0.66
+          confidence: 0.49
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.61
+            MISMATCH: 0.04
+            PARTIAL: 0.35
+          confidence: 0.42
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.53
+            MISMATCH: 0.05
+            PARTIAL: 0.42
+          confidence: 0.3
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9185
+        output_tokens: 414
+      elapsed_seconds: 0.1637
+      request_sha256: 7483e17852ad5474b6cc5b83935bdc77d4746d689cfaca06f4d29f108f0f1288
+      request_sha256s:
+      - 7483e17852ad5474b6cc5b83935bdc77d4746d689cfaca06f4d29f108f0f1288
+  f29d75ee9642d2d0b498ab36bdd65439b9a22221a61fa8f4aef8af1b47866f94:
+    input_sha256: 1705fac59c601b60d600ebfb34a8f0caeca5a3cb2ae9c340b450333edb6a97cc
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:19.195517+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.29
+            MISMATCH: 0.05
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.52
+            MISMATCH: 0.03
+            PARTIAL: 0.45
+          confidence: 0.28
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.04
+            PARTIAL: 0.24
+          confidence: 0.58
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.8
+            MISMATCH: 0.01
+            PARTIAL: 0.19
+          confidence: 0.7
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.15
+            PARTIAL: 0.82
+          confidence: 0.73
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.25
+            PARTIAL: 0.68
+          confidence: 0.52
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.69
+            MISMATCH: 0.02
+            PARTIAL: 0.29
+          confidence: 0.53
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.02
+            PARTIAL: 0.26
+          confidence: 0.58
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8278
+        output_tokens: 364
+      elapsed_seconds: 0.1847
+      request_sha256: 67ba39098422cfa2021e06b7a4d0a5c1148c35a6e5016aad197da5064e510b91
+      request_sha256s:
+      - 67ba39098422cfa2021e06b7a4d0a5c1148c35a6e5016aad197da5064e510b91
+  7a9c3137aec315393855b59d006afe41be6b9f143517f364500efacc85eed699:
+    input_sha256: 78b2d7fb84222a8eaad61f4f7f74e3e83afba9a39a201f5a9ab34ee7a4059813
+    configuration_sha256: b25667e0c8fe11c2c6e44ee4c031827c5341ce40e7b408c6f1fad31bef6663c7
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:19.193967+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.1
+            PARTIAL: 0.82
+          confidence: 0.73
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.32
+            MISMATCH: 0.05
+            PARTIAL: 0.63
+          confidence: 0.44
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.07
+            PARTIAL: 0.27
+          confidence: 0.49
+        /assertion/name:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.1
+            PARTIAL: 0.55
+          confidence: 0.33
+        /assertion/frequency:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.0
+            MISMATCH: 0.63
+            PARTIAL: 0.37
+          confidence: 0.44
+        /assertion/diagnostic:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.08
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.06
+            PARTIAL: 0.73
+          confidence: 0.6
+        /assertion/phenotype_term/preferred_term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.27
+            MISMATCH: 0.12
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/phenotype_term/term:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.13
+            PARTIAL: 0.63
+          confidence: 0.44
+      model: jev-1.13.0
+      usage:
+        input_tokens: 9176
+        output_tokens: 417
+      elapsed_seconds: 0.1348
+      request_sha256: 85628ec8bed60e456ea7fb5155826cbaf3d347c9f5355ef4673f938e02edbaca
+      request_sha256s:
+      - 85628ec8bed60e456ea7fb5155826cbaf3d347c9f5355ef4673f938e02edbaca
+  5dfc5dc99f5aa19fdb12c11a5e77a77bd0dada12972788a8a66042592d6958da:
+    input_sha256: aae61729bef2d445df810d304dbfa3c44680f20b098ea30a1345970f31a231b6
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:19.464103+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.73
+            MISMATCH: 0.01
+            PARTIAL: 0.26
+          confidence: 0.6
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.01
+            PARTIAL: 0.18
+          confidence: 0.72
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.74
+            MISMATCH: 0.07
+            PARTIAL: 0.19
+          confidence: 0.61
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.96
+            MISMATCH: 0.0
+            PARTIAL: 0.04
+          confidence: 0.94
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.03
+            PARTIAL: 0.86
+          confidence: 0.79
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.31
+            MISMATCH: 0.19
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.01
+            PARTIAL: 0.11
+          confidence: 0.82
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8225
+        output_tokens: 363
+      elapsed_seconds: 0.1456
+      request_sha256: 57843014a17e8d589be4860fd43f5c57eb2f9e26f7d40aed7a302206e09567cb
+      request_sha256s:
+      - 57843014a17e8d589be4860fd43f5c57eb2f9e26f7d40aed7a302206e09567cb
+  ab97ef6bb4f97736e485221cc2b26eeeb787fe5416da1539a0855bb453eac249:
+    input_sha256: c9dfa154395ce08313761439b2d09b5183ebd7b4872112880461b85df63f32a6
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:19.465119+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.42
+            MISMATCH: 0.05
+            PARTIAL: 0.53
+          confidence: 0.3
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.46
+            MISMATCH: 0.03
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.72
+            MISMATCH: 0.04
+            PARTIAL: 0.24
+          confidence: 0.58
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.91
+            MISMATCH: 0.01
+            PARTIAL: 0.08
+          confidence: 0.86
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.02
+            PARTIAL: 0.88
+          confidence: 0.82
+        /assertion/description:
+          label: MATCH
+          probabilities:
+            MATCH: 0.54
+            MISMATCH: 0.04
+            PARTIAL: 0.42
+          confidence: 0.31
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.01
+            PARTIAL: 0.14
+          confidence: 0.77
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8270
+        output_tokens: 364
+      elapsed_seconds: 0.1459
+      request_sha256: 309669b7c86dd99d1fafc475d803ec944d04e829f2d0d46d3c1ae4353e21a793
+      request_sha256s:
+      - 309669b7c86dd99d1fafc475d803ec944d04e829f2d0d46d3c1ae4353e21a793
+  9ef3f234254a9662769baa05f47b056712dcea97f52769ab68c5f5d7b8448263:
+    input_sha256: 852c1440bcd73d47d849b64b4a74b08dd410fa0c168556abfaf81aa869586f9d
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:19.752404+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.45
+            MISMATCH: 0.04
+            PARTIAL: 0.51
+          confidence: 0.26
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.47
+            MISMATCH: 0.02
+            PARTIAL: 0.51
+          confidence: 0.26
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.75
+            MISMATCH: 0.03
+            PARTIAL: 0.22
+          confidence: 0.62
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.89
+            MISMATCH: 0.01
+            PARTIAL: 0.1
+          confidence: 0.83
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.03
+            PARTIAL: 0.9
+          confidence: 0.85
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.24
+            PARTIAL: 0.59
+          confidence: 0.38
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.86
+            MISMATCH: 0.01
+            PARTIAL: 0.13
+          confidence: 0.79
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.01
+            PARTIAL: 0.21
+          confidence: 0.67
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8265
+        output_tokens: 365
+      elapsed_seconds: 0.1465
+      request_sha256: 39cf57e247003d0c2d3bccacdeacf21f8135d1dbbc55c9a3b71764b1c24d49a3
+      request_sha256s:
+      - 39cf57e247003d0c2d3bccacdeacf21f8135d1dbbc55c9a3b71764b1c24d49a3
+  d802594a060920df175ae6be3ddfc247ce0df0f95e7f546df2c06e1af89bc27d:
+    input_sha256: d42348fed8c6b752c14f28c2fb23217f5b8d251a16f99bd1121cc79af154e9bf
+    configuration_sha256: 766b2a0652bd89b3515aaf77faa1b2e3e3e771ace8855af0cd93f69921a4375f
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:19.751656+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.18
+            PARTIAL: 0.79
+          confidence: 0.68
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.36
+            MISMATCH: 0.04
+            PARTIAL: 0.6
+          confidence: 0.4
+        /assertion/target:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.03
+            PARTIAL: 0.26
+          confidence: 0.56
+        /assertion/causal_link_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.49
+            PARTIAL: 0.38
+          confidence: 0.24
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.18
+            PARTIAL: 0.79
+          confidence: 0.68
+        /about/context/0/value:
+          label: MATCH
+          probabilities:
+            MATCH: 0.57
+            MISMATCH: 0.1
+            PARTIAL: 0.33
+          confidence: 0.35
+      model: jev-1.13.0
+      usage:
+        input_tokens: 6452
+        output_tokens: 274
+      elapsed_seconds: 0.1473
+      request_sha256: 88183c180e0b9bf5baab9ab9833058cf13c984761e46df8d84cdde6b4ef918e6
+      request_sha256s:
+      - 88183c180e0b9bf5baab9ab9833058cf13c984761e46df8d84cdde6b4ef918e6
+  a1ee4257fcc506bc910143958e67ab9c9ac544ef152d320c40d803caecc696f2:
+    input_sha256: 71632da76704300929faed274943ac85b02780ac244d59166db19daea872b553
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:20.049991+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.66
+            MISMATCH: 0.02
+            PARTIAL: 0.32
+          confidence: 0.49
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.76
+            MISMATCH: 0.02
+            PARTIAL: 0.22
+          confidence: 0.64
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.06
+            PARTIAL: 0.15
+          confidence: 0.68
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.94
+            MISMATCH: 0.0
+            PARTIAL: 0.06
+          confidence: 0.91
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.03
+            PARTIAL: 0.86
+          confidence: 0.79
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.44
+            PARTIAL: 0.5
+          confidence: 0.25
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.87
+            MISMATCH: 0.01
+            PARTIAL: 0.12
+          confidence: 0.8
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.85
+            MISMATCH: 0.01
+            PARTIAL: 0.14
+          confidence: 0.77
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8222
+        output_tokens: 363
+      elapsed_seconds: 0.1607
+      request_sha256: 1d0ef0a820a289857872e9776fd025c45758e6a8eb98dee4fb945c540d11cdf0
+      request_sha256s:
+      - 1d0ef0a820a289857872e9776fd025c45758e6a8eb98dee4fb945c540d11cdf0
+  9d6d1860f3fc18f1aa182ae19db983d8e3541d5e638cc2773dd7c29a1d2dcddb:
+    input_sha256: 3126624bdfb577ed30daf907a72b2b228c6eaac0f973784a7aafc3c81e6930a9
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:20.051253+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.26
+            MISMATCH: 0.08
+            PARTIAL: 0.66
+          confidence: 0.49
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.35
+            MISMATCH: 0.04
+            PARTIAL: 0.61
+          confidence: 0.42
+        /assertion/category:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.3
+            MISMATCH: 0.31
+            PARTIAL: 0.39
+          confidence: 0.09
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.71
+            MISMATCH: 0.02
+            PARTIAL: 0.27
+          confidence: 0.56
+        /assertion/frequency:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.61
+            PARTIAL: 0.35
+          confidence: 0.42
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.18
+            MISMATCH: 0.13
+            PARTIAL: 0.69
+          confidence: 0.53
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.68
+            MISMATCH: 0.02
+            PARTIAL: 0.3
+          confidence: 0.52
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.59
+            MISMATCH: 0.03
+            PARTIAL: 0.38
+          confidence: 0.38
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8239
+        output_tokens: 368
+      elapsed_seconds: 0.1429
+      request_sha256: 36f99ceb44668b99ef7f27f4a076f0c460d9e9145a23ffe78853f3ebc61cb32b
+      request_sha256s:
+      - 36f99ceb44668b99ef7f27f4a076f0c460d9e9145a23ffe78853f3ebc61cb32b
+  6b4dd0fce0c9c5b8f613b0a9f492b288b0a2d43c39ad5fe140e3536ef57af671:
+    input_sha256: 7f45177a22da6cf99f24e2740c5c3bb84385ef8d372ab5bf373c53c1308d2912
+    configuration_sha256: 595557c1f409846170eca0ce4fafaa32779b09f71a727aaf9bf21c4bf3a14a34
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:20.399960+00:00'
+    result:
+      answers:
+        /:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.48
+            MISMATCH: 0.03
+            PARTIAL: 0.49
+          confidence: 0.24
+        /about/disease:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.49
+            MISMATCH: 0.02
+            PARTIAL: 0.49
+          confidence: 0.24
+        /assertion/category:
+          label: MATCH
+          probabilities:
+            MATCH: 0.78
+            MISMATCH: 0.06
+            PARTIAL: 0.16
+          confidence: 0.67
+        /assertion/name:
+          label: MATCH
+          probabilities:
+            MATCH: 0.88
+            MISMATCH: 0.01
+            PARTIAL: 0.11
+          confidence: 0.82
+        /assertion/frequency:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.05
+            PARTIAL: 0.92
+          confidence: 0.88
+        /assertion/description:
+          label: PARTIAL
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.13
+            PARTIAL: 0.48
+          confidence: 0.22
+        /assertion/phenotype_term/preferred_term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.81
+            MISMATCH: 0.01
+            PARTIAL: 0.18
+          confidence: 0.72
+        /assertion/phenotype_term/term:
+          label: MATCH
+          probabilities:
+            MATCH: 0.79
+            MISMATCH: 0.01
+            PARTIAL: 0.2
+          confidence: 0.68
+      model: jev-1.13.0
+      usage:
+        input_tokens: 8275
+        output_tokens: 365
+      elapsed_seconds: 0.1239
+      request_sha256: b2e6a5328f362bada529feadf38e1f936ff525f936e221e4d160fc5ed3d319de
+      request_sha256s:
+      - b2e6a5328f362bada529feadf38e1f936ff525f936e221e4d160fc5ed3d319de

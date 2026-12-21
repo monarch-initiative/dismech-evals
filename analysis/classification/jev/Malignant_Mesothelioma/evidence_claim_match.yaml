@@ -2864,6 +2864,82 @@ inputs:
     - assertion_path: /treatments/3
       evidence_path: /treatments/3/evidence/0
       reference: DOI:10.5603/ocp.100725
+  b6a5aea760634caf6a796e33d41e804036f8ad15d49e25f844bd07809b8f9a49:
+    claim:
+      about:
+        disease:
+          name: Malignant Mesothelioma
+          disease_term:
+            preferred_term: malignant mesothelioma
+            term:
+              id: MONDO:0006292
+              label: malignant mesothelioma
+        context: []
+      assertion_type: Definition
+      assertion:
+        name: 'HDR UK Phenotype Library PH258: Primary Malignancy_Mesothelioma'
+        definition_type: PHENOTYPE_ALGORITHM
+        source_reference: HDRUK:PH258
+        description: HDR UK Phenotype Library phenotype PH258 (version 516; Clinical-Coded Phenotype template).
+          The code lists below are the library's resolved code export, one per concept. How the concepts
+          combine (any one code, a code together with a prescription, a count within a window) is set
+          out in the library's own definition and implementation text, cached with the record; this transcription
+          does not restate it.
+        scope: 'UK EHR: CPRD GOLD; HES Admitted Patient Care data for CPRD GOLD'
+        criteria_sets:
+        - name: Library concept code lists
+          description: One item per concept in the library's resolved code export.
+          inclusion_criteria:
+          - preferred_term: Primary Malignancy_Mesothelioma - Primary care
+            code_lists:
+            - name: Primary Malignancy_Mesothelioma - Primary care
+              code_system: READ2
+              source_reference: HDRUK:PH258
+              codes:
+              - id: READ2:BBP1.00
+                label: '[M]Mesothelioma, malignant'
+              - id: READ2:BBP3.11
+                label: '[M]Sarcomatoid mesothelioma'
+              - id: READ2:BBP5.00
+                label: '[M]Epithelioid mesothelioma, malignant'
+              - id: READ2:BBP7.00
+                label: '[M]Mesothelioma, biphasic type, malignant'
+          - preferred_term: Primary Malignancy_Mesothelioma - Secondary care - Diagnoses
+            code_lists:
+            - name: Primary Malignancy_Mesothelioma - Secondary care - Diagnoses
+              code_system: ICD10
+              source_reference: HDRUK:PH258
+              codes:
+              - id: ICD10:C45
+                label: Mesothelioma
+        notes: 'Transcribed from https://phenotypes.healthdatagateway.org/phenotypes/PH258/version/516/detail/
+          by `just hdruk-definition`. HDR UK tags the record MONDO:0006292 (malignant mesothelioma). Coding
+          systems with no dismech code system, not transcribed: Med codes (4 codes). The library record
+          has no validation section.'
+      selected_evidence:
+        snippet: Ontology | MONDO:0006292 malignant mesothelioma
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: HDRUK:PH258
+      evidence_source: OTHER
+      reference_title: Primary Malignancy_Mesothelioma
+      explanation: The library record's own ontology tag names this disease; the code lists are checked
+        code by code against the same record by `just check-codelists`.
+    first_seen_at: '2026-12-21T20:10:20.739522+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T20:10:20.739522+00:00'
+    active: true
+    active_as_of: '2026-12-21T20:10:20.739522+00:00'
+    occurrences:
+    - assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      reference: HDRUK:PH258
 assessments:
   3ddacb8693ceb47ee362ebd21c9500f7872200065c4a36582c5fb79341e8241c:
     input_sha256: 3548332af28fcad6056763e61a6c2451024563a3efe395a7ff67a39945d77cab
@@ -7130,3 +7206,216 @@ assessments:
       request_sha256: c1297224bf0e75f511021cae9dfe358a6fb9cd37053650f732d7eb2dd6d54b22
       request_sha256s:
       - c1297224bf0e75f511021cae9dfe358a6fb9cd37053650f732d7eb2dd6d54b22
+  13b13155c42bd99ebb1d4f901115b5f23b651059068c29cf534e75b1f6e5753c:
+    input_sha256: b6a5aea760634caf6a796e33d41e804036f8ad15d49e25f844bd07809b8f9a49
+    configuration_sha256: 30fd3cb76d80707d47ed78cac2e6caa5705b9b69efadfa9e0aa94dccbd84b64a
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T20:10:20.739522+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.56
+            MISMATCH: 0.09
+            PARTIAL: 0.35
+          confidence: 0.34
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.55
+            PARTIAL: 0.25
+          confidence: 0.33
+        /assertion/definition_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.8
+            PARTIAL: 0.14
+          confidence: 0.7
+        /assertion/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.89
+            PARTIAL: 0.09
+          confidence: 0.83
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.66
+            PARTIAL: 0.21
+          confidence: 0.49
+        /assertion/scope:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.81
+            PARTIAL: 0.17
+          confidence: 0.72
+        /assertion/criteria_sets/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.72
+            PARTIAL: 0.2
+          confidence: 0.58
+        /assertion/criteria_sets/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.67
+            PARTIAL: 0.24
+          confidence: 0.5
+        /assertion/criteria_sets/0/inclusion_criteria/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.57
+            PARTIAL: 0.33
+          confidence: 0.35
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.6
+            PARTIAL: 0.27
+          confidence: 0.4
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.81
+            PARTIAL: 0.15
+          confidence: 0.72
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.86
+            PARTIAL: 0.11
+          confidence: 0.79
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.76
+            PARTIAL: 0.15
+          confidence: 0.64
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/label:
+          label: MATCH
+          probabilities:
+            MATCH: 0.39
+            MISMATCH: 0.3
+            PARTIAL: 0.31
+          confidence: 0.09
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.74
+            PARTIAL: 0.19
+          confidence: 0.61
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.11
+            MISMATCH: 0.64
+            PARTIAL: 0.25
+          confidence: 0.46
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/2/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.76
+            PARTIAL: 0.17
+          confidence: 0.64
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/2/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.17
+            MISMATCH: 0.56
+            PARTIAL: 0.27
+          confidence: 0.34
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/3/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.76
+            PARTIAL: 0.17
+          confidence: 0.64
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/3/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.6
+            PARTIAL: 0.26
+          confidence: 0.4
+        /assertion/criteria_sets/0/inclusion_criteria/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.64
+            PARTIAL: 0.26
+          confidence: 0.46
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.13
+            MISMATCH: 0.6
+            PARTIAL: 0.27
+          confidence: 0.4
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.81
+            PARTIAL: 0.15
+          confidence: 0.72
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.83
+            PARTIAL: 0.13
+          confidence: 0.74
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.77
+            PARTIAL: 0.16
+          confidence: 0.66
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/0/label:
+          label: MATCH
+          probabilities:
+            MATCH: 0.38
+            MISMATCH: 0.32
+            PARTIAL: 0.3
+          confidence: 0.07
+        /assertion/notes:
+          label: MATCH
+          probabilities:
+            MATCH: 0.41
+            MISMATCH: 0.27
+            PARTIAL: 0.32
+          confidence: 0.11
+      model: jev-1.13.0
+      usage:
+        input_tokens: 27901
+        output_tokens: 1668
+      elapsed_seconds: 0.2346
+      request_sha256: ab5d5d62d006ba4c0071c525d42ccf96164b552b327d47bf28b0cbd376ab7248
+      request_sha256s:
+      - ab5d5d62d006ba4c0071c525d42ccf96164b552b327d47bf28b0cbd376ab7248

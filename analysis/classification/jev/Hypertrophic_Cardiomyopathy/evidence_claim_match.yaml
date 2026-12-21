@@ -7758,6 +7758,82 @@ inputs:
     - assertion_path: /treatments/1
       evidence_path: /treatments/1/evidence/1
       reference: PMID:37850394
+  55dd3195c49a9bbb48314cb64ba1b681928c26957e2fa7d6ce004f7efc889b46:
+    claim:
+      about:
+        disease:
+          name: Hypertrophic Cardiomyopathy
+          disease_term:
+            preferred_term: hypertrophic cardiomyopathy
+            term:
+              id: MONDO:0005045
+              label: hypertrophic cardiomyopathy
+        context: []
+      assertion_type: Definition
+      assertion:
+        name: 'HDR UK Phenotype Library PH185: Hypertrophic Cardiomyopathy'
+        definition_type: PHENOTYPE_ALGORITHM
+        source_reference: HDRUK:PH185
+        description: HDR UK Phenotype Library phenotype PH185 (version 370; Clinical-Coded Phenotype template).
+          The code lists below are the library's resolved code export, one per concept. How the concepts
+          combine (any one code, a code together with a prescription, a count within a window) is set
+          out in the library's own definition and implementation text, cached with the record; this transcription
+          does not restate it.
+        scope: 'UK EHR: CPRD GOLD; HES Admitted Patient Care data for CPRD GOLD'
+        criteria_sets:
+        - name: Library concept code lists
+          description: One item per concept in the library's resolved code export.
+          inclusion_criteria:
+          - preferred_term: Hypertrophic Cardiomyopathy - Primary care
+            code_lists:
+            - name: Hypertrophic Cardiomyopathy - Primary care
+              code_system: READ2
+              source_reference: HDRUK:PH185
+              codes:
+              - id: READ2:G551.00
+                label: Hypertrophic obstructive cardiomyopathy
+              - id: READ2:G554300
+                label: Hypertrophic non-obstructive cardiomyopathy
+              - id: READ2:Gyu5M00
+                label: '[X]Other hypertrophic cardiomyopathy'
+          - preferred_term: Hypertrophic Cardiomyopathy - Secondary care - Diagnoses
+            code_lists:
+            - name: Hypertrophic Cardiomyopathy - Secondary care - Diagnoses
+              code_system: ICD10
+              source_reference: HDRUK:PH185
+              codes:
+              - id: ICD10:I42.1
+                label: Obstructive hypertrophic cardiomyopathy
+              - id: ICD10:I42.2
+                label: Other hypertrophic cardiomyopathy
+        notes: 'Transcribed from https://phenotypes.healthdatagateway.org/phenotypes/PH185/version/370/detail/
+          by `just hdruk-definition`. HDR UK tags the record MONDO:0005045 (hypertrophic cardiomyopathy).
+          Coding systems with no dismech code system, not transcribed: Med codes (3 codes). The library
+          record has no validation section.'
+      selected_evidence:
+        snippet: Ontology | MONDO:0005045 hypertrophic cardiomyopathy
+        supports: SUPPORT
+    origin:
+      assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      context_paths:
+      - /name
+      - /disease_term
+    evidence_metadata:
+      reference: HDRUK:PH185
+      evidence_source: OTHER
+      reference_title: Hypertrophic Cardiomyopathy
+      explanation: The library record's own ontology tag names this disease; the code lists are checked
+        code by code against the same record by `just check-codelists`.
+    first_seen_at: '2026-12-21T19:33:57.614305+00:00'
+    first_seen_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    last_seen_at: '2026-12-21T19:33:57.614305+00:00'
+    active: true
+    active_as_of: '2026-12-21T19:33:57.614305+00:00'
+    occurrences:
+    - assertion_path: /definitions/0
+      evidence_path: /definitions/0/evidence/0
+      reference: HDRUK:PH185
 assessments:
   9d6acd579c73ac03ade436809672b8d52ac753accce22a823a844dccdcbc7c82:
     input_sha256: b16445724d71795fad901613958f886dae238e7e662a91467d0439617a0f9d1c
@@ -19395,3 +19471,216 @@ assessments:
       request_sha256: d3ea7850b21d08b8fb22474517934ac588c1b59702be4f84bc66c3a877a053e6
       request_sha256s:
       - d3ea7850b21d08b8fb22474517934ac588c1b59702be4f84bc66c3a877a053e6
+  a3f531b9684333291b1bd9c8156587e13407ba9f2b41e33b990a7b053e642ff8:
+    input_sha256: 55dd3195c49a9bbb48314cb64ba1b681928c26957e2fa7d6ce004f7efc889b46
+    configuration_sha256: 5eb00cc4cdde6efd0b9621525fefcd00e86884cde70d147f718bab67a3c66a69
+    model: jev-1.13.0
+    assessment_source_revision: 5a22e183779e0682168069c1a0d139eb4391be22
+    status: assessed
+    assessed_at: '2026-12-21T19:33:57.614305+00:00'
+    result:
+      answers:
+        /:
+          label: MATCH
+          probabilities:
+            MATCH: 0.64
+            MISMATCH: 0.07
+            PARTIAL: 0.29
+          confidence: 0.46
+        /about/disease:
+          label: MATCH
+          probabilities:
+            MATCH: 0.99
+            MISMATCH: 0.0
+            PARTIAL: 0.01
+          confidence: 0.98
+        /assertion/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.28
+            MISMATCH: 0.46
+            PARTIAL: 0.26
+          confidence: 0.19
+        /assertion/definition_type:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.1
+            MISMATCH: 0.73
+            PARTIAL: 0.17
+          confidence: 0.6
+        /assertion/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.03
+            MISMATCH: 0.85
+            PARTIAL: 0.12
+          confidence: 0.77
+        /assertion/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.19
+            MISMATCH: 0.55
+            PARTIAL: 0.26
+          confidence: 0.33
+        /assertion/scope:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.02
+            MISMATCH: 0.81
+            PARTIAL: 0.17
+          confidence: 0.72
+        /assertion/criteria_sets/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.12
+            MISMATCH: 0.64
+            PARTIAL: 0.24
+          confidence: 0.46
+        /assertion/criteria_sets/0/description:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.66
+            PARTIAL: 0.26
+          confidence: 0.49
+        /assertion/criteria_sets/0/inclusion_criteria/0/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.47
+            PARTIAL: 0.39
+          confidence: 0.2
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.15
+            MISMATCH: 0.55
+            PARTIAL: 0.3
+          confidence: 0.33
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.8
+            PARTIAL: 0.16
+          confidence: 0.7
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.81
+            PARTIAL: 0.15
+          confidence: 0.72
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.79
+            PARTIAL: 0.15
+          confidence: 0.68
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/0/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.14
+            MISMATCH: 0.58
+            PARTIAL: 0.28
+          confidence: 0.37
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.07
+            MISMATCH: 0.78
+            PARTIAL: 0.15
+          confidence: 0.67
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/1/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.49
+            PARTIAL: 0.3
+          confidence: 0.24
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/2/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.74
+            PARTIAL: 0.18
+          confidence: 0.61
+        /assertion/criteria_sets/0/inclusion_criteria/0/code_lists/0/codes/2/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.34
+            MISMATCH: 0.34
+            PARTIAL: 0.32
+          confidence: 0.01
+        /assertion/criteria_sets/0/inclusion_criteria/1/preferred_term:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.21
+            MISMATCH: 0.51
+            PARTIAL: 0.28
+          confidence: 0.26
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/name:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.51
+            PARTIAL: 0.29
+          confidence: 0.26
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/code_system:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.06
+            MISMATCH: 0.77
+            PARTIAL: 0.17
+          confidence: 0.66
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/source_reference:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.04
+            MISMATCH: 0.79
+            PARTIAL: 0.17
+          confidence: 0.68
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/0/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.08
+            MISMATCH: 0.76
+            PARTIAL: 0.16
+          confidence: 0.64
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/0/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.24
+            MISMATCH: 0.52
+            PARTIAL: 0.24
+          confidence: 0.28
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/1/id:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.09
+            MISMATCH: 0.73
+            PARTIAL: 0.18
+          confidence: 0.6
+        /assertion/criteria_sets/0/inclusion_criteria/1/code_lists/0/codes/1/label:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.2
+            MISMATCH: 0.53
+            PARTIAL: 0.27
+          confidence: 0.3
+        /assertion/notes:
+          label: MISMATCH
+          probabilities:
+            MATCH: 0.33
+            MISMATCH: 0.35
+            PARTIAL: 0.32
+          confidence: 0.02
+      model: jev-1.13.0
+      usage:
+        input_tokens: 27899
+        output_tokens: 1677
+      elapsed_seconds: 0.2537
+      request_sha256: 63bb7e9331118306f63775a64f278432296da050c90e5936c510e210fbf59ebc
+      request_sha256s:
+      - 63bb7e9331118306f63775a64f278432296da050c90e5936c510e210fbf59ebc

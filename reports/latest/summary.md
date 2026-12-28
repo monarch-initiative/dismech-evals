@@ -2,7 +2,7 @@
 
 # Jev claim/evidence audit
 
-4804 entries; 468809 assertion/evidence pairs; 365839 assessed (289619 reused); 28112 API/unassessed errors; 1080 invalid inputs.
+4933 entries; 507621 assertion/evidence pairs; 349913 assessed (349913 reused); 83328 API/unassessed errors; 1129 invalid inputs.
 
 Model judgments prioritize recuration; they are not curated labels or measures of disease-entry truth.
 PARTIAL means incomplete, weak, mixed or uncertain snippet support. Missing evidence and failed requests have no model label.
@@ -13,23 +13,23 @@ Full reports: `entries.csv`, `aspects.csv`; provenance and exact inputs: `manife
 
 | Entry | Assertions with MISMATCH | Assertions with PARTIAL | Assessed pairs |
 | --- | ---: | ---: | ---: |
-| Fanconi_Anemia | 196 | 325 | 495 |
-| Primary_Ciliary_Dyskinesia | 163 | 242 | 570 |
-| Neuroblastoma | 162 | 221 | 880 |
+| Fanconi_Anemia | 194 | 314 | 478 |
+| Primary_Ciliary_Dyskinesia | 160 | 237 | 562 |
 | Autosomal Recessive Non-Syndromic Intellectual Disability | 143 | 174 | 388 |
+| Neuroblastoma | 139 | 178 | 708 |
 | BRPF1-Related Intellectual Disability | 139 | 239 | 367 |
-| Parkinson's Disease | 119 | 184 | 406 |
-| Amyotrophic Lateral Sclerosis | 114 | 196 | 413 |
 | Wilson Disease | 114 | 213 | 359 |
-| Alzheimer Disease | 110 | 154 | 490 |
-| Rubinstein-Taybi Syndrome | 109 | 167 | 280 |
 | Autosomal Recessive Spinocerebellar Ataxia 16 | 105 | 151 | 259 |
-| Pyruvate Dehydrogenase Deficiency | 105 | 219 | 303 |
 | Diabetes mellitus | 105 | 149 | 282 |
 | Baraitser-Winter Cerebrofrontofacial Syndrome | 103 | 190 | 248 |
-| Cystic Fibrosis | 101 | 171 | 303 |
-| Autosomal Agammaglobulinemia | 100 | 184 | 275 |
 | MELAS Syndrome | 99 | 189 | 387 |
 | Noonan Syndrome | 94 | 176 | 333 |
-| Polycystic Kidney Disease | 94 | 117 | 218 |
-| CHD8-Related Neurodevelopmental Disorder with Overgrowth | 92 | 133 | 232 |
+| Amyotrophic Lateral Sclerosis | 92 | 153 | 324 |
+| Parkinson's Disease | 92 | 119 | 265 |
+| Cystic Fibrosis | 89 | 118 | 227 |
+| Hyperinsulinemic Hypoglycemia | 89 | 136 | 227 |
+| CHD8-Related Neurodevelopmental Disorder with Overgrowth | 87 | 108 | 191 |
+| Genetic Developmental and Epileptic Encephalopathy | 87 | 148 | 280 |
+| Cerebrotendinous xanthomatosis | 86 | 166 | 236 |
+| Autosomal Dominant Hypercholesterolemia 3 | 85 | 126 | 200 |
+| Idiopathic Interstitial Pneumonia | 84 | 129 | 179 |
